@@ -1,0 +1,76 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "vcl_c4_b9_score_vs_runoff.yaml",
+  "sha256": "86234ccbcf72bef58d1926761d02b9d7662c721667b9572bdacfd3a88d9c663e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The valuable Condorcet loser — Score elects her, the runoff rejects her",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amy",
+   "name": "Amy"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cora",
+   "name": "Cora"
+  },
+  {
+   "id": "dan",
+   "name": "Dan"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    0,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    2,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ben"
+  ]
+ }
+}

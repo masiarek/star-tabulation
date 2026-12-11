@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2165_9vxcj7_star.yaml",
+  "sha256": "086fb83c6c3988d427249ff0547b6087a8a2ff5705fbda361f127c21e868240d",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Coombs Ex.19 full — STAR: Boone wins the runoff 8–7",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amy",
+   "name": "Amy"
+  },
+  {
+   "id": "boone",
+   "name": "Boone"
+  },
+  {
+   "id": "cass",
+   "name": "Cass"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "boone"
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "tactical_max_c3_b9_honest.yaml",
+  "sha256": "ce82b376d9e2a131591bd9dab72c8cd34e98e4224711f3c7dc9934b90c994bff",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Tactical maximization in STAR (1 of 2) — honest ballots: the hedgers' preference decides the runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alma",
+   "name": "Alma"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "celia",
+   "name": "Celia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alma"
+  ]
+ }
+}

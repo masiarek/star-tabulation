@@ -1,0 +1,88 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2219_36f4v2_equal_opposite_base.yaml",
+  "sha256": "ebd52cf269622dfbc5f72f420f8a0c1dae499e72c77b80430ba5555e5dbf388c",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal & opposite — the base election (Comet wins)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "astra",
+   "name": "Astra"
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt"
+  },
+  {
+   "id": "comet",
+   "name": "Comet"
+  },
+  {
+   "id": "dune",
+   "name": "Dune"
+  },
+  {
+   "id": "echo",
+   "name": "Echo"
+  },
+  {
+   "id": "flux",
+   "name": "Flux"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    2,
+    5,
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    4,
+    5,
+    0,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    4,
+    1,
+    4,
+    2,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "comet"
+  ]
+ }
+}

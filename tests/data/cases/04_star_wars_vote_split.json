@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "04_star_wars_vote_split.yaml",
+  "sha256": "fd4149ec1379c056cefec6d2236373cc073663f98b662da586b61d86648fbec9",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The Voting Dilemma — Skywalker & Leia split the Rebel vote",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "skywalker",
+   "name": "Skywalker"
+  },
+  {
+   "id": "leia",
+   "name": "Leia"
+  },
+  {
+   "id": "vader",
+   "name": "Vader"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 33,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 27,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 40,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "leia"
+  ]
+ }
+}

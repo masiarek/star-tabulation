@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "b38b7fg_districting_north.yaml",
+  "sha256": "c9a1b3ab490ac778fb652c033b0ac3ff142eef8524bda2d00a65a8b1712df8fa",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Two chapters, one delegate — Northside chapter (5 members)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "beto",
+   "name": "Beto"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    0,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ana"
+  ]
+ }
+}

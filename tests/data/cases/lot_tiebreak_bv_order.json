@@ -1,0 +1,58 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "lot_tiebreak_bv_order.yaml",
+  "sha256": "833183581e925e9f99122e15e8b9fd5f643ce467a8999b7750e05b025a17d8db",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Lot tiebreak — following BetterVoting's drawn order",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ben",
+   "ada"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ben"
+  ]
+ }
+}

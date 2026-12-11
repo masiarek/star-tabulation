@@ -1,0 +1,54 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "BV_Library_star_runoff_score_tie_five_star.yaml",
+  "sha256": "feba8d3a47aea2a35ff36a75f577cdb4e5726b839d473a4422c34a92c35aca5f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV parity — STAR: runoff & score tie, five-star tiebreaker",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "allison",
+   "name": "Allison"
+  },
+  {
+   "id": "bill",
+   "name": "Bill"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    2,
+    4
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "allison"
+  ]
+ }
+}

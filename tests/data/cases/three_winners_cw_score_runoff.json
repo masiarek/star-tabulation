@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "three_winners_cw_score_runoff.yaml",
+  "sha256": "446361ec3083eea1f20dfd62baae4e18d47015a86744032fc2abf1b1e710db86",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Three notions of \"winner\" disagree — Condorcet, Score, and Runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "bob",
+   "name": "Bob"
+  },
+  {
+   "id": "carl",
+   "name": "Carl"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bob"
+  ]
+ }
+}

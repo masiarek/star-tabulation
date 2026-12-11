@@ -1,0 +1,54 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "tie_break_04_runoff_five_star_breaks.yaml",
+  "sha256": "f472a266e34f9b0b5c5b54db556fa2e859833636d1f2aaa070fd6789409f8794",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Tie-break 04 — runoff tie, score tied, FIVE-STAR breaks it (a 5 exists)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alice"
+  ]
+ }
+}

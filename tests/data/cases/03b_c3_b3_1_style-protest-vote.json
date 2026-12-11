@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03b_c3_b3_1_style-protest-vote.yaml",
+  "sha256": "425823233315130d598031189dace9ec830eb3f3bef231f02842409a1cbc6dea",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Voting styles — low-score ballots",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "choco",
+   "name": "Choco"
+  },
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "almond"
+  ]
+ }
+}

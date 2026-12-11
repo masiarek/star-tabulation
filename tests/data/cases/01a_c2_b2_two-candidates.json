@@ -1,0 +1,49 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "01a_c2_b2_two-candidates.yaml",
+  "sha256": "c76bea84b1db7e97bdff22728d75eb130bc32acd09c655bde1a0a1c38b4f09e3",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Same as before - but this time two ballots",
+  "declared_method": null,
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "chocolate",
+   "name": "Chocolate"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "chocolate"
+  ]
+ }
+}

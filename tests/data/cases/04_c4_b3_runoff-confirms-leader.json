@@ -1,0 +1,74 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "04_c4_b3_runoff-confirms-leader.yaml",
+  "sha256": "65171f974ceb572a9791bcb7033e317be79086e246908cd9c2711e056b8064ce",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The control case — here the runoff CONFIRMS the score leader",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amber",
+   "name": "Amber"
+  },
+  {
+   "id": "blue",
+   "name": "Blue"
+  },
+  {
+   "id": "coral",
+   "name": "Coral"
+  },
+  {
+   "id": "dune",
+   "name": "Dune"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    2,
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "blue"
+  ]
+ }
+}

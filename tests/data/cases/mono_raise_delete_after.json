@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "mono_raise_delete_after.yaml",
+  "sha256": "f5896fee22d4569d677a1dd08a4021492d8598488c3087a4057557a36d6393df",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "STAR mono-raise-delete — part 2: raise X, delete Y-below-X, X loses",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "x",
+   "name": "X"
+  },
+  {
+   "id": "y",
+   "name": "Y"
+  },
+  {
+   "id": "z",
+   "name": "Z"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 12,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    0,
+    2,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "z"
+  ]
+ }
+}

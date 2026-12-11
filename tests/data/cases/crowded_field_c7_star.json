@@ -1,0 +1,155 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "crowded_field_c7_star.yaml",
+  "sha256": "11ea9b5aa2956916862e6c853c6bb40ee068d2076cb0ade92706473fc5e22b6a",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Crowded field, rung 7 — 7 candidates, 65 voters, counted by STAR",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "clara",
+   "name": "Clara"
+  },
+  {
+   "id": "diego",
+   "name": "Diego"
+  },
+  {
+   "id": "elsa",
+   "name": "Elsa"
+  },
+  {
+   "id": "felix",
+   "name": "Felix"
+  },
+  {
+   "id": "greta",
+   "name": "Greta"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 6,
+   "scores": [
+    5,
+    4,
+    3,
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    5,
+    5,
+    4,
+    3,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 13,
+   "scores": [
+    3,
+    5,
+    5,
+    4,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    0,
+    2,
+    4,
+    5,
+    4,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    0,
+    2,
+    3,
+    3,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ana",
+   "bruno",
+   "clara",
+   "diego",
+   "elsa",
+   "felix",
+   "greta"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "clara"
+  ]
+ }
+}

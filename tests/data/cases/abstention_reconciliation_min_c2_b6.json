@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "abstention_reconciliation_min_c2_b6.yaml",
+  "sha256": "35ee4785b722d39bbbbd8c42d341be3b90df5324b856c93d14d9a4ce24e36199",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Abstention vs Equal Support — the minimal reconciliation case",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "dog",
+   "name": "Dog"
+  },
+  {
+   "id": "cat",
+   "name": "Cat"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "dog"
+  ]
+ }
+}

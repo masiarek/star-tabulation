@@ -1,0 +1,95 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "equal_rank_cohesive_consecutive.yaml",
+  "sha256": "d4234e3a68dacb3b1c51d34172c539811b6d4880243b0a350ed79339a76e3015",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal ranks — 38 of 74 rally to Alice, and consecutive scores elect her",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "bilal",
+   "name": "Bilal"
+  },
+  {
+   "id": "cato",
+   "name": "Cato"
+  },
+  {
+   "id": "delia",
+   "name": "Delia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 18,
+   "scores": [
+    5,
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    5,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    5,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 16,
+   "scores": [
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    4,
+    4,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alice"
+  ]
+ }
+}

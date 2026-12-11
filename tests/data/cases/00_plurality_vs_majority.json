@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "00_plurality_vs_majority.yaml",
+  "sha256": "de1793068f934f1584e7f506698b37c4890dfaee56355ec764d64e15bc5119d4",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Plurality vs Majority — most votes isn't more than half",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "andre",
+   "name": "Andre"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 40,
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 35,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    0,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "blake"
+  ]
+ }
+}

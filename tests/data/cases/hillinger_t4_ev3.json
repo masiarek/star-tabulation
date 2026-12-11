@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "hillinger_t4_ev3.yaml",
+  "sha256": "ceff9022486224faad8190ccbf23ca7e27d8d03356f95b7954626d259df8ef66",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Hillinger Table 4 — three methods, three winners (EV-3 scale)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "chloe",
+   "name": "Chloe"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 9,
+   "scores": [
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 11,
+   "scores": [
+    1,
+    0,
+    2
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ana"
+  ]
+ }
+}

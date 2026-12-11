@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "majority_illusion_c3_b41_score_vs_star.yaml",
+  "sha256": "373f344d72492332de5bd31a38ff779290ef96e6b0c0102b95b7edd56c7b0bd5",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The majority illusion — Score elects Brian, STAR elects Alice",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "brian",
+   "name": "Brian"
+  },
+  {
+   "id": "colin",
+   "name": "Colin"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 21,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alice"
+  ]
+ }
+}

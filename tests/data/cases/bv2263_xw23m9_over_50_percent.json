@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2263_xw23m9_over_50_percent.yaml",
+  "sha256": "15055137d190f33bf7fff46b2214fb9435fef78ce88e3f85e16a8a9d9b63f368",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV2263 — Over 50%: single-winner STAR, a candidate with every point on every ballot",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

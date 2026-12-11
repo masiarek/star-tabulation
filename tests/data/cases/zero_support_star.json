@@ -1,0 +1,71 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "zero_support_star.yaml",
+  "sha256": "e855b3d0f040438d478926e0139120387aa5f673f8cbd6a8297adb059d999129",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Zero support — nobody scored anybody (STAR)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  },
+  {
+   "id": "dev",
+   "name": "Dev"
+  },
+  {
+   "id": "elsa",
+   "name": "Elsa"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ada",
+   "ben",
+   "cleo",
+   "dev",
+   "elsa"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

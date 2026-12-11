@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex03_five_verdicts.yaml",
+  "sha256": "8b00f1ae5ab92085746f8f744b30c090de256977eec300dd0353407d78eeecb2",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 3 — One electorate, five verdicts (the snack vote)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "apple",
+   "name": "Apple"
+  },
+  {
+   "id": "banana",
+   "name": "Banana"
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    0,
+    3
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cherry"
+  ]
+ }
+}

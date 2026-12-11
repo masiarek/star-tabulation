@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex11_spoiler_added.yaml",
+  "sha256": "4a8457fc3faa577a94530e729c91cfc351a03368853fde43dee63d8897088717",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 11 — Recruit a spoiler: Axl enters the race",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alba",
+   "name": "Alba"
+  },
+  {
+   "id": "axl",
+   "name": "Axl"
+  },
+  {
+   "id": "brett",
+   "name": "Brett"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alba"
+  ]
+ }
+}

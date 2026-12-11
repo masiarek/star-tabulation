@@ -1,0 +1,58 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "tie_break_09_five_star_tied_nonzero.yaml",
+  "sha256": "78e9713cb907a7661e5f68e53ab74509a550a32061e7a58e952a3a6ad0356b97",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Dead rung 05 — five-star rung alive but non-separating",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ben",
+   "ann"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ben"
+  ]
+ }
+}

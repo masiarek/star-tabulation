@@ -1,0 +1,19 @@
+[package]
+name = "star-tabulation"
+version = "0.1.0"
+edition = "2024"
+description = "Single-winner STAR Voting tabulation, checked against the star-voting-library test cases"
+license = "MIT"
+repository = "https://github.com/masiarek/star-tabulation"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+libtest-mimic = "0.8"
+
+# One test per library case, generated at run time from tests/data/cases.
+[[test]]
+name = "library_cases"
+harness = false

@@ -1,0 +1,130 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "BV_Library_star_runnerup_tie.yaml",
+  "sha256": "cb2076e95e62107b38ac90c631272e34ccdf273756d913a52ac23417833eb5d9",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV parity — STAR: runner-up tie, Allison wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "allison",
+   "name": "Allison"
+  },
+  {
+   "id": "bill",
+   "name": "Bill"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  },
+  {
+   "id": "doug",
+   "name": "Doug"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    4,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    5,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "allison"
+  ]
+ }
+}

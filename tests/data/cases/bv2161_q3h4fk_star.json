@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2161_q3h4fk_star.yaml",
+  "sha256": "e52cc644d24bdb5c02800a481ad67b47d0166e53189f3cb87e8841bdd9ea3c07",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Borda SCC Ex.15 — STAR: C wins (and stays won when a loser exits)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    1,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "c"
+  ]
+ }
+}

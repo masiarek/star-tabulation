@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "reversal_star_original.yaml",
+  "sha256": "16f8624e831addc1cc331dc9b84591c0a8165600a567656fe9ae88c6d65669ef",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Reversal symmetry — STAR, original: B (STAR does not winner=loser here)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 9,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "b"
+  ]
+ }
+}

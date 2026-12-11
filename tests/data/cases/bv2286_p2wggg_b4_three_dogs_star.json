@@ -1,0 +1,104 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2286_p2wggg_b4_three_dogs_star.yaml",
+  "sha256": "40b165a9ccbad5a36e392a3184f6babcab77d19510d22301aa7c37492585fb4d",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV2286 — Ballot B (three dogs on the paper): STAR elects the Labrador",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "labrador",
+   "name": "Labrador"
+  },
+  {
+   "id": "golden_retriever",
+   "name": "Golden Retriever"
+  },
+  {
+   "id": "german_shepherd",
+   "name": "German Shepherd"
+  },
+  {
+   "id": "cat",
+   "name": "Cat"
+  },
+  {
+   "id": "parrot",
+   "name": "Parrot"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 14,
+   "scores": [
+    5,
+    4,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    4,
+    5,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    3,
+    4,
+    5,
+    0,
+    1
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    2,
+    1,
+    1,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    1,
+    2,
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "labrador"
+  ]
+ }
+}

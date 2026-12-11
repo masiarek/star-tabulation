@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bhckrf7_range_of_scores.yaml",
+  "sha256": "105e9330425500f0bec66cea5b4c47ad4df63760ac6f7a3d33180bfcd16cf8b0",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "hckrf7 — Range of Scores counts 3 ballots on a page that says 1 voter",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann_ambitious",
+   "name": "Ann Ambitious"
+  },
+  {
+   "id": "bob_bossy",
+   "name": "Bob Bossy"
+  },
+  {
+   "id": "cal_creative",
+   "name": "Cal Creative"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cal_creative"
+  ]
+ }
+}

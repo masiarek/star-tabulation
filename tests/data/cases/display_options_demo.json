@@ -1,0 +1,75 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "display_options_demo.yaml",
+  "sha256": "cdc2c2b690b698dd73cb4cfa0838a73d142bef9645c1cde56ab0c4f10940f9b0",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Display options demo",
+  "declared_method": "star",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "bob",
+   "name": "Bob"
+  },
+  {
+   "id": "cal",
+   "name": "Cal"
+  },
+  {
+   "id": "don",
+   "name": "Don"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    3,
+    4,
+    2,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    2,
+    4
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    2,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "don"
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex15_approval_pairwise.yaml",
+  "sha256": "cc074ce79f10d1674beee5e7673e1abfff1eab0da46255ef8057f4d5488a3efe",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 15a, second look — the same Yes/No ballots read pairwise",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "blair",
+   "name": "Blair"
+  },
+  {
+   "id": "cosmo",
+   "name": "Cosmo"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 15,
+   "scores": [
+    0,
+    5,
+    5
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    0,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "blair"
+  ]
+ }
+}

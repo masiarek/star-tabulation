@@ -1,0 +1,81 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv126_ties_every_step_8fvd2x.yaml",
+  "sha256": "db981ae4b5ca6ce42d53b8a1c613d5000e9488cebb4658efa6897b3947c2710e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV126 — ties at every step (single-winner STAR); #1052",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amy",
+   "name": "Amy"
+  },
+  {
+   "id": "brian",
+   "name": "Brian"
+  },
+  {
+   "id": "chuck",
+   "name": "Chuck"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "amy",
+   "chuck",
+   "brian"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "amy"
+  ]
+ }
+}

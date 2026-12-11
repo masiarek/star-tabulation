@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex13_opinions.yaml",
+  "sha256": "408b5e69448e316fef269bb56834f1a65e10adefc7cbf81fada82ab86fa3308e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 13 — Where do you draw the line? The honest opinions (STAR)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ash",
+   "name": "Ash"
+  },
+  {
+   "id": "beck",
+   "name": "Beck"
+  },
+  {
+   "id": "cora",
+   "name": "Cora"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cora"
+  ]
+ }
+}

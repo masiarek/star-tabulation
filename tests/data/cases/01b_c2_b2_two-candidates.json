@@ -1,0 +1,54 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "01b_c2_b2_two-candidates.yaml",
+  "sha256": "19a79fb8359695b8f1a29b6065499c6570b8c2f74a49fcff7839a53e27e6824b",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Again, very similar - this time second ballot is 5 and 0",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "choco",
+   "name": "Choco"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "choco"
+  ]
+ }
+}

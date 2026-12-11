@@ -1,0 +1,83 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex01_district_west.yaml",
+  "sha256": "67c44d32b812d71047c37badb03c7c624926c2fb21aa8377168c5dcd1b8db459",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 1 — Two districts, one mayor: WEST district",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "avery",
+   "name": "Avery"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  },
+  {
+   "id": "diego",
+   "name": "Diego"
+  },
+  {
+   "id": "elena",
+   "name": "Elena"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 5,
+   "scores": [
+    3,
+    3,
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    5,
+    5,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "avery"
+  ]
+ }
+}

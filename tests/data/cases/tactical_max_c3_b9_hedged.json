@@ -1,0 +1,76 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "tactical_max_c3_b9_hedged.yaml",
+  "sha256": "c0fe79b1c3b361c3eb6066509b447c854f452adf4f957c1c5fc6cc86d447dae5",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Tactical maximization in STAR (2 of 2) — four voters hedge to a 5, and hand the seat to the hedge",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alma",
+   "name": "Alma"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "celia",
+   "name": "Celia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bruno"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2155_cphxpt_tennessee_four_ways.yaml",
+  "sha256": "b4289f77ddfc6d200758c1733b8c75e8203a493926b15270f4747a8b18a35558",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Tennessee capital, four ways — same ballots; Memphis, Knoxville or Nashville by count (BV2155)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "memphis",
+   "name": "Memphis"
+  },
+  {
+   "id": "nashville",
+   "name": "Nashville"
+  },
+  {
+   "id": "chattanooga",
+   "name": "Chattanooga"
+  },
+  {
+   "id": "knoxville",
+   "name": "Knoxville"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 42,
+   "scores": [
+    5,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 26,
+   "scores": [
+    1,
+    5,
+    3,
+    2
+   ]
+  },
+  {
+   "count": 15,
+   "scores": [
+    0,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 17,
+   "scores": [
+    0,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "memphis",
+   "nashville",
+   "chattanooga",
+   "knoxville"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "nashville"
+  ]
+ }
+}

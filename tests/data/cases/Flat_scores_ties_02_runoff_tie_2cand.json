@@ -1,0 +1,53 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Flat_scores_ties_02_runoff_tie_2cand.yaml",
+  "sha256": "45a1ef29ab331a0a07286f6176558af49cba35caa25642d072e7a762a078c6e3",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Flat scores 02 — runoff tie, two candidates (everyone equal)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "brownie",
+   "name": "Brownie"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "almond",
+   "brownie"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "almond"
+  ]
+ }
+}

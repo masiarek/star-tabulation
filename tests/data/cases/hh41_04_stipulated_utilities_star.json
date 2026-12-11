@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "hh41_04_stipulated_utilities_star.yaml",
+  "sha256": "717393f4a56b36c60db81afbbed68f8d5ffc16e40c4b77b7cc6c2c2f8b080f6a",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Hamlin & Hua §4.1 — their own utility stipulation, on a 0-5 ballot: A 380, B 370, A wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 60,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 30,
+   "scores": [
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    2,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

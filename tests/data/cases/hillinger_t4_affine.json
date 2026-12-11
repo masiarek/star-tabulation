@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "hillinger_t4_affine.yaml",
+  "sha256": "e66f2def44be2881765c3ddcaab03c03481ee68c6171a9bac8b6e2dc454f3401",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Hillinger Table 4, rescaled — what 'cardinal' actually guarantees",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "chloe",
+   "name": "Chloe"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 9,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    3,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 11,
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ana"
+  ]
+ }
+}

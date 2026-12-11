@@ -1,0 +1,118 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2213_k3fmwv_alaska_2022.yaml",
+  "sha256": "295334747be239fbdebf33eef877633dc516cefdfb7afbb6e37db561e4f84d57",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Alaska 2022 US House special (reduced model) — STAR & Ranked Robin elect Begich, the Condorcet winner RCV-IRV cut",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "peltola",
+   "name": "Peltola"
+  },
+  {
+   "id": "begich",
+   "name": "Begich"
+  },
+  {
+   "id": "palin",
+   "name": "Palin"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 25,
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 50,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 16,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 29,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 23,
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    4,
+    3,
+    5
+   ]
+  },
+  {
+   "count": 36,
+   "scores": [
+    0,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "begich"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "p3_sincere_star.yaml",
+  "sha256": "8d412185cdf107fd6c1de939404e85eb984e247609ac9abb5fe0c81cfe2c0eaa",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "P3 sincere — STAR elects Dublin (ranks converted 5/4/3/2/0)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "athens",
+   "name": "Athens"
+  },
+  {
+   "id": "bergen",
+   "name": "Bergen"
+  },
+  {
+   "id": "cork",
+   "name": "Cork"
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin"
+  },
+  {
+   "id": "edinburgh",
+   "name": "Edinburgh"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    3,
+    0,
+    4,
+    2,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    3,
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    4,
+    3,
+    2,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "dublin"
+  ]
+ }
+}

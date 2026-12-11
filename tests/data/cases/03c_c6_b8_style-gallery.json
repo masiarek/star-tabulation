@@ -1,0 +1,138 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03c_c6_b8_style-gallery.yaml",
+  "sha256": "9ddebcb98fe99d19a9c355fd56402c114223e0520b4f33b8b11361108e259761",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Voting styles — eight ways to fill out one 5-star ballot",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "allen",
+   "name": "Allen"
+  },
+  {
+   "id": "bianca",
+   "name": "Bianca"
+  },
+  {
+   "id": "chris",
+   "name": "Chris"
+  },
+  {
+   "id": "desi",
+   "name": "Desi"
+  },
+  {
+   "id": "edith",
+   "name": "Edith"
+  },
+  {
+   "id": "frank",
+   "name": "Frank"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    0,
+    3,
+    1,
+    4
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    0,
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    0,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bianca"
+  ]
+ }
+}

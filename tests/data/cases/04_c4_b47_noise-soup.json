@@ -1,0 +1,419 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "04_c4_b47_noise-soup.yaml",
+  "sha256": "4850134f7ae73854d5ac82e5b9c27bbb5e817a772e3a9479f3bb679b2552e319",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Noise Soup — weak factions, cross-winds, flat-liners and static",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aaron",
+   "name": "Aaron"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "caleb",
+   "name": "Caleb"
+  },
+  {
+   "id": "dana",
+   "name": "Dana"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    null,
+    null
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    0,
+    2
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "spoiled",
+    "spoiled",
+    "spoiled",
+    "spoiled"
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "scores": [
+    2,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    "abstain_race",
+    "abstain_race",
+    "abstain_race",
+    "abstain_race"
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    0,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    1,
+    null,
+    null,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "scores": [
+    4,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    5,
+    4,
+    null
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    3,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    2,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "caleb"
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex01_district_combined.yaml",
+  "sha256": "34e67d7375a051e762f41f7cd8297ada28c637a772d46244423aee5b4dfd829f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 1 — Two districts, one mayor: the COMBINED city",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "avery",
+   "name": "Avery"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  },
+  {
+   "id": "diego",
+   "name": "Diego"
+  },
+  {
+   "id": "elena",
+   "name": "Elena"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 5,
+   "scores": [
+    3,
+    3,
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    5,
+    5,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    3,
+    0,
+    4,
+    3,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    5,
+    0,
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    3,
+    3,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "carmen"
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "equal_rank_clone_with.yaml",
+  "sha256": "0fa914be44805217a980500050dac2dfa8897303924b0c3a2a71943e39bce3c8",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal ranks — Costa joins Chen's ticket, and Split-IRV hands them the win",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alma",
+   "name": "Alma"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "chen",
+   "name": "Chen"
+  },
+  {
+   "id": "costa",
+   "name": "Costa"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 27,
+   "scores": [
+    5,
+    0,
+    5,
+    5
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    3,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    3,
+    0,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alma"
+  ]
+ }
+}

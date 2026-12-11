@@ -1,0 +1,81 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "05_c3_b5_low-scores-bv1265.yaml",
+  "sha256": "94555b626b9f966714e0409ee6aa18fb17dbbd4dc7b5f178b994a7df5cbc6fdd",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Low scores, switched winner — the popover example (BetterVoting BV1265)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    2,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

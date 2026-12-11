@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "vote_splitting_scenario2_bloc_leads.yaml",
+  "sha256": "185abd999c016d208dbdfb4d55940caed66a7f5164a59b14e0cc23fa69f3d942",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Vote splitting — scenario 2 of 3 — no spoiler (bloc leader wins anyway)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "darkchoco",
+   "name": "DarkChoco"
+  },
+  {
+   "id": "milkchoco",
+   "name": "MilkChoco"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 14,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    2,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "darkchoco"
+  ]
+ }
+}

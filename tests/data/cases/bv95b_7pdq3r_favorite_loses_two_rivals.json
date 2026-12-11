@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv95b_7pdq3r_favorite_loses_two_rivals.yaml",
+  "sha256": "a4b36d0e7d95f0a29a56d04d1aac3298179e4fbc7c3498e3595dbd3a4d83f873",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV95b — Majority Criterion: favorite LOSES when the majority backs TWO rivals",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bruno"
+  ]
+ }
+}

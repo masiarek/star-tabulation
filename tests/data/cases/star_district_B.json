@@ -1,0 +1,72 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "star_district_B.yaml",
+  "sha256": "cb5d0d929ca5f5222fc989a74e6d2e69299acf9af15921e7d10cf28b96338160",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Summability demo — STAR district B (Oak wins — a runoff reversal)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "maple",
+   "name": "Maple"
+  },
+  {
+   "id": "oak",
+   "name": "Oak"
+  },
+  {
+   "id": "pine",
+   "name": "Pine"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "maple",
+   "oak",
+   "pine"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "oak"
+  ]
+ }
+}

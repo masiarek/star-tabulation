@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv95a_9m6rxr_favorite_survives_one_rival.yaml",
+  "sha256": "c8175eca93a80b8815f799a2efd10557e5758c17267d0b06722d30de606db609",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV95a — Majority Criterion: favorite survives when the majority backs ONE rival",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

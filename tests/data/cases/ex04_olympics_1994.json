@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex04_olympics_1994.yaml",
+  "sha256": "28115093f3a8300350fe0558958257b016d0e6cd1a1391cb870ee25099c2287e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 4 — Lillehammer 1994: nine judges, three skaters, two winners",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "baiul",
+   "name": "Baiul"
+  },
+  {
+   "id": "kerrigan",
+   "name": "Kerrigan"
+  },
+  {
+   "id": "lu",
+   "name": "Lu"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 5,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "baiul"
+  ]
+ }
+}

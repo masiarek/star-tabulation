@@ -1,0 +1,8296 @@
+{
+ "00_plurality_vs_majority": {
+  "library_path": "method_comparisons/split_voting/_main/00_plurality_vs_majority.yaml",
+  "reference": {
+   "winner": "blake",
+   "totals": {
+    "blake": 275,
+    "carmen": 265,
+    "andre": 200
+   },
+   "finalists": [
+    "blake",
+    "carmen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "blake": 35,
+     "carmen": 25
+    },
+    "equal_support": 40
+   }
+  }
+ },
+ "01_c3_b31_graders-divide": {
+  "library_path": "06_Other/ballot_style_lab/cases/01_c3_b31_graders-divide.yaml",
+  "reference": {
+   "winner": "clara",
+   "totals": {
+    "bruno": 80,
+    "clara": 80,
+    "abby": 78
+   },
+   "finalists": [
+    "bruno",
+    "clara"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bruno": 11,
+     "clara": 13
+    },
+    "equal_support": 7
+   }
+  },
+  "bettervoting": {
+   "election_id": "4jmgrd",
+   "export": "01_c3_b31_graders-divide_bv_export.json",
+   "winner": "clara",
+   "tie_break_type": "none"
+  }
+ },
+ "01_political_left_split": {
+  "library_path": "method_comparisons/split_voting/_main/01_political_left_split.yaml",
+  "reference": {
+   "winner": "labour",
+   "totals": {
+    "labour": 286,
+    "green": 248,
+    "socialdem": 236,
+    "conservative": 170
+   },
+   "finalists": [
+    "labour",
+    "green"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "labour": 42,
+     "green": 24
+    },
+    "equal_support": 34
+   }
+  }
+ },
+ "01a_c2_b1_two-candidates": {
+  "library_path": "01_STAR/09_Parked/silly_two_cand_STAR/cases/01a_c2_b1_two-candidates.yaml",
+  "reference": {
+   "winner": "chocolate",
+   "totals": {
+    "chocolate": 5,
+    "vanilla": 3
+   },
+   "finalists": [
+    "chocolate",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "chocolate": 1,
+     "vanilla": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "01a_c2_b2_two-candidates": {
+  "library_path": "01_STAR/09_Parked/silly_two_cand_STAR/cases/01a_c2_b2_two-candidates.yaml",
+  "reference": {
+   "winner": "chocolate",
+   "totals": {
+    "chocolate": 10,
+    "vanilla": 6
+   },
+   "finalists": [
+    "chocolate",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "chocolate": 2,
+     "vanilla": 0
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "my82v6",
+   "export": "01a_c2_b2_two-candidates_bv_export.json",
+   "winner": "chocolate",
+   "tie_break_type": "none"
+  }
+ },
+ "01a_c3_b3_more-stars-fewer-voters": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/01a_c3_b3_more-stars-fewer-voters.yaml",
+  "reference": {
+   "winner": "brownie",
+   "totals": {
+    "almond": 13,
+    "brownie": 11,
+    "cocoa": 2
+   },
+   "finalists": [
+    "almond",
+    "brownie"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "almond": 1,
+     "brownie": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "01b_c2_b2_two-candidates": {
+  "library_path": "01_STAR/09_Parked/silly_two_cand_STAR/cases/01b_c2_b2_two-candidates.yaml",
+  "reference": {
+   "winner": "choco",
+   "totals": {
+    "choco": 10,
+    "vanilla": 3
+   },
+   "finalists": [
+    "choco",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "choco": 2,
+     "vanilla": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "01b_c3_b9_overturn-holds-at-scale": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/01b_c3_b9_overturn-holds-at-scale.yaml",
+  "reference": {
+   "winner": "brownie",
+   "totals": {
+    "almond": 39,
+    "brownie": 33,
+    "cocoa": 0
+   },
+   "finalists": [
+    "almond",
+    "brownie"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "almond": 3,
+     "brownie": 6
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "01c_c2_b3_two-candidates": {
+  "library_path": "01_STAR/09_Parked/silly_two_cand_STAR/cases/01c_c2_b3_two-candidates.yaml",
+  "reference": {
+   "winner": "choco",
+   "totals": {
+    "choco": 15,
+    "vanilla": 8
+   },
+   "finalists": [
+    "choco",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "choco": 2,
+     "vanilla": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "02_c4_b40_cliff-city": {
+  "library_path": "06_Other/ballot_style_lab/cases/02_c4_b40_cliff-city.yaml",
+  "reference": {
+   "winner": "churro",
+   "totals": {
+    "bao": 100,
+    "churro": 99,
+    "arepa": 52,
+    "dumpling": 46
+   },
+   "finalists": [
+    "bao",
+    "churro"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bao": 14,
+     "churro": 15
+    },
+    "equal_support": 11
+   }
+  },
+  "bettervoting": {
+   "election_id": "fm8cbv",
+   "export": "02_c4_b40_cliff-city_bv_export.json",
+   "winner": "churro",
+   "tie_break_type": "none"
+  }
+ },
+ "02_c5_b5_leader-overturned": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/02_c5_b5_leader-overturned.yaml",
+  "reference": {
+   "winner": "boston",
+   "totals": {
+    "austin": 22,
+    "boston": 15,
+    "denver": 3,
+    "erie": 3,
+    "chicago": 2
+   },
+   "finalists": [
+    "austin",
+    "boston"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "austin": 2,
+     "boston": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "02_icecream_chocolate_split": {
+  "library_path": "method_comparisons/split_voting/_main/02_icecream_chocolate_split.yaml",
+  "reference": {
+   "winner": "milkchoco",
+   "totals": {
+    "milkchoco": 286,
+    "darkchoco": 248,
+    "chocochip": 236,
+    "vanilla": 170
+   },
+   "finalists": [
+    "milkchoco",
+    "darkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "milkchoco": 42,
+     "darkchoco": 24
+    },
+    "equal_support": 34
+   }
+  }
+ },
+ "02a_c3_b1_three-candidates": {
+  "library_path": "01_STAR/02_Examples/cases/02a_c3_b1_three-candidates.yaml",
+  "reference": {
+   "winner": "choco",
+   "totals": {
+    "choco": 5,
+    "vanilla": 3,
+    "almond": 0
+   },
+   "finalists": [
+    "choco",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "choco": 1,
+     "vanilla": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "02b_c3_b2_three-candidates": {
+  "library_path": "01_STAR/02_Examples/cases/02b_c3_b2_three-candidates.yaml",
+  "reference": {
+   "winner": "vanilla",
+   "totals": {
+    "vanilla": 8,
+    "choco": 5,
+    "almond": 4
+   },
+   "finalists": [
+    "vanilla",
+    "choco"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "choco",
+      "vanilla"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "vanilla": 1,
+     "choco": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "03_c4_b33_bullet-storm": {
+  "library_path": "06_Other/ballot_style_lab/cases/03_c4_b33_bullet-storm.yaml",
+  "reference": {
+   "winner": "carla",
+   "totals": {
+    "carla": 73,
+    "astrid": 67,
+    "boris": 39,
+    "dolores": 27
+   },
+   "finalists": [
+    "carla",
+    "astrid"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "astrid",
+      "carla"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "carla": 13,
+     "astrid": 13
+    },
+    "equal_support": 7
+   }
+  },
+  "bettervoting": {
+   "election_id": "w9f4vd",
+   "export": "03_c4_b33_bullet-storm_bv_export.json",
+   "winner": "carla",
+   "tie_break_type": "score"
+  }
+ },
+ "03_c7_b3_ice-cream-live": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/03_c7_b3_ice-cream-live.yaml",
+  "reference": {
+   "winner": "chocoalm",
+   "totals": {
+    "chocodrk": 9,
+    "chocoalm": 8,
+    "chocohzn": 3,
+    "mango": 2,
+    "vanillafrnch": 1,
+    "vanillaclssc": 0,
+    "peach": 0
+   },
+   "finalists": [
+    "chocodrk",
+    "chocoalm"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "chocodrk": 1,
+     "chocoalm": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "03_lunch_veggie_vs_meat": {
+  "library_path": "method_comparisons/split_voting/_main/03_lunch_veggie_vs_meat.yaml",
+  "reference": {
+   "winner": "veggiecurry",
+   "totals": {
+    "veggiecurry": 306,
+    "tofustirfry": 276,
+    "gardensalad": 240,
+    "beefburger": 150
+   },
+   "finalists": [
+    "veggiecurry",
+    "tofustirfry"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "veggiecurry": 42,
+     "tofustirfry": 28
+    },
+    "equal_support": 30
+   }
+  }
+ },
+ "03a_c3_b3_style-bullet-vote": {
+  "library_path": "01_STAR/02_Examples/cases/03a_c3_b3_style-bullet-vote.yaml",
+  "reference": {
+   "winner": "vanilla",
+   "totals": {
+    "vanilla": 15,
+    "almond": 7,
+    "choco": 1
+   },
+   "finalists": [
+    "vanilla",
+    "almond"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "vanilla": 2,
+     "almond": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "03b_c3_b3_1_style-protest-vote": {
+  "library_path": "01_STAR/02_Examples/cases/03b_c3_b3_1_style-protest-vote.yaml",
+  "reference": {
+   "winner": "almond",
+   "totals": {
+    "almond": 2,
+    "vanilla": 1,
+    "choco": 0
+   },
+   "finalists": [
+    "almond",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "almond": 2,
+     "vanilla": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "03b_c3_b3_2_expand_style-protest-vote": {
+  "library_path": "01_STAR/02_Examples/cases/03b_c3_b3_2_expand_style-protest-vote.yaml",
+  "reference": {
+   "winner": "almond",
+   "totals": {
+    "almond": 4,
+    "vanilla": 2,
+    "choco": 0
+   },
+   "finalists": [
+    "almond",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "almond": 2,
+     "vanilla": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "03c_c6_b8_style-gallery": {
+  "library_path": "01_STAR/02_Examples/cases/03c_c6_b8_style-gallery.yaml",
+  "reference": {
+   "winner": "bianca",
+   "totals": {
+    "bianca": 34,
+    "frank": 25,
+    "allen": 15,
+    "desi": 11,
+    "edith": 7,
+    "chris": 0
+   },
+   "finalists": [
+    "bianca",
+    "frank"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bianca": 4,
+     "frank": 2
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "03d_c5_b5_style-gallery-five-more": {
+  "library_path": "01_STAR/02_Examples/cases/03d_c5_b5_style-gallery-five-more.yaml",
+  "reference": {
+   "winner": "clara",
+   "totals": {
+    "clara": 21,
+    "alice": 15,
+    "diego": 10,
+    "bruno": 6,
+    "erin": 6
+   },
+   "finalists": [
+    "clara",
+    "alice"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "clara": 2,
+     "alice": 0
+    },
+    "equal_support": 3
+   }
+  }
+ },
+ "04_c4_b3_runoff-confirms-leader": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/04_c4_b3_runoff-confirms-leader.yaml",
+  "reference": {
+   "winner": "blue",
+   "totals": {
+    "blue": 14,
+    "amber": 9,
+    "coral": 1,
+    "dune": 1
+   },
+   "finalists": [
+    "blue",
+    "amber"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "blue": 2,
+     "amber": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "04_c4_b47_noise-soup": {
+  "library_path": "06_Other/ballot_style_lab/cases/04_c4_b47_noise-soup.yaml",
+  "reference": {
+   "winner": "caleb",
+   "totals": {
+    "beth": 120,
+    "caleb": 113,
+    "dana": 112,
+    "aaron": 109
+   },
+   "finalists": [
+    "beth",
+    "caleb"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "beth": 16,
+     "caleb": 18
+    },
+    "equal_support": 13
+   }
+  },
+  "bettervoting": {
+   "election_id": "74pbyg",
+   "export": "04_c4_b47_noise-soup_bv_export.json",
+   "winner": "caleb",
+   "tie_break_type": "none"
+  }
+ },
+ "04_star_wars_vote_split": {
+  "library_path": "method_comparisons/split_voting/_main/04_star_wars_vote_split.yaml",
+  "reference": {
+   "winner": "leia",
+   "totals": {
+    "leia": 307,
+    "skywalker": 273,
+    "vader": 200
+   },
+   "finalists": [
+    "leia",
+    "skywalker"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "leia": 67,
+     "skywalker": 33
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "04b_c4_b3_display-options-all": {
+  "library_path": "01_STAR/02_Examples/cases/04b_c4_b3_display-options-all.yaml",
+  "reference": {
+   "winner": "strawberry",
+   "totals": {
+    "strawberry": 13,
+    "vanilla": 11,
+    "almond": 6,
+    "choco": 0
+   },
+   "finalists": [
+    "strawberry",
+    "vanilla"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "strawberry": 2,
+     "vanilla": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "05_c3_b38_squeeze-survives": {
+  "library_path": "06_Other/ballot_style_lab/cases/05_c3_b38_squeeze-survives.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "cora": 124,
+    "ben": 111,
+    "ava": 80
+   },
+   "finalists": [
+    "cora",
+    "ben"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cora": 18,
+     "ben": 19
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "td7jfy",
+   "export": "05_c3_b38_squeeze-survives_bv_export.json",
+   "winner": "ben",
+   "tie_break_type": "none"
+  }
+ },
+ "05_c3_b5_low-scores-bv1265": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/05_c3_b5_low-scores-bv1265.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "c": 7,
+    "a": 6,
+    "b": 4
+   },
+   "finalists": [
+    "c",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "c": 2,
+     "a": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "05a_c5_b3_unanimous-ballots": {
+  "library_path": "01_STAR/02_Examples/cases/05a_c5_b3_unanimous-ballots.yaml",
+  "reference": {
+   "winner": "andre",
+   "totals": {
+    "andre": 15,
+    "carmen": 12,
+    "david": 9,
+    "blake": 3,
+    "ella": 0
+   },
+   "finalists": [
+    "andre",
+    "carmen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "andre": 3,
+     "carmen": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "05a_residual_split_bullet-voting": {
+  "library_path": "method_comparisons/split_voting/_main/05a_residual_split_bullet-voting.yaml",
+  "reference": {
+   "winner": "cara",
+   "totals": {
+    "cara": 200,
+    "ada": 175,
+    "ben": 125
+   },
+   "finalists": [
+    "cara",
+    "ada"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cara": 40,
+     "ada": 35
+    },
+    "equal_support": 25
+   }
+  }
+ },
+ "05b_residual_split_expressive-fix": {
+  "library_path": "method_comparisons/split_voting/_main/05b_residual_split_expressive-fix.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 250,
+    "ben": 230,
+    "cara": 200
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ada": 35,
+     "ben": 25
+    },
+    "equal_support": 40
+   }
+  }
+ },
+ "06_c4_b24_narrow-bands": {
+  "library_path": "06_Other/ballot_style_lab/cases/06_c4_b24_narrow-bands.yaml",
+  "reference": {
+   "winner": "beige",
+   "totals": {
+    "azure": 61,
+    "beige": 61,
+    "coral": 61,
+    "dune": 57
+   },
+   "finalists": [
+    "beige",
+    "coral"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "five-star",
+     "tied": [
+      "azure",
+      "beige",
+      "coral"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "beige": 9,
+     "coral": 8
+    },
+    "equal_support": 7
+   }
+  },
+  "bettervoting": {
+   "election_id": "gyv2qt",
+   "export": "06_c4_b24_narrow-bands_bv_export.json",
+   "winner": "beige",
+   "tie_break_type": "five_star"
+  }
+ },
+ "06_sub_majority_not_spoiled": {
+  "library_path": "method_comparisons/split_voting/_main/06_sub_majority_not_spoiled.yaml",
+  "reference": {
+   "winner": "aspen",
+   "totals": {
+    "aspen": 180,
+    "birch": 142,
+    "cedar": 74
+   },
+   "finalists": [
+    "aspen",
+    "birch"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "aspen": 30,
+     "birch": 14
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "06a_c9_b3_large-field-equal-support": {
+  "library_path": "01_STAR/02_Examples/cases/06a_c9_b3_large-field-equal-support.yaml",
+  "reference": {
+   "winner": "carmen",
+   "totals": {
+    "carmen": 15,
+    "david": 14,
+    "helena": 12,
+    "gabe": 11,
+    "andre": 9,
+    "fernando": 9,
+    "blake": 3,
+    "ella": 3,
+    "ira": 1
+   },
+   "finalists": [
+    "carmen",
+    "david"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "carmen": 1,
+     "david": 0
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "06b_c9_runoff-overturns-leader": {
+  "library_path": "01_STAR/02_Examples/cases/06b_c9_runoff-overturns-leader.yaml",
+  "reference": {
+   "winner": "carmen",
+   "totals": {
+    "andre": 9,
+    "carmen": 6,
+    "blake": 4,
+    "david": 3,
+    "fernando": 3,
+    "gabe": 3,
+    "ella": 2,
+    "helena": 2,
+    "ira": 2
+   },
+   "finalists": [
+    "andre",
+    "carmen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "andre": 1,
+     "carmen": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "07d_apples_full_menu_star": {
+  "library_path": "method_comparisons/split_voting/_main/07d_apples_full_menu_star.yaml",
+  "reference": {
+   "winner": "gala",
+   "totals": {
+    "gala": 29,
+    "granny_smith": 24,
+    "fuji": 17,
+    "honeycrisp": 16,
+    "mcintosh": 16,
+    "pink_lady": 13,
+    "red_delicious": 12,
+    "banana": 11
+   },
+   "finalists": [
+    "gala",
+    "granny_smith"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "gala": 6,
+     "granny_smith": 3
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "vq78wk",
+   "export": "bv2293_vq78wk_bv_export.json",
+   "winner": "gala",
+   "tie_break_type": "none"
+  }
+ },
+ "08b_smallest_spoiler_star": {
+  "library_path": "method_comparisons/split_voting/_main/08b_smallest_spoiler_star.yaml",
+  "reference": {
+   "winner": "milk_chocolate",
+   "totals": {
+    "milk_chocolate": 20,
+    "dark_chocolate": 18,
+    "vanilla": 15
+   },
+   "finalists": [
+    "milk_chocolate",
+    "dark_chocolate"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "milk_chocolate": 4,
+     "dark_chocolate": 2
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "9cff2d",
+   "export": "bv2296_9cff2d_bv_export.json",
+   "winner": "milk_chocolate",
+   "tie_break_type": "none"
+  }
+ },
+ "09_c4_b100_tennessee-capital": {
+  "library_path": "01_STAR/02_Examples/cases/09_c4_b100_tennessee-capital.yaml",
+  "reference": {
+   "winner": "nashville",
+   "totals": {
+    "nashville": 394,
+    "chattanooga": 373,
+    "memphis": 326,
+    "knoxville": 307
+   },
+   "finalists": [
+    "nashville",
+    "chattanooga"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "nashville": 68,
+     "chattanooga": 32
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "09a_clones_are_voters_not_labels": {
+  "library_path": "method_comparisons/split_voting/_main/09a_clones_are_voters_not_labels.yaml",
+  "reference": {
+   "winner": "cola",
+   "totals": {
+    "cola": 17,
+    "lemonade": 17,
+    "sweet_tea": 16,
+    "diet_cola": 15,
+    "root_beer": 14,
+    "unsweet_tea": 13,
+    "sparkling_water": 12
+   },
+   "finalists": [
+    "cola",
+    "lemonade"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cola": 4,
+     "lemonade": 3
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "8xrpyp",
+   "export": "bv2295_8xrpyp_bv_export.json",
+   "winner": "cola",
+   "tie_break_type": "none"
+  }
+ },
+ "09b_same_ballots_grouped_by_label": {
+  "library_path": "method_comparisons/split_voting/_main/09b_same_ballots_grouped_by_label.yaml",
+  "reference": {
+   "winner": "cola",
+   "totals": {
+    "cola": 17,
+    "lemonade": 17,
+    "sweet_tea": 16,
+    "diet_cola": 15,
+    "root_beer": 14,
+    "unsweet_tea": 13,
+    "sparkling_water": 12
+   },
+   "finalists": [
+    "cola",
+    "lemonade"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cola": 4,
+     "lemonade": 3
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "8xrpyp",
+   "export": "bv2295_8xrpyp_bv_export.json",
+   "winner": "cola",
+   "tie_break_type": "none"
+  }
+ },
+ "6_factions": {
+  "library_path": "_notes/DRAFT_vote_splitting_options/6_factions.yaml",
+  "reference": {
+   "winner": "center1",
+   "totals": {
+    "center1": 25,
+    "center2": 23,
+    "center3": 21,
+    "center4": 21,
+    "right1": 17,
+    "left1": 15,
+    "left2": 15
+   },
+   "finalists": [
+    "center1",
+    "center2"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "center1": 5,
+     "center2": 4
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "BV_Library_star_condorcet_winner": {
+  "library_path": "method_comparisons/BV_Library/cases/BV_Library_star_condorcet_winner.yaml",
+  "reference": {
+   "winner": "allison",
+   "totals": {
+    "allison": 45,
+    "carmen": 31,
+    "bill": 22,
+    "doug": 10
+   },
+   "finalists": [
+    "allison",
+    "carmen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "allison": 7,
+     "carmen": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "BV_Library_star_runnerup_tie": {
+  "library_path": "method_comparisons/BV_Library/cases/BV_Library_star_runnerup_tie.yaml",
+  "reference": {
+   "winner": "allison",
+   "totals": {
+    "allison": 41,
+    "bill": 32,
+    "carmen": 32,
+    "doug": 12
+   },
+   "finalists": [
+    "allison",
+    "bill"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "bill",
+      "carmen"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "allison",
+      "bill"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "allison": 5,
+     "bill": 5
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "BV_Library_star_runoff": {
+  "library_path": "method_comparisons/BV_Library/cases/BV_Library_star_runoff.yaml",
+  "reference": {
+   "winner": "bill",
+   "totals": {
+    "bill": 9,
+    "allison": 2
+   },
+   "finalists": [
+    "bill",
+    "allison"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bill": 2,
+     "allison": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "BV_Library_star_runoff_score_tie_five_star": {
+  "library_path": "method_comparisons/BV_Library/cases/BV_Library_star_runoff_score_tie_five_star.yaml",
+  "reference": {
+   "winner": "allison",
+   "totals": {
+    "allison": 7,
+    "bill": 7
+   },
+   "finalists": [
+    "allison",
+    "bill"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "five-star",
+     "tied": [
+      "allison",
+      "bill"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "allison": 1,
+     "bill": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "BV_Library_star_runoff_tie_score_resolves": {
+  "library_path": "method_comparisons/BV_Library/cases/BV_Library_star_runoff_tie_score_resolves.yaml",
+  "reference": {
+   "winner": "bill",
+   "totals": {
+    "bill": 7,
+    "allison": 3
+   },
+   "finalists": [
+    "bill",
+    "allison"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "allison",
+      "bill"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "bill": 1,
+     "allison": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Black_Curtain_01_c3_b5_hidden-consensus": {
+  "library_path": "method_comparisons/black_curtain/cases/Black_Curtain_01_c3_b5_hidden-consensus.yaml",
+  "reference": {
+   "winner": "cal",
+   "totals": {
+    "bob": 20,
+    "cal": 15,
+    "ann": 10
+   },
+   "finalists": [
+    "bob",
+    "cal"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bob": 2,
+     "cal": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Black_Curtain_01b_c3_b5_dichotomous": {
+  "library_path": "method_comparisons/black_curtain/cases/Black_Curtain_01b_c3_b5_dichotomous.yaml",
+  "reference": {
+   "winner": "bob",
+   "totals": {
+    "bob": 25,
+    "cal": 15,
+    "ann": 10
+   },
+   "finalists": [
+    "bob",
+    "cal"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bob": 2,
+     "cal": 0
+    },
+    "equal_support": 3
+   }
+  }
+ },
+ "Black_Curtain_02_c3_b5_near-clones": {
+  "library_path": "method_comparisons/black_curtain/cases/Black_Curtain_02_c3_b5_near-clones.yaml",
+  "reference": {
+   "winner": "cal",
+   "totals": {
+    "cal": 23,
+    "ann": 22,
+    "bob": 0
+   },
+   "finalists": [
+    "cal",
+    "ann"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cal": 3,
+     "ann": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Black_Curtain_03_c3_b5_polarized-on-cal": {
+  "library_path": "method_comparisons/black_curtain/cases/Black_Curtain_03_c3_b5_polarized-on-cal.yaml",
+  "reference": {
+   "winner": "cal",
+   "totals": {
+    "ann": 22,
+    "cal": 15,
+    "bob": 2
+   },
+   "finalists": [
+    "ann",
+    "cal"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ann": 2,
+     "cal": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Black_Curtain_04_c4_b5_four-candidates": {
+  "library_path": "method_comparisons/black_curtain/cases/Black_Curtain_04_c4_b5_four-candidates.yaml",
+  "reference": {
+   "winner": "cal",
+   "totals": {
+    "cal": 15,
+    "bob": 14,
+    "dee": 11,
+    "ann": 10
+   },
+   "finalists": [
+    "cal",
+    "bob"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cal": 3,
+     "bob": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Flat_scores_ties_01_baseline_clean": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_01_baseline_clean.yaml",
+  "reference": {
+   "winner": "apple",
+   "totals": {
+    "apple": 10,
+    "banana": 6,
+    "cherry": 2
+   },
+   "finalists": [
+    "apple",
+    "banana"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "apple": 2,
+     "banana": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Flat_scores_ties_02_runoff_tie_2cand": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_02_runoff_tie_2cand.yaml",
+  "reference": {
+   "winner": "almond",
+   "totals": {
+    "almond": 10,
+    "brownie": 10
+   },
+   "finalists": [
+    "almond",
+    "brownie"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "almond",
+      "brownie"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "almond": 0,
+     "brownie": 0
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "Flat_scores_ties_03_runoff_tie_split": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_03_runoff_tie_split.yaml",
+  "reference": {
+   "winner": "athens",
+   "totals": {
+    "athens": 9,
+    "berlin": 9,
+    "cairo": 0
+   },
+   "finalists": [
+    "athens",
+    "berlin"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "athens",
+      "berlin"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "athens": 1,
+     "berlin": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Flat_scores_ties_04_scoring_tie_2way": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_04_scoring_tie_2way.yaml",
+  "reference": {
+   "winner": "aral",
+   "totals": {
+    "aral": 15,
+    "baikal": 8,
+    "crater": 8
+   },
+   "finalists": [
+    "aral",
+    "baikal"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "baikal",
+      "crater"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "aral": 3,
+     "baikal": 0
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "Flat_scores_ties_05_scoring_tie_3way_xmyf7k": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_05_scoring_tie_3way_xmyf7k.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 10,
+    "b": 10,
+    "c": 10,
+    "d": 8,
+    "e": 8
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 0,
+     "b": 0
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "Flat_scores_ties_06_scoring_tie_4way": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_06_scoring_tie_4way.yaml",
+  "reference": {
+   "winner": "ava",
+   "totals": {
+    "ava": 10,
+    "ben": 10,
+    "cara": 10,
+    "dan": 10,
+    "eve": 2
+   },
+   "finalists": [
+    "ava",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ava",
+      "ben",
+      "cara",
+      "dan"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ava",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ava": 0,
+     "ben": 0
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "Flat_scores_ties_07_fully_flat": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_07_fully_flat.yaml",
+  "reference": {
+   "winner": "ararat",
+   "totals": {
+    "ararat": 10,
+    "blanc": 10,
+    "cook": 10
+   },
+   "finalists": [
+    "ararat",
+    "blanc"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ararat",
+      "blanc",
+      "cook"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ararat",
+      "blanc"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ararat": 0,
+     "blanc": 0
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "Flat_scores_ties_08_all_flat_zero_count": {
+  "library_path": "01_STAR/09_Parked/Flat_scores_ties/cases/Flat_scores_ties_08_all_flat_zero_count.yaml",
+  "reference": {
+   "winner": "anchovy",
+   "totals": {
+    "anchovy": 15,
+    "basil": 15,
+    "caper": 15
+   },
+   "finalists": [
+    "anchovy",
+    "basil"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "anchovy",
+      "basil",
+      "caper"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "anchovy",
+      "basil"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "anchovy": 0,
+     "basil": 0
+    },
+    "equal_support": 5
+   }
+  }
+ },
+ "Runoff_01_confirms_leader_r2pvc9": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_01_confirms_leader_r2pvc9.yaml",
+  "reference": {
+   "winner": "aspen",
+   "totals": {
+    "aspen": 12,
+    "birch": 10,
+    "cedar": 1
+   },
+   "finalists": [
+    "aspen",
+    "birch"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "aspen": 2,
+     "birch": 1
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "r2pvc9",
+   "export": "Runoff_01_confirms_leader_r2pvc9_bv_export.json",
+   "winner": "aspen",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_02_atom_reversal_yx9447": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_02_atom_reversal_yx9447.yaml",
+  "reference": {
+   "winner": "boston",
+   "totals": {
+    "austin": 13,
+    "boston": 11,
+    "cairo": 2
+   },
+   "finalists": [
+    "austin",
+    "boston"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "austin": 1,
+     "boston": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "yx9447",
+   "export": "Runoff_02_atom_reversal_yx9447_bv_export.json",
+   "winner": "boston",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_03_enthusiasts_vs_majority_rkgtpk": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_03_enthusiasts_vs_majority_rkgtpk.yaml",
+  "reference": {
+   "winner": "eden",
+   "totals": {
+    "dakota": 22,
+    "eden": 15,
+    "flynn": 2,
+    "gale": 2,
+    "hazel": 1
+   },
+   "finalists": [
+    "dakota",
+    "eden"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "dakota": 2,
+     "eden": 3
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "rkgtpk",
+   "export": "Runoff_03_enthusiasts_vs_majority_rkgtpk_bv_export.json",
+   "winner": "eden",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_04_reversal_at_scale_bfjqmg": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_04_reversal_at_scale_bfjqmg.yaml",
+  "reference": {
+   "winner": "olive",
+   "totals": {
+    "maple": 39,
+    "olive": 33,
+    "pine": 6
+   },
+   "finalists": [
+    "maple",
+    "olive"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "maple": 3,
+     "olive": 6
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "bfjqmg",
+   "export": "Runoff_04_reversal_at_scale_bfjqmg_bv_export.json",
+   "winner": "olive",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_05_reversal_with_equal_support_xgkw3w": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_05_reversal_with_equal_support_xgkw3w.yaml",
+  "reference": {
+   "winner": "sage",
+   "totals": {
+    "rosa": 21,
+    "sage": 19,
+    "tulip": 3
+   },
+   "finalists": [
+    "rosa",
+    "sage"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "rosa": 1,
+     "sage": 2
+    },
+    "equal_support": 2
+   }
+  },
+  "bettervoting": {
+   "election_id": "xgkw3w",
+   "export": "Runoff_05_reversal_with_equal_support_xgkw3w_bv_export.json",
+   "winner": "sage",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_06_confirms_at_scale_d664xw": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_06_confirms_at_scale_d664xw.yaml",
+  "reference": {
+   "winner": "wren",
+   "totals": {
+    "wren": 21,
+    "yarrow": 13,
+    "zinnia": 6
+   },
+   "finalists": [
+    "wren",
+    "yarrow"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "wren": 4,
+     "yarrow": 1
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "d664xw",
+   "export": "Runoff_06_confirms_at_scale_d664xw_bv_export.json",
+   "winner": "wren",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_07_flat_ballot_bv_bug_tf73v9": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_07_flat_ballot_bv_bug_tf73v9.yaml",
+  "reference": {
+   "winner": "blair",
+   "totals": {
+    "alex": 16,
+    "blair": 14,
+    "cleo": 5
+   },
+   "finalists": [
+    "alex",
+    "blair"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alex": 1,
+     "blair": 2
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "tf73v9",
+   "export": "Runoff_07_flat_ballot_bv_bug_tf73v9_bv_export.json",
+   "winner": "blair",
+   "tie_break_type": "none"
+  }
+ },
+ "Runoff_08_ca_governor_reversal_gvdy42": {
+  "library_path": "01_STAR/04_Real_Elections/runoff_reversal_bv_cases/cases/Runoff_08_ca_governor_reversal_gvdy42.yaml",
+  "reference": {
+   "winner": "tom_steyer_d",
+   "totals": {
+    "alicia_olivia_lapp_r": 395,
+    "tom_steyer_d": 390,
+    "tom_woodard_l": 366,
+    "duane_terrence_loynes_jr._npp": 364,
+    "matt_mahan_d": 352,
+    "lukasz_adam_filinski_npp": 351,
+    "katie_porter_d": 348,
+    "lewis_herms_npp": 348,
+    "daniel_mercuri_npp": 345,
+    "jon_henderson_npp": 337,
+    "amanda_martin_npp": 335,
+    "leo_samuel_zacky_r": 334,
+    "elaine_culotti_npp": 334,
+    "xavier_becerra_d": 330,
+    "chad_bianco_r": 313,
+    "leo_naranjo_iv_r": 308,
+    "eric_swalwell_d": 186,
+    "betty_t._yee_d": 175,
+    "tony_k._thurmond_d": 139,
+    "antonio_villaraigosa_d": 135,
+    "ramsey_robinson_p_f": 95,
+    "steve_hilton_r": 80,
+    "carolina_buhler_d": 45,
+    "thunder_parley_d": 44,
+    "sophia_edum-a-sam_d": 40,
+    "derek_grasty_d": 39,
+    "raji_rab_d": 39,
+    "akinyemi_agbede_d": 38,
+    "matthew_chase_levy_d": 38,
+    "larry_azevedo_d": 37,
+    "mohammad_arif_d": 36,
+    "satish_rao_d": 35,
+    "gary_howard_kidgell_d": 32,
+    "barack_d._obama_shaw_d": 32,
+    "joel_e._jacob_d": 31,
+    "scott_p_shields_d": 31,
+    "james_athans_jr._r": 31,
+    "louis_a._de_barraicua_d": 30,
+    "erin_zez_zezulak_d": 29,
+    "margret_trowe_npp": 27,
+    "joseph_cabrera_npp": 20,
+    "naomi_bar-lev_npp": 17,
+    "serge_fiankan_npp": 17,
+    "christine_r._sarmiento_npp": 17,
+    "frederic_c._schultz_npp": 17,
+    "nancy_d._young_npp": 16,
+    "livingforgod_andcountry_demott_npp": 15,
+    "reza_safarnejad_npp": 14,
+    "max_fomin_npp": 13,
+    "anne_komarovsk_npp": 13,
+    "mauro_alberto_orozco_npp": 12,
+    "don_j._grundmann_npp": 11,
+    "dawit_kellel_npp": 11,
+    "brent_maupin_npp": 11,
+    "sam_sandak_npp": 11,
+    "gretha_sol_rzano_r": 4,
+    "tim_nelson_r": 3,
+    "randeep_s._dhillon_r": 2,
+    "david_zickefoose_r": 2,
+    "patricia_de_luca_basualdo_r": 1,
+    "rafael_m._hernandez_r": 0
+   },
+   "finalists": [
+    "alicia_olivia_lapp_r",
+    "tom_steyer_d"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alicia_olivia_lapp_r": 80,
+     "tom_steyer_d": 98
+    },
+    "equal_support": 141
+   }
+  },
+  "bettervoting": {
+   "election_id": "gvdy42",
+   "export": "Runoff_08_ca_governor_reversal_gvdy42_bv_export.json",
+   "winner": "tom_steyer_d",
+   "tie_break_type": "none"
+  }
+ },
+ "abstention_reconciliation_min_c2_b6": {
+  "library_path": "01_STAR/04_Real_Elections/pet_real_bv_election/cases/abstention_reconciliation_min_c2_b6.yaml",
+  "reference": {
+   "winner": "dog",
+   "totals": {
+    "dog": 14,
+    "cat": 10
+   },
+   "finalists": [
+    "dog",
+    "cat"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "dog": 2,
+     "cat": 1
+    },
+    "equal_support": 3
+   }
+  }
+ },
+ "abstentions": {
+  "library_path": "01_STAR/02_Examples/cases/abstentions.yaml",
+  "reference": {
+   "winner": "dog",
+   "totals": {
+    "dog": 14,
+    "cat": 10
+   },
+   "finalists": [
+    "dog",
+    "cat"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "dog": 2,
+     "cat": 1
+    },
+    "equal_support": 3
+   }
+  }
+ },
+ "b38b7fg_districting_combined": {
+  "library_path": "method_comparisons/districting_cost/cases/b38b7fg_districting_combined.yaml",
+  "reference": {
+   "winner": "cleo",
+   "totals": {
+    "cleo": 33,
+    "ana": 23,
+    "beto": 19
+   },
+   "finalists": [
+    "cleo",
+    "ana"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cleo": 6,
+     "ana": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "b38b7fg_districting_north": {
+  "library_path": "method_comparisons/districting_cost/cases/b38b7fg_districting_north.yaml",
+  "reference": {
+   "winner": "ana",
+   "totals": {
+    "ana": 23,
+    "cleo": 19,
+    "beto": 0
+   },
+   "finalists": [
+    "ana",
+    "cleo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ana": 3,
+     "cleo": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "b38b7fg_districting_south": {
+  "library_path": "method_comparisons/districting_cost/cases/b38b7fg_districting_south.yaml",
+  "reference": {
+   "winner": "beto",
+   "totals": {
+    "beto": 19,
+    "cleo": 14,
+    "ana": 0
+   },
+   "finalists": [
+    "beto",
+    "cleo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "beto": 3,
+     "cleo": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "best_pet_c7_b461": {
+  "library_path": "01_STAR/04_Real_Elections/pet_real_bv_election/cases/best_pet_c7_b461.yaml",
+  "reference": {
+   "winner": "dog",
+   "totals": {
+    "dog": 1807,
+    "cat": 1750,
+    "bird": 978,
+    "rabbit": 963,
+    "fish": 863,
+    "rat": 589,
+    "python": 449
+   },
+   "finalists": [
+    "dog",
+    "cat"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "dog": 190,
+     "cat": 173
+    },
+    "equal_support": 98
+   }
+  },
+  "bettervoting": {
+   "election_id": "pet",
+   "export": "best_pet_c7_b461_bv_export.json",
+   "winner": "dog",
+   "tie_break_type": "none"
+  }
+ },
+ "bhckrf7_range_of_scores": {
+  "library_path": "01_STAR/04_Real_Elections/abstain_bugs/cases/bhckrf7_range_of_scores.yaml",
+  "reference": {
+   "winner": "cal_creative",
+   "totals": {
+    "cal_creative": 2,
+    "bob_bossy": 1,
+    "ann_ambitious": 0
+   },
+   "finalists": [
+    "cal_creative",
+    "bob_bossy"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cal_creative": 1,
+     "bob_bossy": 0
+    },
+    "equal_support": 2
+   }
+  },
+  "bettervoting": {
+   "election_id": "hckrf7",
+   "export": "bhckrf7_range_of_scores_bv_export.json",
+   "winner": "cal_creative",
+   "tie_break_type": "none"
+  }
+ },
+ "brams_ex3_two_candidates_c2_b5": {
+  "library_path": "method_comparisons/brams_grading_paradox/cases/brams_ex3_two_candidates_c2_b5.yaml",
+  "reference": {
+   "winner": "beth",
+   "totals": {
+    "alan": 4,
+    "beth": 3
+   },
+   "finalists": [
+    "alan",
+    "beth"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alan": 2,
+     "beth": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "brams_ex6_three_winners_c3_b9": {
+  "library_path": "method_comparisons/brams_grading_paradox/cases/brams_ex6_three_winners_c3_b9.yaml",
+  "reference": {
+   "winner": "cole",
+   "totals": {
+    "amos": 11,
+    "bree": 10,
+    "cole": 10
+   },
+   "finalists": [
+    "amos",
+    "cole"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "bree",
+      "cole"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "amos": 2,
+     "cole": 3
+    },
+    "equal_support": 4
+   }
+  }
+ },
+ "brams_grading_paradox_c3_b3": {
+  "library_path": "method_comparisons/brams_grading_paradox/cases/brams_grading_paradox_c3_b3.yaml",
+  "reference": {
+   "winner": "baker",
+   "totals": {
+    "adams": 6,
+    "baker": 5,
+    "chen": 4
+   },
+   "finalists": [
+    "adams",
+    "baker"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "adams": 1,
+     "baker": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv11_6xhfp8_full_equal_support": {
+  "library_path": "01_STAR/04_Real_Elections/abstain_bugs/cases/bv11_6xhfp8_full_equal_support.yaml",
+  "reference": {
+   "winner": "ann",
+   "totals": {
+    "ann": 15,
+    "bob": 15
+   },
+   "finalists": [
+    "ann",
+    "bob"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ann",
+      "bob"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 0,
+     "bob": 0
+    },
+    "equal_support": 3
+   }
+  },
+  "bettervoting": {
+   "election_id": "6xhfp8",
+   "export": "bv11_6xhfp8_full_equal_support_bv_export.json",
+   "winner": "ann",
+   "tie_break_type": "random"
+  }
+ },
+ "bv126_ties_every_step_8fvd2x": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/bv126_ties_every_step_8fvd2x.yaml",
+  "reference": {
+   "winner": "amy",
+   "totals": {
+    "amy": 29,
+    "brian": 29,
+    "chuck": 29
+   },
+   "finalists": [
+    "amy",
+    "chuck"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "amy",
+      "brian",
+      "chuck"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "amy",
+      "chuck"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "amy": 1,
+     "chuck": 1
+    },
+    "equal_support": 5
+   }
+  },
+  "bettervoting": {
+   "election_id": "8fvd2x",
+   "export": "bv126_ties_every_step_8fvd2x_bv_export.json",
+   "winner": "amy",
+   "tie_break_type": "random"
+  }
+ },
+ "bv2132_ykjjhy_pet_star": {
+  "library_path": "method_comparisons/pet_poll_four_methods/cases/bv2132_ykjjhy_pet_star.yaml",
+  "reference": {
+   "winner": "cat",
+   "totals": {
+    "cat": 78,
+    "fish": 62,
+    "dog": 45
+   },
+   "finalists": [
+    "cat",
+    "fish"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cat": 15,
+     "fish": 7
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "ykjjhy",
+   "export": "bv2132_ykjjhy_pet_poll_four_methods_bv_export.json",
+   "winner": "cat",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2133_dyxrbr_pet2_star": {
+  "library_path": "method_comparisons/pet_poll_four_winners/cases/bv2133_dyxrbr_pet2_star.yaml",
+  "reference": {
+   "winner": "cat",
+   "totals": {
+    "cat": 84,
+    "fish": 72,
+    "dog": 71,
+    "bird": 66
+   },
+   "finalists": [
+    "cat",
+    "fish"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cat": 22,
+     "fish": 10
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "dyxrbr",
+   "export": "bv2133_dyxrbr_pet_poll_four_winners_bv_export.json",
+   "winner": "cat",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2137_ywckmg_star": {
+  "library_path": "method_comparisons/center_squeeze_bv2137/cases/bv2137_ywckmg_star.yaml",
+  "reference": {
+   "winner": "anderson",
+   "totals": {
+    "anderson": 340,
+    "reagan": 280,
+    "carter": 280
+   },
+   "finalists": [
+    "anderson",
+    "carter"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "carter",
+      "reagan"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "anderson": 65,
+     "carter": 35
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "ywckmg",
+   "export": "bv2137_ywckmg_bv_export.json",
+   "winner": "anderson",
+   "tie_break_type": "head_to_head"
+  }
+ },
+ "bv2138_cxrf8v_star": {
+  "library_path": "method_comparisons/no_condorcet_bv2138/cases/bv2138_cxrf8v_star.yaml",
+  "reference": {
+   "winner": "brad",
+   "totals": {
+    "abby": 2836,
+    "brad": 2780,
+    "cora": 2761,
+    "dave": 2738,
+    "erin": 2700
+   },
+   "finalists": [
+    "abby",
+    "brad"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "abby": 458,
+     "brad": 463
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "cxrf8v",
+   "export": "bv2138_cxrf8v_bv_export.json",
+   "winner": "brad",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2144_mxfmhm_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2144_mxfmhm_star.yaml",
+  "reference": {
+   "winner": "bo",
+   "totals": {
+    "bo": 25,
+    "ana": 19,
+    "cal": 19
+   },
+   "finalists": [
+    "bo",
+    "cal"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "ana",
+      "cal"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "bo": 5,
+     "cal": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "mxfmhm",
+   "export": "bv2144_mxfmhm_bv_export.json",
+   "winner": "bo",
+   "tie_break_type": "head_to_head"
+  }
+ },
+ "bv2145_6fj2kg_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2145_6fj2kg_star.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 53,
+    "ben": 51,
+    "cleo": 49
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ada": 9,
+     "ben": 8
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "6fj2kg",
+   "export": "bv2145_6fj2kg_bv_export.json",
+   "winner": "ada",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2146_krk2px_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2146_krk2px_star.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ben": 55,
+    "ada": 53,
+    "cleo": 45
+   },
+   "finalists": [
+    "ben",
+    "ada"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ben": 8,
+     "ada": 9
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "krk2px",
+   "export": "bv2146_krk2px_bv_export.json",
+   "winner": "ada",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2147_9gdrqg_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2147_9gdrqg_star.yaml",
+  "reference": {
+   "winner": "bruno",
+   "totals": {
+    "cora": 55,
+    "bruno": 51,
+    "alma": 47
+   },
+   "finalists": [
+    "cora",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cora": 7,
+     "bruno": 10
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "9gdrqg",
+   "export": "bv2147_9gdrqg_bv_export.json",
+   "winner": "bruno",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2148_h87k6v_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2148_h87k6v_star.yaml",
+  "reference": {
+   "winner": "bruno",
+   "totals": {
+    "bruno": 47,
+    "cora": 47,
+    "alma": 41
+   },
+   "finalists": [
+    "bruno",
+    "cora"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bruno": 8,
+     "cora": 7
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "h87k6v",
+   "export": "bv2148_h87k6v_bv_export.json",
+   "winner": "bruno",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2149_byk9v2_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2149_byk9v2_star.yaml",
+  "reference": {
+   "winner": "bruno",
+   "totals": {
+    "cora": 102,
+    "bruno": 98,
+    "alma": 88
+   },
+   "finalists": [
+    "cora",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cora": 14,
+     "bruno": 18
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "byk9v2",
+   "export": "bv2149_byk9v2_bv_export.json",
+   "winner": "bruno",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2150_dxg8pb_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2150_dxg8pb_star.yaml",
+  "reference": {
+   "winner": "beth",
+   "totals": {
+    "beth": 37,
+    "carl": 33,
+    "andy": 29
+   },
+   "finalists": [
+    "beth",
+    "carl"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "beth": 7,
+     "carl": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "dxg8pb",
+   "export": "bv2150_dxg8pb_bv_export.json",
+   "winner": "beth",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2151_97hbpw_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2151_97hbpw_star.yaml",
+  "reference": {
+   "winner": "beth",
+   "totals": {
+    "beth": 31,
+    "carl": 31,
+    "andy": 19
+   },
+   "finalists": [
+    "beth",
+    "carl"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "beth": 5,
+     "carl": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "97hbpw",
+   "export": "bv2151_97hbpw_bv_export.json",
+   "winner": "beth",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2155_cphxpt_tennessee_four_ways": {
+  "library_path": "method_comparisons/paradoxes_and_whoops/cases/bv2155_cphxpt_tennessee_four_ways.yaml",
+  "reference": {
+   "winner": "nashville",
+   "totals": {
+    "nashville": 310,
+    "chattanooga": 263,
+    "memphis": 236,
+    "knoxville": 197
+   },
+   "finalists": [
+    "nashville",
+    "chattanooga"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "nashville": 68,
+     "chattanooga": 32
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "cphxpt",
+   "export": "bv2155_cphxpt_bv_export.json",
+   "winner": "nashville",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2156_3grpbb_star_misses_condorcet": {
+  "library_path": "method_comparisons/paradoxes_and_whoops/cases/bv2156_3grpbb_star_misses_condorcet.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 310,
+    "bruno": 290,
+    "cleo": 275
+   },
+   "finalists": [
+    "ada",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ada": 40,
+     "bruno": 35
+    },
+    "equal_support": 25
+   }
+  },
+  "bettervoting": {
+   "election_id": "3grpbb",
+   "export": "bv2156_3grpbb_bv_export.json",
+   "winner": "ada",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2157_mmcmpy_condorcet_cycle_rps": {
+  "library_path": "method_comparisons/paradoxes_and_whoops/cases/bv2157_mmcmpy_condorcet_cycle_rps.yaml",
+  "reference": {
+   "winner": "rock",
+   "totals": {
+    "rock": 271,
+    "paper": 270,
+    "scissors": 259
+   },
+   "finalists": [
+    "rock",
+    "paper"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "rock": 67,
+     "paper": 33
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "mmcmpy",
+   "export": "bv2157_mmcmpy_bv_export.json",
+   "winner": "rock",
+   "tie_break_type": "none"
+  }
+ },
+ "bv215_26khr3_nota_wins": {
+  "library_path": "01_STAR/03_Criteria/none_of_the_above/cases/bv215_26khr3_nota_wins.yaml",
+  "reference": {
+   "winner": "none_of_the_above",
+   "totals": {
+    "none_of_the_above": 20,
+    "ada": 10,
+    "bruno": 2
+   },
+   "finalists": [
+    "none_of_the_above",
+    "ada"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "none_of_the_above": 4,
+     "ada": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "26khr3",
+   "export": "bv215_26khr3_nota_wins_bv_export.json",
+   "winner": "none_of_the_above",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2160_r6qc8h_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2160_r6qc8h_star.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 24,
+    "c": 24,
+    "a": 22,
+    "d": 14
+   },
+   "finalists": [
+    "b",
+    "c"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 5,
+     "c": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "r6qc8h",
+   "export": "bv2160_r6qc8h_bv_export.json",
+   "winner": "b",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2161_q3h4fk_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2161_q3h4fk_star.yaml",
+  "reference": {
+   "winner": "c",
+   "totals": {
+    "c": 23,
+    "b": 21,
+    "a": 19
+   },
+   "finalists": [
+    "c",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "c": 5,
+     "b": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "q3h4fk",
+   "export": "bv2161_q3h4fk_bv_export.json",
+   "winner": "c",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2162_4htk44_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2162_4htk44_star.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 407,
+    "a": 346,
+    "c": 312,
+    "d": 171
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 70,
+     "a": 33
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "4htk44",
+   "export": "bv2162_4htk44_bv_export.json",
+   "winner": "b",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2163_74j6vv_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2163_74j6vv_star.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 373,
+    "a": 329,
+    "c": 244,
+    "d": 171
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 53,
+     "a": 33
+    },
+    "equal_support": 17
+   }
+  },
+  "bettervoting": {
+   "election_id": "74j6vv",
+   "export": "bv2163_74j6vv_bv_export.json",
+   "winner": "b",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2164_xbqq8t_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2164_xbqq8t_star.yaml",
+  "reference": {
+   "winner": "arlo",
+   "totals": {
+    "bree": 126,
+    "arlo": 107,
+    "cole": 96,
+    "dana": 67
+   },
+   "finalists": [
+    "bree",
+    "arlo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bree": 14,
+     "arlo": 19
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "xbqq8t",
+   "export": "bv2164_xbqq8t_bv_export.json",
+   "winner": "arlo",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2165_9vxcj7_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2165_9vxcj7_star.yaml",
+  "reference": {
+   "winner": "boone",
+   "totals": {
+    "cass": 51,
+    "boone": 43,
+    "amy": 41
+   },
+   "finalists": [
+    "cass",
+    "boone"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cass": 7,
+     "boone": 8
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "9vxcj7",
+   "export": "bv2165_9vxcj7_bv_export.json",
+   "winner": "boone",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2166_b7b8dv_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2166_b7b8dv_star.yaml",
+  "reference": {
+   "winner": "cass",
+   "totals": {
+    "cass": 41,
+    "amy": 39,
+    "boone": 37
+   },
+   "finalists": [
+    "cass",
+    "amy"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cass": 9,
+     "amy": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "b7b8dv",
+   "export": "bv2166_b7b8dv_bv_export.json",
+   "winner": "cass",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2167_f3dxq9_star": {
+  "library_path": "method_comparisons/felsenthal_paradoxes/cases/bv2167_f3dxq9_star.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 35,
+    "a": 34,
+    "c": 32,
+    "d": 31
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 7,
+     "a": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "f3dxq9",
+   "export": "bv2167_f3dxq9_bv_export.json",
+   "winner": "b",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2168_6w2gq7_fairvote_40_15_40_moderate_cw": {
+  "library_path": "method_comparisons/fairvote_condorcet_claims/cases/bv2168_6w2gq7_fairvote_40_15_40_moderate_cw.yaml",
+  "reference": {
+   "winner": "moderate",
+   "totals": {
+    "liberal": 237,
+    "moderate": 236,
+    "conservative": 227
+   },
+   "finalists": [
+    "liberal",
+    "moderate"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "liberal": 45,
+     "moderate": 55
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "6w2gq7",
+   "export": "bv2168_6w2gq7_fairvote_40_15_40_moderate_cw_bv_export.json",
+   "winner": "moderate",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2169_2jrfpg_fairvote_shifted_left_liberal_cw": {
+  "library_path": "method_comparisons/fairvote_condorcet_claims/cases/bv2169_2jrfpg_fairvote_shifted_left_liberal_cw.yaml",
+  "reference": {
+   "winner": "liberal",
+   "totals": {
+    "liberal": 292,
+    "moderate": 236,
+    "conservative": 172
+   },
+   "finalists": [
+    "liberal",
+    "moderate"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "liberal": 56,
+     "moderate": 44
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "2jrfpg",
+   "export": "bv2169_2jrfpg_fairvote_shifted_left_liberal_cw_bv_export.json",
+   "winner": "liberal",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2170_pp2q4q_star": {
+  "library_path": "method_comparisons/symmetric_centrist_bv2170/cases/bv2170_pp2q4q_star.yaml",
+  "reference": {
+   "winner": "casey",
+   "totals": {
+    "casey": 312,
+    "avery": 294,
+    "blake": 294
+   },
+   "finalists": [
+    "casey",
+    "blake"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "avery",
+      "blake"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "casey": 53,
+     "blake": 47
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "pp2q4q",
+   "export": "bv2170_pp2q4q_bv_export.json",
+   "winner": "casey",
+   "tie_break_type": "random"
+  }
+ },
+ "bv2171_h93tm4_star": {
+  "library_path": "method_comparisons/symmetric_centrist_all_methods/cases/bv2171_h93tm4_star.yaml",
+  "reference": {
+   "winner": "casey",
+   "totals": {
+    "casey": 28,
+    "avery": 22,
+    "blake": 22
+   },
+   "finalists": [
+    "casey",
+    "avery"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "avery",
+      "blake"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "casey": 5,
+     "avery": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2172_bkwfjr_star": {
+  "library_path": "method_comparisons/symmetric_centrist_all_methods/cases/bv2172_bkwfjr_star.yaml",
+  "reference": {
+   "winner": "casey",
+   "totals": {
+    "casey": 312,
+    "avery": 294,
+    "blake": 294
+   },
+   "finalists": [
+    "casey",
+    "avery"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "avery",
+      "blake"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "casey": 53,
+     "avery": 47
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2173_gmfv4c_edelman_saari_cancellation": {
+  "library_path": "method_comparisons/edelman_condorcet_myth/cases/bv2173_gmfv4c_edelman_saari_cancellation.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ben": 257,
+    "ada": 233,
+    "cara": 77
+   },
+   "finalists": [
+    "ben",
+    "ada"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ben": 40,
+     "ada": 41
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2174_yyhr66_noshow_baseline": {
+  "library_path": "method_comparisons/participation_no_show/cases/bv2174_yyhr66_noshow_baseline.yaml",
+  "reference": {
+   "winner": "bruno",
+   "totals": {
+    "celia": 136,
+    "bruno": 122,
+    "april": 120
+   },
+   "finalists": [
+    "celia",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "celia": 20,
+     "bruno": 34
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2175_9dhv8y_noshow_showup": {
+  "library_path": "method_comparisons/participation_no_show/cases/bv2175_9dhv8y_noshow_showup.yaml",
+  "reference": {
+   "winner": "april",
+   "totals": {
+    "april": 160,
+    "bruno": 138,
+    "celia": 136
+   },
+   "finalists": [
+    "april",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "april": 44,
+     "bruno": 18
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2176_p8dp28_star": {
+  "library_path": "method_comparisons/postit_rcv_example/cases/bv2176_p8dp28_star.yaml",
+  "reference": {
+   "winner": "blue",
+   "totals": {
+    "purple": 46,
+    "blue": 44,
+    "pink": 44,
+    "green": 38
+   },
+   "finalists": [
+    "purple",
+    "blue"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "blue",
+      "pink"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "purple": 9,
+     "blue": 10
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "p8dp28",
+   "export": "bv2176_p8dp28_bv_export.json",
+   "winner": "blue",
+   "tie_break_type": "head_to_head"
+  }
+ },
+ "bv2178_8kg698_star": {
+  "library_path": "method_comparisons/postit_rcv_example/cases/bv2178_8kg698_star.yaml",
+  "reference": {
+   "winner": "blue",
+   "totals": {
+    "purple": 46,
+    "blue": 46,
+    "pink": 44,
+    "green": 36
+   },
+   "finalists": [
+    "blue",
+    "purple"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "blue": 10,
+     "purple": 9
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "8kg698",
+   "export": "bv2178_8kg698_bv_export.json",
+   "winner": "blue",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2180_fp62p2_ice_cream_ladder": {
+  "library_path": "01_STAR/03_Criteria/tie_break_ladder/cases/bv2180_fp62p2_ice_cream_ladder.yaml",
+  "reference": {
+   "winner": "strawberry",
+   "totals": {
+    "strawberry": 7,
+    "chocolate": 5,
+    "chocolate_chip": 5,
+    "vanilla": 5,
+    "fudge_brownie": 4,
+    "mango": 4
+   },
+   "finalists": [
+    "strawberry",
+    "chocolate_chip"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "five-star",
+     "tied": [
+      "chocolate",
+      "chocolate_chip",
+      "vanilla"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "chocolate_chip",
+      "strawberry"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "strawberry": 1,
+     "chocolate_chip": 1
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "fp62p2",
+   "export": "bv2180_fp62p2_ice_cream_ladder_bv_export.json",
+   "winner": "strawberry",
+   "tie_break_type": "five_star"
+  }
+ },
+ "bv2182_tg4779_faq_runoff_reversal": {
+  "library_path": "01_STAR/02_Examples/cases/bv2182_tg4779_faq_runoff_reversal.yaml",
+  "reference": {
+   "winner": "almond",
+   "totals": {
+    "berry": 44,
+    "almond": 35,
+    "cocoa": 10
+   },
+   "finalists": [
+    "berry",
+    "almond"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "berry": 3,
+     "almond": 6
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "tg4779",
+   "export": "bv2182_tg4779_faq_runoff_reversal_bv_export.json",
+   "winner": "almond",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2184_fyy886_lunch_vote": {
+  "library_path": "01_STAR/02_Examples/cases/bv2184_fyy886_lunch_vote.yaml",
+  "reference": {
+   "winner": "pizza",
+   "totals": {
+    "pizza": 17,
+    "sushi": 13,
+    "tacos": 11
+   },
+   "finalists": [
+    "pizza",
+    "sushi"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "pizza": 3,
+     "sushi": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "fyy886",
+   "export": "bv2184_fyy886_lunch_vote_bv_export.json",
+   "winner": "pizza",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2187_qrw6wb_ann-bob-cal": {
+  "library_path": "01_STAR/02_Examples/cases/bv2187_qrw6wb_ann-bob-cal.yaml",
+  "reference": {
+   "winner": "bob",
+   "totals": {
+    "bob": 12,
+    "ann": 8,
+    "cal": 7
+   },
+   "finalists": [
+    "bob",
+    "ann"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bob": 2,
+     "ann": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2206_7mckyg_fbc_honest_tepid_consensus": {
+  "library_path": "01_STAR/03_Criteria/favorite_betrayal/cases/bv2206_7mckyg_fbc_honest_tepid_consensus.yaml",
+  "reference": {
+   "winner": "clover",
+   "totals": {
+    "aster": 75,
+    "clover": 72,
+    "bluebell": 69
+   },
+   "finalists": [
+    "aster",
+    "clover"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "aster": 15,
+     "clover": 18
+    },
+    "equal_support": 24
+   }
+  },
+  "bettervoting": {
+   "election_id": "7mckyg",
+   "export": "bv2206_7mckyg_fbc_honest_tepid_consensus_bv_export.json",
+   "winner": "clover",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2207_b6xrdr_fbc_betrayal_pays": {
+  "library_path": "01_STAR/03_Criteria/favorite_betrayal/cases/bv2207_b6xrdr_fbc_betrayal_pays.yaml",
+  "reference": {
+   "winner": "bluebell",
+   "totals": {
+    "clover": 72,
+    "bluebell": 69,
+    "aster": 66
+   },
+   "finalists": [
+    "clover",
+    "bluebell"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "clover": 18,
+     "bluebell": 33
+    },
+    "equal_support": 6
+   }
+  },
+  "bettervoting": {
+   "election_id": "b6xrdr",
+   "export": "bv2207_b6xrdr_fbc_betrayal_pays_bv_export.json",
+   "winner": "bluebell",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2212_g3f7r2_cycle_spoiler": {
+  "library_path": "01_STAR/03_Criteria/iia_cycle_spoiler/cases/bv2212_g3f7r2_cycle_spoiler.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "alice": 71,
+    "ben": 60,
+    "carla": 53
+   },
+   "finalists": [
+    "alice",
+    "ben"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alice": 17,
+     "ben": 6
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "g3f7r2",
+   "export": "bv2212_g3f7r2_cycle_spoiler_bv_export.json",
+   "winner": "alice",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2213_k3fmwv_alaska_2022": {
+  "library_path": "method_comparisons/alaska_2022/cases/bv2213_k3fmwv_alaska_2022.yaml",
+  "reference": {
+   "winner": "begich",
+   "totals": {
+    "begich": 641,
+    "peltola": 480,
+    "palin": 451
+   },
+   "finalists": [
+    "begich",
+    "peltola"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "begich": 93,
+     "peltola": 84
+    },
+    "equal_support": 23
+   }
+  },
+  "bettervoting": {
+   "election_id": "k3fmwv",
+   "export": "bv2213_k3fmwv_alaska_2022_bv_export.json",
+   "winner": "begich",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2214_m3hb6y_alaska_2022_general": {
+  "library_path": "method_comparisons/alaska_2022_general/cases/bv2214_m3hb6y_alaska_2022_general.yaml",
+  "reference": {
+   "winner": "peltola",
+   "totals": {
+    "begich": 546,
+    "peltola": 526,
+    "palin": 416
+   },
+   "finalists": [
+    "begich",
+    "peltola"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "begich": 82,
+     "peltola": 101
+    },
+    "equal_support": 17
+   }
+  },
+  "bettervoting": {
+   "election_id": "m3hb6y",
+   "export": "bv2214_m3hb6y_alaska_2022_general_bv_export.json",
+   "winner": "peltola",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2215_2p33qq_minority_winner": {
+  "library_path": "method_comparisons/minority_winner/cases/bv2215_2p33qq_minority_winner.yaml",
+  "reference": {
+   "winner": "cleo",
+   "totals": {
+    "cleo": 433,
+    "ada": 236,
+    "ben": 198
+   },
+   "finalists": [
+    "cleo",
+    "ada"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cleo": 66,
+     "ada": 34
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "2p33qq",
+   "export": "bv2215_2p33qq_minority_winner_bv_export.json",
+   "winner": "cleo",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2219_36f4v2_equal_opposite_base": {
+  "library_path": "01_STAR/03_Criteria/equal_and_opposite/cases/bv2219_36f4v2_equal_opposite_base.yaml",
+  "reference": {
+   "winner": "comet",
+   "totals": {
+    "comet": 14,
+    "echo": 12,
+    "astra": 9,
+    "bolt": 7,
+    "dune": 3,
+    "flux": 1
+   },
+   "finalists": [
+    "comet",
+    "echo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "comet": 2,
+     "echo": 1
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "36f4v2",
+   "export": "bv2219_36f4v2_equal_opposite_base_bv_export.json",
+   "winner": "comet",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2220_q8q9m7_equal_opposite_plus_cancel": {
+  "library_path": "01_STAR/03_Criteria/equal_and_opposite/cases/bv2220_q8q9m7_equal_opposite_plus_cancel.yaml",
+  "reference": {
+   "winner": "comet",
+   "totals": {
+    "comet": 19,
+    "echo": 17,
+    "astra": 14,
+    "bolt": 12,
+    "dune": 8,
+    "flux": 6
+   },
+   "finalists": [
+    "comet",
+    "echo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "comet": 3,
+     "echo": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "q8q9m7",
+   "export": "bv2220_q8q9m7_equal_opposite_plus_cancel_bv_export.json",
+   "winner": "comet",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2221_2kcwbw_sincere": {
+  "library_path": "method_comparisons/star_5_1_0_challenge/cases/bv2221_2kcwbw_sincere.yaml",
+  "reference": {
+   "winner": "beth",
+   "totals": {
+    "beth": 310,
+    "ana": 250,
+    "cole": 235
+   },
+   "finalists": [
+    "beth",
+    "ana"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "beth": 52,
+     "ana": 48
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "2kcwbw",
+   "export": "bv2221_2kcwbw_sincere_bv_export.json",
+   "winner": "beth",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2222_rfyk46_510_thin_star": {
+  "library_path": "method_comparisons/star_5_1_0_challenge/cases/bv2222_rfyk46_510_thin_star.yaml",
+  "reference": {
+   "winner": "ana",
+   "totals": {
+    "ana": 245,
+    "cole": 235,
+    "beth": 120
+   },
+   "finalists": [
+    "ana",
+    "cole"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ana": 53,
+     "cole": 47
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "rfyk46",
+   "export": "bv2222_rfyk46_510_thin_star_bv_export.json",
+   "winner": "ana",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2223_dyh93j_510_real_star": {
+  "library_path": "method_comparisons/star_5_1_0_challenge/cases/bv2223_dyh93j_510_real_star.yaml",
+  "reference": {
+   "winner": "beth",
+   "totals": {
+    "ana": 225,
+    "beth": 200,
+    "cole": 175
+   },
+   "finalists": [
+    "ana",
+    "beth"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ana": 40,
+     "beth": 60
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "dyh93j",
+   "export": "bv2223_dyh93j_510_real_star_bv_export.json",
+   "winner": "beth",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2225_ywx39y_center_tolerated": {
+  "library_path": "method_comparisons/preference_vs_support/cases/bv2225_ywx39y_center_tolerated.yaml",
+  "reference": {
+   "winner": "alex",
+   "totals": {
+    "alex": 81,
+    "cole": 75,
+    "blair": 60
+   },
+   "finalists": [
+    "alex",
+    "cole"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alex": 21,
+     "cole": 15
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "ywx39y",
+   "export": "bv2225_ywx39y_center_tolerated_bv_export.json",
+   "winner": "alex",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2226_82gg36_center_supported": {
+  "library_path": "method_comparisons/preference_vs_support/cases/bv2226_82gg36_center_supported.yaml",
+  "reference": {
+   "winner": "blair",
+   "totals": {
+    "blair": 150,
+    "alex": 81,
+    "cole": 75
+   },
+   "finalists": [
+    "blair",
+    "alex"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "blair": 21,
+     "alex": 15
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "82gg36",
+   "export": "bv2226_82gg36_center_supported_bv_export.json",
+   "winner": "blair",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2227_3xgkck_honest_star": {
+  "library_path": "method_comparisons/favorite_betrayal_irv/cases/bv2227_3xgkck_honest_star.yaml",
+  "reference": {
+   "winner": "center",
+   "totals": {
+    "center": 120,
+    "right": 80,
+    "left": 72
+   },
+   "finalists": [
+    "center",
+    "right"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "center": 21,
+     "right": 13
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "3xgkck",
+   "export": "bv2227_3xgkck_honest_bv_export.json",
+   "winner": "center",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2229_7j2bqf_french_2017_honest": {
+  "library_path": "method_comparisons/fairvote_star_whitepaper/cases/bv2229_7j2bqf_french_2017_honest.yaml",
+  "reference": {
+   "winner": "macron",
+   "totals": {
+    "macron": 351,
+    "fillon": 298,
+    "melenchon": 203,
+    "lepen": 173
+   },
+   "finalists": [
+    "macron",
+    "fillon"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "macron": 51,
+     "fillon": 49
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "7j2bqf",
+   "export": "bv2229_7j2bqf_french_2017_honest_bv_export.json",
+   "winner": "macron",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2230_2hqmrd_french_2017_burial": {
+  "library_path": "method_comparisons/fairvote_star_whitepaper/cases/bv2230_2hqmrd_french_2017_burial.yaml",
+  "reference": {
+   "winner": "melenchon",
+   "totals": {
+    "melenchon": 399,
+    "fillon": 398,
+    "lepen": 321,
+    "macron": 130
+   },
+   "finalists": [
+    "melenchon",
+    "fillon"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "melenchon": 25,
+     "fillon": 24
+    },
+    "equal_support": 51
+   }
+  },
+  "bettervoting": {
+   "election_id": "2hqmrd",
+   "export": "bv2230_2hqmrd_french_2017_burial_bv_export.json",
+   "winner": "melenchon",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2231_b4yr3v_wa_2010_honest": {
+  "library_path": "method_comparisons/fairvote_star_whitepaper/cases/bv2231_b4yr3v_wa_2010_honest.yaml",
+  "reference": {
+   "winner": "berkey",
+   "totals": {
+    "berkey": 385,
+    "harper": 305,
+    "rieger": 160
+   },
+   "finalists": [
+    "berkey",
+    "harper"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "berkey": 60,
+     "harper": 40
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "b4yr3v",
+   "export": "bv2231_b4yr3v_wa_2010_honest_bv_export.json",
+   "winner": "berkey",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2232_24b623_wa_2010_burial": {
+  "library_path": "method_comparisons/fairvote_star_whitepaper/cases/bv2232_24b623_wa_2010_burial.yaml",
+  "reference": {
+   "winner": "harper",
+   "totals": {
+    "rieger": 320,
+    "harper": 305,
+    "berkey": 225
+   },
+   "finalists": [
+    "rieger",
+    "harper"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "rieger": 25,
+     "harper": 75
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "24b623",
+   "export": "bv2232_24b623_wa_2010_burial_bv_export.json",
+   "winner": "harper",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2256_c8h3tb_traditional_style": {
+  "library_path": "01_STAR/02_Examples/cases/bv2256_c8h3tb_traditional_style.yaml",
+  "reference": {
+   "winner": "ella",
+   "totals": {
+    "ella": 10,
+    "carmen": 5,
+    "andre": 0,
+    "blake": 0,
+    "david": 0
+   },
+   "finalists": [
+    "ella",
+    "carmen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ella": 2,
+     "carmen": 1
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "c8h3tb",
+   "export": "bv2256_c8h3tb_traditional_style_bv_export.json",
+   "winner": "ella",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2263_xw23m9_over_50_percent": {
+  "library_path": "01_STAR/02_Examples/cases/bv2263_xw23m9_over_50_percent.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 15,
+    "b": 1,
+    "c": 0
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 3,
+     "b": 0
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "xw23m9",
+   "export": "bv2263_xw23m9_over_50_percent_bv_export.json",
+   "winner": "a",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2275_6mcgkq_a0_plurality": {
+  "library_path": "method_comparisons/kim_ordinal_vs_cardinal/cases/bv2275_6mcgkq_a0_plurality.yaml",
+  "reference": {
+   "winner": "cocoa",
+   "totals": {
+    "cocoa": 64,
+    "almond": 48,
+    "berry": 32
+   },
+   "finalists": [
+    "cocoa",
+    "almond"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cocoa": 16,
+     "almond": 12
+    },
+    "equal_support": 8
+   }
+  }
+ },
+ "bv2275_6mcgkq_ahalf_borda": {
+  "library_path": "method_comparisons/kim_ordinal_vs_cardinal/cases/bv2275_6mcgkq_ahalf_borda.yaml",
+  "reference": {
+   "winner": "almond",
+   "totals": {
+    "almond": 78,
+    "berry": 74,
+    "cocoa": 64
+   },
+   "finalists": [
+    "almond",
+    "berry"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "almond": 19,
+     "berry": 17
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "bv2276_qhjyr2_second_finalist_tie": {
+  "library_path": "01_STAR/03_Criteria/tie_break_ladder/cases/bv2276_qhjyr2_second_finalist_tie.yaml",
+  "reference": {
+   "winner": "ana",
+   "totals": {
+    "ana": 15,
+    "ben": 14,
+    "cora": 14,
+    "dev": 11
+   },
+   "finalists": [
+    "ana",
+    "cora"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "ben",
+      "cora"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ana": 2,
+     "cora": 1
+    },
+    "equal_support": 2
+   }
+  },
+  "bettervoting": {
+   "election_id": "qhjyr2",
+   "export": "bv2276_qhjyr2_second_finalist_tie_bv_export.json",
+   "winner": "ana",
+   "tie_break_type": "head_to_head"
+  }
+ },
+ "bv2277_tqfdbg_mayor_star": {
+  "library_path": "method_comparisons/kissel_single_elimination_rcv/cases/bv2277_tqfdbg_mayor_star.yaml",
+  "reference": {
+   "winner": "cora",
+   "totals": {
+    "cora": 356,
+    "blake": 280,
+    "ada": 216,
+    "dean": 80
+   },
+   "finalists": [
+    "cora",
+    "blake"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cora": 69,
+     "blake": 31
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "tqfdbg",
+   "export": "bv2277_tqfdbg_bv_export.json",
+   "winner": "cora",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2278_8cdkkc_five_way_star": {
+  "library_path": "method_comparisons/kissel_single_elimination_rcv/cases/bv2278_8cdkkc_five_way_star.yaml",
+  "reference": {
+   "winner": "c",
+   "totals": {
+    "c": 3221,
+    "a": 2695,
+    "b": 1884,
+    "d": 1557,
+    "e": 45
+   },
+   "finalists": [
+    "c",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "c": 511,
+     "a": 489
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "8cdkkc",
+   "export": "bv2278_8cdkkc_bv_export.json",
+   "winner": "c",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2279_qywq7d_star": {
+  "library_path": "method_comparisons/majoritarian_vs_utilitarian/cases/bv2279_qywq7d_star.yaml",
+  "reference": {
+   "winner": "banana",
+   "totals": {
+    "orange": 12,
+    "banana": 9,
+    "apple": 4
+   },
+   "finalists": [
+    "orange",
+    "banana"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "orange": 1,
+     "banana": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "qywq7d",
+   "export": "bv2279_qywq7d_bv_export.json",
+   "winner": "banana",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2280_37yf8x_star": {
+  "library_path": "method_comparisons/ballot_expressiveness/cases/bv2280_37yf8x_star.yaml",
+  "reference": {
+   "winner": "finn",
+   "totals": {
+    "finn": 84,
+    "emma": 83,
+    "cleo": 81,
+    "dev": 80,
+    "gus": 80,
+    "ben": 75,
+    "hugo": 51,
+    "iris": 50,
+    "ada": 47
+   },
+   "finalists": [
+    "finn",
+    "emma"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "finn": 13,
+     "emma": 12
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "37yf8x",
+   "export": "bv2280_37yf8x_bv_export.json",
+   "winner": "finn",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2283_hb4qvv_all_equal_recheck": {
+  "library_path": "01_STAR/04_Real_Elections/pet_real_bv_election/cases/bv2283_hb4qvv_all_equal_recheck.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 14,
+    "b": 10
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 2,
+     "b": 1
+    },
+    "equal_support": 2
+   }
+  },
+  "bettervoting": {
+   "election_id": "hb4qvv",
+   "export": "bv2283_hb4qvv_all_equal_recheck_bv_export.json",
+   "winner": "a",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2284_8q3xcg_weak_mandate": {
+  "library_path": "01_STAR/01_Learn/reporting/cases/bv2284_8q3xcg_weak_mandate.yaml",
+  "reference": {
+   "winner": "beth",
+   "totals": {
+    "beth": 88,
+    "arlo": 68,
+    "colin": 51,
+    "dara": 39
+   },
+   "finalists": [
+    "beth",
+    "arlo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "beth": 43,
+     "arlo": 27
+    },
+    "equal_support": 30
+   }
+  },
+  "bettervoting": {
+   "election_id": "8q3xcg",
+   "export": "bv2284_8q3xcg_weak_mandate_bv_export.json",
+   "winner": "beth",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2286_p2wggg_a2_one_dog_star": {
+  "library_path": "method_comparisons/pet_poll_breed_split/cases/bv2286_p2wggg_a2_one_dog_star.yaml",
+  "reference": {
+   "winner": "dog",
+   "totals": {
+    "dog": 222,
+    "cat": 144,
+    "parrot": 58
+   },
+   "finalists": [
+    "dog",
+    "cat"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "dog": 34,
+     "cat": 26
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "p2wggg",
+   "export": "bv2286_p2wggg_bv_export.json",
+   "winner": "dog",
+   "tie_break_type": "none"
+  }
+ },
+ "bv2286_p2wggg_b4_three_dogs_star": {
+  "library_path": "method_comparisons/pet_poll_breed_split/cases/bv2286_p2wggg_b4_three_dogs_star.yaml",
+  "reference": {
+   "winner": "labrador",
+   "totals": {
+    "labrador": 188,
+    "golden_retriever": 180,
+    "german_shepherd": 150,
+    "cat": 144,
+    "parrot": 58
+   },
+   "finalists": [
+    "labrador",
+    "golden_retriever"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "labrador": 34,
+     "golden_retriever": 26
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "p2wggg",
+   "export": "bv2286_p2wggg_bv_export.json",
+   "winner": "labrador",
+   "tie_break_type": "none"
+  }
+ },
+ "bv655_jfrk9t_equal_opposition": {
+  "library_path": "01_STAR/04_Real_Elections/abstain_bugs/cases/bv655_jfrk9t_equal_opposition.yaml",
+  "reference": {
+   "winner": "option_1",
+   "totals": {
+    "option_1": 5,
+    "option_2": 0
+   },
+   "finalists": [
+    "option_1",
+    "option_2"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "option_1": 1,
+     "option_2": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "bv830_vb3xv2_no_condorcet_tie_score": {
+  "library_path": "01_STAR/03_Criteria/tie_break_ladder/cases/bv830_vb3xv2_no_condorcet_tie_score.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 7,
+    "c": 3,
+    "a": 0
+   },
+   "finalists": [
+    "b",
+    "c"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "b",
+      "c"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "b": 1,
+     "c": 1
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "vb3xv2",
+   "export": "bv830_vb3xv2_no_condorcet_tie_score_bv_export.json",
+   "winner": "b",
+   "tie_break_type": "score"
+  }
+ },
+ "bv95a_9m6rxr_favorite_survives_one_rival": {
+  "library_path": "01_STAR/03_Criteria/majority_criterion/cases/bv95a_9m6rxr_favorite_survives_one_rival.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "bruno": 22,
+    "ada": 15,
+    "cleo": 10
+   },
+   "finalists": [
+    "bruno",
+    "ada"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bruno": 2,
+     "ada": 3
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "9m6rxr",
+   "export": "bv95a_9m6rxr_favorite_survives_one_rival_bv_export.json",
+   "winner": "ada",
+   "tie_break_type": "none"
+  }
+ },
+ "bv95b_7pdq3r_favorite_loses_two_rivals": {
+  "library_path": "01_STAR/03_Criteria/majority_criterion/cases/bv95b_7pdq3r_favorite_loses_two_rivals.yaml",
+  "reference": {
+   "winner": "bruno",
+   "totals": {
+    "bruno": 22,
+    "cleo": 19,
+    "ada": 15
+   },
+   "finalists": [
+    "bruno",
+    "cleo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bruno": 3,
+     "cleo": 0
+    },
+    "equal_support": 2
+   }
+  },
+  "bettervoting": {
+   "election_id": "7pdq3r",
+   "export": "bv95b_7pdq3r_favorite_loses_two_rivals_bv_export.json",
+   "winner": "bruno",
+   "tie_break_type": "none"
+  }
+ },
+ "bxj8pxc_agriculture": {
+  "library_path": "01_STAR/04_Real_Elections/florida_2026_star_poll/cases/bxj8pxc_agriculture.yaml",
+  "reference": {
+   "winner": "matt_the_welder_rep",
+   "totals": {
+    "matt_the_welder_rep": 79,
+    "romagnano_dem": 39,
+    "simpson_rep": 23,
+    "gibson_npa": 20,
+    "olle_jr_rep": 7
+   },
+   "finalists": [
+    "matt_the_welder_rep",
+    "romagnano_dem"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "matt_the_welder_rep": 15,
+     "romagnano_dem": 8
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "bxj8pxc_attorney_general": {
+  "library_path": "01_STAR/04_Real_Elections/florida_2026_star_poll/cases/bxj8pxc_attorney_general.yaml",
+  "reference": {
+   "winner": "rodriguez_dem",
+   "totals": {
+    "rodriguez_dem": 50,
+    "lewis_dem": 46,
+    "uthmeier_rep": 38,
+    "leskovich_rep": 21
+   },
+   "finalists": [
+    "rodriguez_dem",
+    "lewis_dem"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "rodriguez_dem": 5,
+     "lewis_dem": 3
+    },
+    "equal_support": 17
+   }
+  }
+ },
+ "bxj8pxc_cfo": {
+  "library_path": "01_STAR/04_Real_Elections/florida_2026_star_poll/cases/bxj8pxc_cfo.yaml",
+  "reference": {
+   "winner": "smith_npa",
+   "totals": {
+    "smith_npa": 37,
+    "collige_rep": 26,
+    "ingoglia_rep": 23,
+    "gruters_rep": 21
+   },
+   "finalists": [
+    "smith_npa",
+    "collige_rep"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "smith_npa": 9,
+     "collige_rep": 5
+    },
+    "equal_support": 11
+   }
+  }
+ },
+ "bxj8pxc_senate": {
+  "library_path": "01_STAR/04_Real_Elections/florida_2026_star_poll/cases/bxj8pxc_senate.yaml",
+  "reference": {
+   "winner": "nixon_dem",
+   "totals": {
+    "nixon_dem": 57,
+    "vindman_dem": 47,
+    "moody_rep": 37,
+    "gillespie_npa": 23,
+    "rivera_rep": 16,
+    "gleason_rep": 8,
+    "perry_rep": 7
+   },
+   "finalists": [
+    "nixon_dem",
+    "vindman_dem"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "nixon_dem": 6,
+     "vindman_dem": 1
+    },
+    "equal_support": 18
+   }
+  }
+ },
+ "center_squeeze_star": {
+  "library_path": "method_comparisons/center_squeeze/cases/center_squeeze_star.yaml",
+  "reference": {
+   "winner": "center",
+   "totals": {
+    "center": 114,
+    "left": 111,
+    "right": 99
+   },
+   "finalists": [
+    "center",
+    "left"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "center": 15,
+     "left": 12
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "center_squeeze_voteline_1d": {
+  "library_path": "method_comparisons/center_squeeze/cases/center_squeeze_voteline_1d.yaml",
+  "reference": {
+   "winner": "green",
+   "totals": {
+    "green": 3620,
+    "yellow": 2428,
+    "red": 2249
+   },
+   "finalists": [
+    "green",
+    "yellow"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "green": 645,
+     "yellow": 353
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "chicken_star": {
+  "library_path": "method_comparisons/chicken_dilemma/cases/chicken_star.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 275,
+    "b": 265,
+    "c": 200
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 35,
+     "b": 25
+    },
+    "equal_support": 40
+   }
+  }
+ },
+ "condorcet_1788_star": {
+  "library_path": "method_comparisons/borda_condorcet_1788/cases/condorcet_1788_star.yaml",
+  "reference": {
+   "winner": "peter",
+   "totals": {
+    "paul": 37,
+    "peter": 32,
+    "james": 19
+   },
+   "finalists": [
+    "paul",
+    "peter"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "paul": 5,
+     "peter": 6
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "khcwm4",
+   "export": "condorcet_1788_star_bv_export.json",
+   "winner": "peter",
+   "tie_break_type": "none"
+  }
+ },
+ "count_simplicity_star_vs_irv": {
+  "library_path": "method_comparisons/_main/cases/count_simplicity_star_vs_irv.yaml",
+  "reference": {
+   "winner": "carmen",
+   "totals": {
+    "carmen": 170,
+    "andre": 148,
+    "blake": 123,
+    "dana": 95,
+    "evan": 64
+   },
+   "finalists": [
+    "carmen",
+    "andre"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "carmen": 31,
+     "andre": 9
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "crowded_field_c3_star": {
+  "library_path": "method_comparisons/crowded_field/cases/crowded_field_c3_star.yaml",
+  "reference": {
+   "winner": "diego",
+   "totals": {
+    "diego": 266,
+    "greta": 123,
+    "ana": 119
+   },
+   "finalists": [
+    "diego",
+    "greta"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "diego": 50,
+     "greta": 15
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "crowded_field_c5_star": {
+  "library_path": "method_comparisons/crowded_field/cases/crowded_field_c5_star.yaml",
+  "reference": {
+   "winner": "diego",
+   "totals": {
+    "diego": 244,
+    "elsa": 220,
+    "bruno": 196,
+    "ana": 119,
+    "greta": 111
+   },
+   "finalists": [
+    "diego",
+    "elsa"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "diego": 38,
+     "elsa": 27
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "crowded_field_c7_star": {
+  "library_path": "method_comparisons/crowded_field/cases/crowded_field_c7_star.yaml",
+  "reference": {
+   "winner": "clara",
+   "totals": {
+    "clara": 225,
+    "diego": 219,
+    "elsa": 208,
+    "felix": 208,
+    "bruno": 196,
+    "ana": 119,
+    "greta": 111
+   },
+   "finalists": [
+    "clara",
+    "diego"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "clara": 23,
+     "diego": 17
+    },
+    "equal_support": 25
+   }
+  }
+ },
+ "csv_ambiguity_ex1_c4_b8": {
+  "library_path": "01_STAR/02_Examples/cases/csv_ambiguity_ex1_c4_b8.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 3,
+    "c": 1,
+    "d": 1,
+    "a": 0
+   },
+   "finalists": [
+    "b",
+    "c"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "b": 3,
+     "c": 1
+    },
+    "equal_support": 4
+   }
+  }
+ },
+ "cycle_C03_fewV15_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C03_fewV15_noise_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 42,
+    "b": 41,
+    "c": 34
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 7,
+     "b": 7
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "cycle_C03_fewV15_noise_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C03_fewV15_noise_2.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 40,
+    "c": 40,
+    "b": 32
+   },
+   "finalists": [
+    "a",
+    "c"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "c"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 7,
+     "c": 7
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "cycle_C03_medV45_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C03_medV45_noise_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "b": 129,
+    "a": 125,
+    "c": 115
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 17,
+     "a": 19
+    },
+    "equal_support": 9
+   }
+  }
+ },
+ "cycle_C05_fewV15_noise_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C05_fewV15_noise_2.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 45,
+    "e": 43,
+    "d": 40,
+    "b": 38,
+    "c": 38
+   },
+   "finalists": [
+    "a",
+    "e"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "a",
+      "e"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 7,
+     "e": 7
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "cycle_C05_fewV28_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C05_fewV28_bloc_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 70,
+    "c": 70,
+    "e": 70,
+    "b": 42,
+    "d": 42
+   },
+   "finalists": [
+    "e",
+    "a"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "five-star",
+     "tied": [
+      "a",
+      "c",
+      "e"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "five-star",
+     "tied": [
+      "a",
+      "e"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "e": 14,
+     "a": 14
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "cycle_C05_medV45_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C05_medV45_noise_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 119,
+    "e": 118,
+    "b": 117,
+    "c": 114,
+    "d": 104
+   },
+   "finalists": [
+    "a",
+    "e"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 21,
+     "e": 17
+    },
+    "equal_support": 7
+   }
+  }
+ },
+ "cycle_C05_medV45_noise_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C05_medV45_noise_2.yaml",
+  "reference": {
+   "winner": "d",
+   "totals": {
+    "d": 116,
+    "b": 115,
+    "c": 108,
+    "e": 104,
+    "a": 92
+   },
+   "finalists": [
+    "d",
+    "b"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "b",
+      "d"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "d": 20,
+     "b": 20
+    },
+    "equal_support": 5
+   }
+  }
+ },
+ "cycle_C07_fewV15_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C07_fewV15_noise_1.yaml",
+  "reference": {
+   "winner": "d",
+   "totals": {
+    "d": 42,
+    "a": 40,
+    "b": 37,
+    "c": 35,
+    "g": 35,
+    "e": 34,
+    "f": 32
+   },
+   "finalists": [
+    "d",
+    "a"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "a",
+      "d"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "d": 5,
+     "a": 5
+    },
+    "equal_support": 5
+   }
+  }
+ },
+ "cycle_C10_fewV15_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_fewV15_noise_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 48,
+    "c": 44,
+    "h": 44,
+    "e": 42,
+    "f": 40,
+    "d": 35,
+    "g": 33,
+    "b": 31,
+    "i": 31,
+    "j": 28
+   },
+   "finalists": [
+    "a",
+    "c"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "head-to-head",
+     "tied": [
+      "c",
+      "h"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 6,
+     "c": 4
+    },
+    "equal_support": 5
+   }
+  }
+ },
+ "cycle_C10_fewV15_noise_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_fewV15_noise_2.yaml",
+  "reference": {
+   "winner": "j",
+   "totals": {
+    "f": 42,
+    "j": 40,
+    "g": 38,
+    "d": 37,
+    "e": 37,
+    "h": 37,
+    "i": 37,
+    "b": 34,
+    "c": 32,
+    "a": 27
+   },
+   "finalists": [
+    "f",
+    "j"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "f": 6,
+     "j": 7
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "cycle_C10_fewV28_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_fewV28_bloc_1.yaml",
+  "reference": {
+   "winner": "c",
+   "totals": {
+    "c": 119,
+    "d": 119,
+    "f": 119,
+    "e": 105,
+    "h": 105,
+    "j": 98,
+    "i": 84,
+    "g": 63,
+    "b": 56,
+    "a": 42
+   },
+   "finalists": [
+    "c",
+    "d"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "c",
+      "d",
+      "f"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "c",
+      "d"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "c": 0,
+     "d": 0
+    },
+    "equal_support": 28
+   }
+  }
+ },
+ "cycle_C10_fewV29_bloc_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_fewV29_bloc_2.yaml",
+  "reference": {
+   "winner": "c",
+   "totals": {
+    "a": 107,
+    "c": 107,
+    "f": 107,
+    "i": 105,
+    "b": 100,
+    "g": 100,
+    "d": 96,
+    "e": 96,
+    "h": 56,
+    "j": 45
+   },
+   "finalists": [
+    "c",
+    "f"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "five-star",
+     "tied": [
+      "a",
+      "c",
+      "f"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "c",
+      "f"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "c": 0,
+     "f": 0
+    },
+    "equal_support": 29
+   }
+  }
+ },
+ "cycle_C10_medV149_bloc_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_medV149_bloc_2.yaml",
+  "reference": {
+   "winner": "i",
+   "totals": {
+    "a": 585,
+    "i": 534,
+    "h": 519,
+    "c": 469,
+    "j": 446,
+    "g": 443,
+    "f": 355,
+    "e": 320,
+    "d": 238,
+    "b": 225
+   },
+   "finalists": [
+    "a",
+    "i"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 50,
+     "i": 99
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "cycle_C10_medV45_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_medV45_noise_1.yaml",
+  "reference": {
+   "winner": "e",
+   "totals": {
+    "a": 130,
+    "e": 129,
+    "c": 128,
+    "g": 128,
+    "i": 121,
+    "j": 119,
+    "d": 109,
+    "f": 109,
+    "b": 108,
+    "h": 108
+   },
+   "finalists": [
+    "a",
+    "e"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 17,
+     "e": 18
+    },
+    "equal_support": 10
+   }
+  }
+ },
+ "cycle_C10_medV45_noise_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/cycle_C10_medV45_noise_2.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 124,
+    "g": 123,
+    "i": 122,
+    "c": 119,
+    "e": 118,
+    "j": 118,
+    "d": 113,
+    "h": 108,
+    "f": 106,
+    "b": 97
+   },
+   "finalists": [
+    "a",
+    "g"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "a",
+      "g"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 18,
+     "g": 18
+    },
+    "equal_support": 9
+   }
+  }
+ },
+ "dark_horse_star": {
+  "library_path": "method_comparisons/dark_horse_borda/cases/dark_horse_star.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 236,
+    "b": 232,
+    "c": 198,
+    "d": 0
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 34,
+     "b": 33
+    },
+    "equal_support": 33
+   }
+  }
+ },
+ "darkhorse_C03_fewV15_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C03_fewV15_noise_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 50,
+    "b": 49,
+    "c": 48
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 7,
+     "b": 5
+    },
+    "equal_support": 3
+   }
+  }
+ },
+ "darkhorse_C05_largeV599_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C05_largeV599_bloc_1.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 1550,
+    "b": 1445,
+    "c": 1401,
+    "e": 1379,
+    "d": 1060
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 342,
+     "b": 257
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "darkhorse_C07_fewV30_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C07_fewV30_bloc_1.yaml",
+  "reference": {
+   "winner": "d",
+   "totals": {
+    "d": 114,
+    "a": 108,
+    "c": 96,
+    "b": 90,
+    "f": 90,
+    "g": 54,
+    "e": 0
+   },
+   "finalists": [
+    "d",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "d": 18,
+     "a": 12
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "darkhorse_C07_largeV597_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C07_largeV597_bloc_1.yaml",
+  "reference": {
+   "winner": "d",
+   "totals": {
+    "d": 2523,
+    "c": 2313,
+    "e": 2230,
+    "b": 1852,
+    "a": 1319,
+    "f": 813,
+    "g": 613
+   },
+   "finalists": [
+    "d",
+    "c"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "d": 210,
+     "c": 0
+    },
+    "equal_support": 387
+   }
+  }
+ },
+ "darkhorse_C07_largeV598_bloc_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C07_largeV598_bloc_2.yaml",
+  "reference": {
+   "winner": "e",
+   "totals": {
+    "f": 2226,
+    "e": 2176,
+    "a": 2132,
+    "g": 1910,
+    "d": 1362,
+    "c": 1240,
+    "b": 592
+   },
+   "finalists": [
+    "f",
+    "e"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "f": 216,
+     "e": 382
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "darkhorse_C07_medV147_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C07_medV147_bloc_1.yaml",
+  "reference": {
+   "winner": "f",
+   "totals": {
+    "c": 461,
+    "f": 450,
+    "d": 445,
+    "e": 434,
+    "a": 364,
+    "g": 220,
+    "b": 151
+   },
+   "finalists": [
+    "c",
+    "f"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "c": 23,
+     "f": 35
+    },
+    "equal_support": 89
+   }
+  }
+ },
+ "darkhorse_C07_medV45_noise_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C07_medV45_noise_1.yaml",
+  "reference": {
+   "winner": "e",
+   "totals": {
+    "e": 122,
+    "g": 115,
+    "a": 111,
+    "d": 105,
+    "f": 103,
+    "c": 97,
+    "b": 85
+   },
+   "finalists": [
+    "e",
+    "g"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "e": 20,
+     "g": 13
+    },
+    "equal_support": 12
+   }
+  }
+ },
+ "darkhorse_C10_largeV598_bloc_1": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C10_largeV598_bloc_1.yaml",
+  "reference": {
+   "winner": "g",
+   "totals": {
+    "g": 1929,
+    "c": 1862,
+    "a": 1837,
+    "h": 1837,
+    "b": 1781,
+    "e": 1751,
+    "j": 1725,
+    "d": 1707,
+    "f": 1647,
+    "i": 876
+   },
+   "finalists": [
+    "g",
+    "c"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "g": 354,
+     "c": 244
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "darkhorse_C10_largeV599_bloc_2": {
+  "library_path": "05_Ranked_Robin/02_Examples/star_vs_rr_divergence/darkhorse_C10_largeV599_bloc_2.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 2495,
+    "f": 2495,
+    "e": 2289,
+    "c": 2194,
+    "j": 2194,
+    "i": 1951,
+    "h": 1793,
+    "a": 1753,
+    "g": 959,
+    "d": 173
+   },
+   "finalists": [
+    "b",
+    "f"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "b",
+      "f"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "b": 0,
+     "f": 0
+    },
+    "equal_support": 599
+   }
+  }
+ },
+ "dead_rung_scoring_dead_cap2": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/dead_rung_scoring_dead_cap2.yaml",
+  "reference": {
+   "winner": "ann",
+   "totals": {
+    "ann": 4,
+    "ben": 2,
+    "cara": 2
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 1,
+     "ben": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "dead_rung_scoring_dead_cap3": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/dead_rung_scoring_dead_cap3.yaml",
+  "reference": {
+   "winner": "ann",
+   "totals": {
+    "ann": 6,
+    "ben": 3,
+    "cara": 3
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 1,
+     "ben": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "dead_rung_scoring_dead_cap4": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/dead_rung_scoring_dead_cap4.yaml",
+  "reference": {
+   "winner": "ann",
+   "totals": {
+    "ann": 8,
+    "ben": 4,
+    "cara": 4
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 1,
+     "ben": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "display_options_demo": {
+  "library_path": "01_STAR/02_Examples/cases/display_options_demo.yaml",
+  "reference": {
+   "winner": "don",
+   "totals": {
+    "bob": 17,
+    "don": 17,
+    "ann": 12,
+    "cal": 8
+   },
+   "finalists": [
+    "bob",
+    "don"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bob": 1,
+     "don": 2
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "edelman_perfect_component_c3_b30": {
+  "library_path": "method_comparisons/edelman_condorcet_myth/cases/edelman_perfect_component_c3_b30.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 70,
+    "ben": 70,
+    "cara": 70
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 20,
+     "ben": 10
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "equal_rank_clone_with": {
+  "library_path": "method_comparisons/equal_rank_irv/cases/equal_rank_clone_with.yaml",
+  "reference": {
+   "winner": "alma",
+   "totals": {
+    "alma": 189,
+    "chen": 165,
+    "costa": 165,
+    "bruno": 60
+   },
+   "finalists": [
+    "alma",
+    "chen"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "chen",
+      "costa"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "alma": 12,
+     "chen": 6
+    },
+    "equal_support": 27
+   }
+  }
+ },
+ "equal_rank_clone_without": {
+  "library_path": "method_comparisons/equal_rank_irv/cases/equal_rank_clone_without.yaml",
+  "reference": {
+   "winner": "alma",
+   "totals": {
+    "alma": 189,
+    "chen": 165,
+    "bruno": 60
+   },
+   "finalists": [
+    "alma",
+    "chen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alma": 12,
+     "chen": 6
+    },
+    "equal_support": 27
+   }
+  }
+ },
+ "equal_rank_cohesive_consecutive": {
+  "library_path": "method_comparisons/equal_rank_irv/cases/equal_rank_cohesive_consecutive.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "alice": 334,
+    "delia": 332,
+    "bilal": 330,
+    "cato": 330
+   },
+   "finalists": [
+    "alice",
+    "delia"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alice": 38,
+     "delia": 36
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "equal_rank_cohesive_wide_gaps": {
+  "library_path": "method_comparisons/equal_rank_irv/cases/equal_rank_cohesive_wide_gaps.yaml",
+  "reference": {
+   "winner": "delia",
+   "totals": {
+    "delia": 240,
+    "bilal": 220,
+    "cato": 220,
+    "alice": 190
+   },
+   "finalists": [
+    "delia",
+    "bilal"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "bilal",
+      "cato"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "delia": 30,
+     "bilal": 28
+    },
+    "equal_support": 16
+   }
+  }
+ },
+ "equal_rank_five_voters": {
+  "library_path": "method_comparisons/equal_rank_irv/cases/equal_rank_five_voters.yaml",
+  "reference": {
+   "winner": "aida",
+   "totals": {
+    "aida": 20,
+    "chloe": 16,
+    "bram": 15,
+    "dante": 10
+   },
+   "finalists": [
+    "aida",
+    "chloe"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "aida": 3,
+     "chloe": 1
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "equal_rank_majority_alternative": {
+  "library_path": "method_comparisons/equal_rank_irv/cases/equal_rank_majority_alternative.yaml",
+  "reference": {
+   "winner": "basil",
+   "totals": {
+    "basil": 894,
+    "cora": 550,
+    "amira": 510,
+    "dmitri": 340
+   },
+   "finalists": [
+    "basil",
+    "cora"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "basil": 150,
+     "cora": 50
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "equal_support_runoff_demo": {
+  "library_path": "01_STAR/02_Examples/cases/equal_support_runoff_demo.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 375,
+    "b": 305,
+    "c": 125
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 35,
+     "b": 0
+    },
+    "equal_support": 65
+   }
+  }
+ },
+ "ex01_district_combined": {
+  "library_path": "01_STAR/05_Practice/cases/ex01_district_combined.yaml",
+  "reference": {
+   "winner": "carmen",
+   "totals": {
+    "avery": 70,
+    "carmen": 64,
+    "elena": 50,
+    "blake": 33,
+    "diego": 33
+   },
+   "finalists": [
+    "avery",
+    "carmen"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "avery": 8,
+     "carmen": 10
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "923q3d",
+   "export": "ex01_district_combined_bv_export.json",
+   "winner": "carmen",
+   "tie_break_type": "none"
+  }
+ },
+ "ex01_district_east": {
+  "library_path": "01_STAR/05_Practice/cases/ex01_district_east.yaml",
+  "reference": {
+   "winner": "avery",
+   "totals": {
+    "avery": 35,
+    "diego": 33,
+    "carmen": 32,
+    "elena": 25,
+    "blake": 0
+   },
+   "finalists": [
+    "avery",
+    "diego"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "avery": 1,
+     "diego": 0
+    },
+    "equal_support": 8
+   }
+  },
+  "bettervoting": {
+   "election_id": "rhbfj7",
+   "export": "ex01_district_east_bv_export.json",
+   "winner": "avery",
+   "tie_break_type": "none"
+  }
+ },
+ "ex01_district_west": {
+  "library_path": "01_STAR/05_Practice/cases/ex01_district_west.yaml",
+  "reference": {
+   "winner": "avery",
+   "totals": {
+    "avery": 35,
+    "blake": 33,
+    "carmen": 32,
+    "elena": 25,
+    "diego": 0
+   },
+   "finalists": [
+    "avery",
+    "blake"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "avery": 1,
+     "blake": 0
+    },
+    "equal_support": 8
+   }
+  },
+  "bettervoting": {
+   "election_id": "d3b9wc",
+   "export": "ex01_district_west_bv_export.json",
+   "winner": "avery",
+   "tie_break_type": "none"
+  }
+ },
+ "ex02_bella_exits": {
+  "library_path": "01_STAR/05_Practice/cases/ex02_bella_exits.yaml",
+  "reference": {
+   "winner": "chris",
+   "totals": {
+    "alex": 27,
+    "chris": 24,
+    "eli": 22,
+    "dana": 20
+   },
+   "finalists": [
+    "alex",
+    "chris"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alex": 3,
+     "chris": 6
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "ex02_nine_ballots": {
+  "library_path": "01_STAR/05_Practice/cases/ex02_nine_ballots.yaml",
+  "reference": {
+   "winner": "alex",
+   "totals": {
+    "alex": 27,
+    "bella": 25,
+    "chris": 24,
+    "eli": 22,
+    "dana": 20
+   },
+   "finalists": [
+    "alex",
+    "bella"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alex": 6,
+     "bella": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "ex02_tenth_ballot": {
+  "library_path": "01_STAR/05_Practice/cases/ex02_tenth_ballot.yaml",
+  "reference": {
+   "winner": "chris",
+   "totals": {
+    "alex": 32,
+    "chris": 26,
+    "bella": 25,
+    "eli": 22,
+    "dana": 20
+   },
+   "finalists": [
+    "alex",
+    "chris"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alex": 4,
+     "chris": 6
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "ex03_five_verdicts": {
+  "library_path": "01_STAR/05_Practice/cases/ex03_five_verdicts.yaml",
+  "reference": {
+   "winner": "cherry",
+   "totals": {
+    "cherry": 34,
+    "apple": 20,
+    "banana": 17
+   },
+   "finalists": [
+    "cherry",
+    "apple"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cherry": 5,
+     "apple": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "ywqhq4",
+   "export": "ex03_five_verdicts_bv_export.json",
+   "winner": "cherry",
+   "tie_break_type": "none"
+  }
+ },
+ "ex04_olympics_1994": {
+  "library_path": "01_STAR/05_Practice/cases/ex04_olympics_1994.yaml",
+  "reference": {
+   "winner": "baiul",
+   "totals": {
+    "kerrigan": 35,
+    "baiul": 33,
+    "lu": 13
+   },
+   "finalists": [
+    "kerrigan",
+    "baiul"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "kerrigan": 4,
+     "baiul": 5
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "ex05_center_squeeze": {
+  "library_path": "01_STAR/05_Practice/cases/ex05_center_squeeze.yaml",
+  "reference": {
+   "winner": "brook",
+   "totals": {
+    "brook": 31,
+    "avi": 23,
+    "cole": 18
+   },
+   "finalists": [
+    "brook",
+    "avi"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "brook": 5,
+     "avi": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "6bry7c",
+   "export": "ex05_center_squeeze_bv_export.json",
+   "winner": "brook",
+   "tie_break_type": "none"
+  }
+ },
+ "ex06_bullet_backfire": {
+  "library_path": "01_STAR/05_Practice/cases/ex06_bullet_backfire.yaml",
+  "reference": {
+   "winner": "cash",
+   "totals": {
+    "cash": 21,
+    "ari": 20,
+    "bree": 13
+   },
+   "finalists": [
+    "cash",
+    "ari"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cash": 5,
+     "ari": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "7f4f7q",
+   "export": "ex06_bullet_backfire_bv_export.json",
+   "winner": "cash",
+   "tie_break_type": "none"
+  }
+ },
+ "ex06_bullet_honest": {
+  "library_path": "01_STAR/05_Practice/cases/ex06_bullet_honest.yaml",
+  "reference": {
+   "winner": "bree",
+   "totals": {
+    "bree": 25,
+    "cash": 21,
+    "ari": 20
+   },
+   "finalists": [
+    "bree",
+    "cash"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bree": 5,
+     "cash": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "x4dkfd",
+   "export": "ex06_bullet_honest_bv_export.json",
+   "winner": "bree",
+   "tie_break_type": "none"
+  }
+ },
+ "ex07_vanishing_votes": {
+  "library_path": "01_STAR/05_Practice/cases/ex07_vanishing_votes.yaml",
+  "reference": {
+   "winner": "aspen",
+   "totals": {
+    "aspen": 24,
+    "birch": 20,
+    "cedar": 13
+   },
+   "finalists": [
+    "aspen",
+    "birch"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "aspen": 2,
+     "birch": 1
+    },
+    "equal_support": 6
+   }
+  }
+ },
+ "ex08_minimal_reversal_2c": {
+  "library_path": "01_STAR/05_Practice/cases/ex08_minimal_reversal_2c.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "b": 13,
+    "a": 10
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 1,
+     "a": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "ex08_minimal_reversal_3c": {
+  "library_path": "01_STAR/05_Practice/cases/ex08_minimal_reversal_3c.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "b": 22,
+    "a": 15,
+    "c": 2
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 2,
+     "a": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "ex10_generous": {
+  "library_path": "01_STAR/05_Practice/cases/ex10_generous.yaml",
+  "reference": {
+   "winner": "bess",
+   "totals": {
+    "bess": 25,
+    "amir": 24,
+    "cato": 15
+   },
+   "finalists": [
+    "bess",
+    "amir"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bess": 5,
+     "amir": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "yyhj9x",
+   "export": "ex10_generous_bv_export.json",
+   "winner": "bess",
+   "tie_break_type": "none"
+  }
+ },
+ "ex10_reticent": {
+  "library_path": "01_STAR/05_Practice/cases/ex10_reticent.yaml",
+  "reference": {
+   "winner": "amir",
+   "totals": {
+    "amir": 24,
+    "cato": 15,
+    "bess": 13
+   },
+   "finalists": [
+    "amir",
+    "cato"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "amir": 6,
+     "cato": 3
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "g6q42v",
+   "export": "ex10_reticent_bv_export.json",
+   "winner": "amir",
+   "tie_break_type": "none"
+  }
+ },
+ "ex11_spoiler_added": {
+  "library_path": "01_STAR/05_Practice/cases/ex11_spoiler_added.yaml",
+  "reference": {
+   "winner": "alba",
+   "totals": {
+    "alba": 23,
+    "axl": 22,
+    "brett": 20
+   },
+   "finalists": [
+    "alba",
+    "axl"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alba": 3,
+     "axl": 2
+    },
+    "equal_support": 4
+   }
+  },
+  "bettervoting": {
+   "election_id": "93gjx6",
+   "export": "ex11_spoiler_added_bv_export.json",
+   "winner": "alba",
+   "tie_break_type": "none"
+  }
+ },
+ "ex11_two_way_base": {
+  "library_path": "01_STAR/05_Practice/cases/ex11_two_way_base.yaml",
+  "reference": {
+   "winner": "alba",
+   "totals": {
+    "alba": 25,
+    "brett": 20
+   },
+   "finalists": [
+    "alba",
+    "brett"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alba": 5,
+     "brett": 4
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "ggg7hd",
+   "export": "ex11_two_way_base_bv_export.json",
+   "winner": "alba",
+   "tie_break_type": "none"
+  }
+ },
+ "ex13_opinions": {
+  "library_path": "01_STAR/05_Practice/cases/ex13_opinions.yaml",
+  "reference": {
+   "winner": "cora",
+   "totals": {
+    "ash": 27,
+    "cora": 26,
+    "beck": 22
+   },
+   "finalists": [
+    "ash",
+    "cora"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ash": 3,
+     "cora": 6
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "qdtqf2",
+   "export": "ex13_draw_the_line_bv_export.json",
+   "winner": "cora",
+   "tie_break_type": "none"
+  }
+ },
+ "ex15_approval_pairwise": {
+  "library_path": "01_STAR/05_Practice/cases/ex15_approval_pairwise.yaml",
+  "reference": {
+   "winner": "blair",
+   "totals": {
+    "blair": 140,
+    "cosmo": 110,
+    "ada": 75
+   },
+   "finalists": [
+    "blair",
+    "cosmo"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "blair": 13,
+     "cosmo": 7
+    },
+    "equal_support": 15
+   }
+  },
+  "bettervoting": {
+   "election_id": "d4v2dh",
+   "export": "ex15_approval_yes_no_bv_export.json",
+   "winner": "blair",
+   "tie_break_type": "none"
+  }
+ },
+ "ex15_score_profile": {
+  "library_path": "01_STAR/05_Practice/cases/ex15_score_profile.yaml",
+  "reference": {
+   "winner": "clara",
+   "totals": {
+    "clara": 19,
+    "diego": 13,
+    "bruno": 11,
+    "alice": 7
+   },
+   "finalists": [
+    "clara",
+    "diego"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "clara": 4,
+     "diego": 0
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "tfm64p",
+   "export": "ex15_score_profile_bv_export.json",
+   "winner": "clara",
+   "tie_break_type": "none"
+  }
+ },
+ "flat_scores_abstention_c3_b8": {
+  "library_path": "01_STAR/04_Real_Elections/pet_real_bv_election/cases/flat_scores_abstention_c3_b8.yaml",
+  "reference": {
+   "winner": "banana",
+   "totals": {
+    "banana": 27,
+    "apple": 20,
+    "cherry": 7
+   },
+   "finalists": [
+    "banana",
+    "apple"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "banana": 3,
+     "apple": 1
+    },
+    "equal_support": 4
+   }
+  },
+  "bettervoting": {
+   "election_id": "dq2dmm",
+   "export": "flat_scores_abstention_c3_b8_bv_export.json",
+   "winner": "banana",
+   "tie_break_type": "none"
+  }
+ },
+ "hh41_03_marks_read_pairwise": {
+  "library_path": "method_comparisons/approval_majority_criterion/cases/hh41_03_marks_read_pairwise.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 500,
+    "a": 300,
+    "c": 200
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 40,
+     "a": 0
+    },
+    "equal_support": 60
+   }
+  }
+ },
+ "hh41_04_stipulated_utilities_star": {
+  "library_path": "method_comparisons/approval_majority_criterion/cases/hh41_04_stipulated_utilities_star.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 380,
+    "b": 370,
+    "c": 170
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 60,
+     "b": 40
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "hillinger_t4_affine": {
+  "library_path": "method_comparisons/hillinger_evaluative_voting/cases/hillinger_t4_affine.yaml",
+  "reference": {
+   "winner": "ana",
+   "totals": {
+    "ana": 108,
+    "bruno": 88,
+    "chloe": 74
+   },
+   "finalists": [
+    "ana",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ana": 20,
+     "bruno": 10
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "hillinger_t4_ev3": {
+  "library_path": "method_comparisons/hillinger_evaluative_voting/cases/hillinger_t4_ev3.yaml",
+  "reference": {
+   "winner": "ana",
+   "totals": {
+    "ana": 39,
+    "bruno": 29,
+    "chloe": 22
+   },
+   "finalists": [
+    "ana",
+    "bruno"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ana": 20,
+     "bruno": 10
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "lot_random_vs_published_jfk7pd_bv_order": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/lot_random_vs_published_jfk7pd/lot_random_vs_published_jfk7pd_bv_order.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "ada": 4,
+    "ben": 4
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "jfk7pd",
+   "export": "lot_random_vs_published_jfk7pd_bv_export.json",
+   "winner": "ben",
+   "tie_break_type": "random"
+  }
+ },
+ "lot_random_vs_published_jfk7pd_published_order": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/lot_random_vs_published_jfk7pd/lot_random_vs_published_jfk7pd_published_order.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 4,
+    "ben": 4
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "lot_tiebreak_bv_order": {
+  "library_path": "YAML_library/1_positive/lot_tiebreak_bv_order.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "ada": 4,
+    "ben": 4
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "lot_tiebreak_published_order": {
+  "library_path": "YAML_library/1_positive/lot_tiebreak_published_order.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 4,
+    "ben": 4
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "majority_illusion_c3_b41_score_vs_star": {
+  "library_path": "method_comparisons/ces_majority_illusion/cases/majority_illusion_c3_b41_score_vs_star.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "brian": 174,
+    "alice": 105,
+    "colin": 50
+   },
+   "finalists": [
+    "brian",
+    "alice"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "brian": 20,
+     "alice": 21
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "majority_illusion_c3_b41_two_rivals": {
+  "library_path": "method_comparisons/ces_majority_illusion/cases/majority_illusion_c3_b41_two_rivals.yaml",
+  "reference": {
+   "winner": "brian",
+   "totals": {
+    "brian": 174,
+    "colin": 113,
+    "alice": 105
+   },
+   "finalists": [
+    "brian",
+    "colin"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "brian": 31,
+     "colin": 10
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "majority_vs_consensus_51_49": {
+  "library_path": "01_STAR/03_Criteria/majority_criterion/cases/majority_vs_consensus_51_49.yaml",
+  "reference": {
+   "winner": "celia",
+   "totals": {
+    "celia": 403,
+    "alma": 255,
+    "bruno": 245
+   },
+   "finalists": [
+    "celia",
+    "alma"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "celia": 49,
+     "alma": 48
+    },
+    "equal_support": 3
+   }
+  }
+ },
+ "margins_star": {
+  "library_path": "method_comparisons/copeland_vs_borda_margins/cases/margins_star.yaml",
+  "reference": {
+   "winner": "almond",
+   "totals": {
+    "berry": 36,
+    "almond": 31,
+    "cocoa": 29
+   },
+   "finalists": [
+    "berry",
+    "almond"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "berry": 5,
+     "almond": 7
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "kdjjkq",
+   "export": "margins_star_bv_export.json",
+   "winner": "almond",
+   "tie_break_type": "none"
+  }
+ },
+ "mono_raise_delete_after": {
+  "library_path": "method_comparisons/monotonicity/cases/mono_raise_delete_after.yaml",
+  "reference": {
+   "winner": "z",
+   "totals": {
+    "x": 96,
+    "z": 72,
+    "y": 66
+   },
+   "finalists": [
+    "x",
+    "z"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "x": 12,
+     "z": 18
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "mono_raise_delete_before": {
+  "library_path": "method_comparisons/monotonicity/cases/mono_raise_delete_before.yaml",
+  "reference": {
+   "winner": "x",
+   "totals": {
+    "x": 87,
+    "y": 84,
+    "z": 72
+   },
+   "finalists": [
+    "x",
+    "y"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "x": 21,
+     "y": 9
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "monotonicity_star_after": {
+  "library_path": "method_comparisons/monotonicity/cases/monotonicity_star_after.yaml",
+  "reference": {
+   "winner": "x",
+   "totals": {
+    "x": 110,
+    "y": 88,
+    "z": 74
+   },
+   "finalists": [
+    "x",
+    "y"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "x": 26,
+     "y": 8
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "monotonicity_star_before": {
+  "library_path": "method_comparisons/monotonicity/cases/monotonicity_star_before.yaml",
+  "reference": {
+   "winner": "x",
+   "totals": {
+    "y": 96,
+    "x": 90,
+    "z": 86
+   },
+   "finalists": [
+    "y",
+    "x"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "y": 12,
+     "x": 22
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "p3_manip_star": {
+  "library_path": "method_comparisons/manipulability_p3/cases/p3_manip_star.yaml",
+  "reference": {
+   "winner": "edinburgh",
+   "totals": {
+    "edinburgh": 22,
+    "cork": 20,
+    "dublin": 19,
+    "bergen": 17,
+    "athens": 16
+   },
+   "finalists": [
+    "edinburgh",
+    "cork"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "edinburgh": 5,
+     "cork": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "p3_sincere_star": {
+  "library_path": "method_comparisons/manipulability_p3/cases/p3_sincere_star.yaml",
+  "reference": {
+   "winner": "dublin",
+   "totals": {
+    "dublin": 23,
+    "edinburgh": 22,
+    "cork": 20,
+    "bergen": 17,
+    "athens": 16
+   },
+   "finalists": [
+    "dublin",
+    "edinburgh"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "dublin": 5,
+     "edinburgh": 2
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "4w96tr",
+   "export": "p3_sincere_ranked_robin_bv_export.json",
+   "winner": "dublin",
+   "tie_break_type": "none"
+  }
+ },
+ "pineapple_11pct": {
+  "library_path": "method_comparisons/minority_winner_progression/cases/pineapple_11pct.yaml",
+  "reference": {
+   "winner": "cheese",
+   "totals": {
+    "cheese": 400,
+    "pineapple": 55,
+    "anchovy": 50,
+    "mushroom": 50,
+    "olive": 50,
+    "sausage": 50,
+    "spinach": 50,
+    "jalapeno": 50,
+    "onion": 50,
+    "pepper": 50,
+    "basil": 45
+   },
+   "finalists": [
+    "cheese",
+    "pineapple"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cheese": 89,
+     "pineapple": 11
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "h34pp9",
+   "export": "pineapple_11pct_bv_export.json",
+   "winner": "cheese",
+   "tie_break_type": "none"
+  }
+ },
+ "pineapple_25pct": {
+  "library_path": "method_comparisons/minority_winner_progression/cases/pineapple_25pct.yaml",
+  "reference": {
+   "winner": "cheese",
+   "totals": {
+    "cheese": 406,
+    "pineapple": 125,
+    "anchovy": 115,
+    "mushroom": 115,
+    "olive": 115
+   },
+   "finalists": [
+    "cheese",
+    "pineapple"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cheese": 75,
+     "pineapple": 25
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "mvxbxr",
+   "export": "pineapple_25pct_bv_export.json",
+   "winner": "cheese",
+   "tie_break_type": "none"
+  }
+ },
+ "pineapple_34pct": {
+  "library_path": "method_comparisons/minority_winner_progression/cases/pineapple_34pct.yaml",
+  "reference": {
+   "winner": "cheese",
+   "totals": {
+    "cheese": 396,
+    "pineapple": 170,
+    "anchovy": 165,
+    "mushroom": 160
+   },
+   "finalists": [
+    "cheese",
+    "pineapple"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "cheese": 65,
+     "pineapple": 34
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "ht2c3g",
+   "export": "pineapple_34pct_bv_export.json",
+   "winner": "cheese",
+   "tie_break_type": "none"
+  }
+ },
+ "pres24_star_range_usage": {
+  "library_path": "01_STAR/04_Real_Elections/pres24_range_usage/cases/pres24_star_range_usage.yaml",
+  "reference": {
+   "winner": "kamala_harris_d",
+   "totals": {
+    "kamala_harris_d": 8250,
+    "cornell_west_i": 4272,
+    "jill_stein_g": 4207,
+    "chase_oliver_l": 3817,
+    "donald_j._trump_r": 3790,
+    "robert_f._kennedy_jr._i": 3454,
+    "claudia_de_la_cruz_s": 3415,
+    "randall_terry_c": 1748
+   },
+   "finalists": [
+    "kamala_harris_d",
+    "cornell_west_i"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "kamala_harris_d": 1604,
+     "cornell_west_i": 577
+    },
+    "equal_support": 591
+   }
+  }
+ },
+ "quorum_demo_c3_b6": {
+  "library_path": "01_STAR/02_Examples/cases/quorum_demo_c3_b6.yaml",
+  "reference": {
+   "winner": "anna",
+   "totals": {
+    "anna": 15,
+    "ben": 10,
+    "cara": 1
+   },
+   "finalists": [
+    "anna",
+    "ben"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "anna": 3,
+     "ben": 2
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "reinf_combined_c3_b9_star": {
+  "library_path": "method_comparisons/reinforcement_paradox/cases/reinf_combined_c3_b9_star.yaml",
+  "reference": {
+   "winner": "cara",
+   "totals": {
+    "ada": 29,
+    "cara": 27,
+    "ben": 16
+   },
+   "finalists": [
+    "ada",
+    "cara"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "ada": 4,
+     "cara": 5
+    },
+    "equal_support": 0
+   }
+  },
+  "bettervoting": {
+   "election_id": "t4by6x",
+   "export": "reinf_combined_c3_b9_bv_export.json",
+   "winner": "cara",
+   "tie_break_type": "none"
+  }
+ },
+ "reversal_convincing_c3_b100": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/reversal_convincing_c3_b100.yaml",
+  "reference": {
+   "winner": "nora",
+   "totals": {
+    "max": 335,
+    "nora": 255,
+    "cal": 55
+   },
+   "finalists": [
+    "max",
+    "nora"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "max": 45,
+     "nora": 55
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "reversal_jarring_c3_b100": {
+  "library_path": "01_STAR/02_Examples/runoff_overturns_leader/cases/reversal_jarring_c3_b100.yaml",
+  "reference": {
+   "winner": "rye",
+   "totals": {
+    "uma": 449,
+    "rye": 255,
+    "tao": 49
+   },
+   "finalists": [
+    "uma",
+    "rye"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "uma": 49,
+     "rye": 51
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "reversal_star_original": {
+  "library_path": "method_comparisons/reversal_symmetry/cases/reversal_star_original.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "b": 69,
+    "c": 62,
+    "a": 61
+   },
+   "finalists": [
+    "b",
+    "c"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 17,
+     "c": 7
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "reversal_star_reversed": {
+  "library_path": "method_comparisons/reversal_symmetry/cases/reversal_star_reversed.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "c": 67,
+    "a": 66,
+    "b": 59
+   },
+   "finalists": [
+    "c",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "c": 8,
+     "a": 16
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "rrv_sample_c15_b13_three-parties": {
+  "library_path": "03_STAR_PR/02_Examples/cases/rrv_sample_c15_b13_three-parties.yaml",
+  "reference": {
+   "winner": "orange5",
+   "totals": {
+    "orange1": 31,
+    "orange5": 30,
+    "orange3": 29,
+    "orange4": 29,
+    "orange2": 25,
+    "yellow2": 21,
+    "yellow1": 20,
+    "yellow4": 20,
+    "yellow5": 20,
+    "purple1": 19,
+    "purple3": 19,
+    "purple5": 17,
+    "purple2": 16,
+    "purple4": 16,
+    "yellow3": 15
+   },
+   "finalists": [
+    "orange1",
+    "orange5"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "orange1": 3,
+     "orange5": 4
+    },
+    "equal_support": 6
+   }
+  }
+ },
+ "same_mean_different_spread_c2_b5": {
+  "library_path": "01_STAR/02_Examples/cases/same_mean_different_spread_c2_b5.yaml",
+  "reference": {
+   "winner": "blake",
+   "totals": {
+    "alice": 15,
+    "blake": 15
+   },
+   "finalists": [
+    "alice",
+    "blake"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "alice": 2,
+     "blake": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "same_ranks_lukewarm_c2_b3_procaccia_rosenschein": {
+  "library_path": "method_comparisons/same_ranks_different_utilities/cases/same_ranks_lukewarm_c2_b3_procaccia_rosenschein.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "b": 9,
+    "a": 6
+   },
+   "finalists": [
+    "b",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "b": 1,
+     "a": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "same_ranks_polarized_c2_b3_procaccia_rosenschein": {
+  "library_path": "method_comparisons/same_ranks_different_utilities/cases/same_ranks_polarized_c2_b3_procaccia_rosenschein.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 10,
+    "b": 5
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 2,
+     "b": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "same_total_different_shape_c3_b7": {
+  "library_path": "01_STAR/01_Learn/reporting/cases/same_total_different_shape_c3_b7.yaml",
+  "reference": {
+   "winner": "avocado",
+   "totals": {
+    "avocado": 25,
+    "bacon": 23,
+    "cheddar": 18
+   },
+   "finalists": [
+    "avocado",
+    "bacon"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "avocado": 4,
+     "bacon": 2
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "small_abstention_c2_b5": {
+  "library_path": "01_STAR/04_Real_Elections/pet_real_bv_election/cases/small_abstention_c2_b5.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 14,
+    "b": 10
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "a": 2,
+     "b": 1
+    },
+    "equal_support": 2
+   }
+  },
+  "bettervoting": {
+   "election_id": "3w6v4b",
+   "export": "small_abstention_c2_b5_bv_export.json",
+   "winner": "a",
+   "tie_break_type": "none"
+  }
+ },
+ "star_ala_approval": {
+  "library_path": "01_STAR/02_Examples/cases/star_ala_approval.yaml",
+  "reference": {
+   "winner": "d",
+   "totals": {
+    "d": 8,
+    "a": 7,
+    "b": 6,
+    "c": 6
+   },
+   "finalists": [
+    "d",
+    "a"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "d": 1,
+     "a": 0
+    },
+    "equal_support": 7
+   }
+  }
+ },
+ "star_combined": {
+  "library_path": "method_comparisons/summability_demo/cases/star_combined.yaml",
+  "reference": {
+   "winner": "oak",
+   "totals": {
+    "oak": 19,
+    "pine": 18,
+    "maple": 15
+   },
+   "finalists": [
+    "oak",
+    "pine"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "oak": 4,
+     "pine": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "star_district_A": {
+  "library_path": "method_comparisons/summability_demo/cases/star_district_A.yaml",
+  "reference": {
+   "winner": "maple",
+   "totals": {
+    "maple": 10,
+    "oak": 9,
+    "pine": 6
+   },
+   "finalists": [
+    "maple",
+    "oak"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "maple": 2,
+     "oak": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "star_district_B": {
+  "library_path": "method_comparisons/summability_demo/cases/star_district_B.yaml",
+  "reference": {
+   "winner": "oak",
+   "totals": {
+    "pine": 12,
+    "oak": 10,
+    "maple": 5
+   },
+   "finalists": [
+    "pine",
+    "oak"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "pine": 1,
+     "oak": 2
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "star_elects_a_covered_candidate_c4_b5": {
+  "library_path": "method_comparisons/tournament_solutions/cases/star_elects_a_covered_candidate_c4_b5.yaml",
+  "reference": {
+   "winner": "denver",
+   "totals": {
+    "austin": 14,
+    "denver": 11,
+    "chicago": 10,
+    "boston": 9
+   },
+   "finalists": [
+    "austin",
+    "denver"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "austin": 2,
+     "denver": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tactical_max_c3_b9_hedged": {
+  "library_path": "01_STAR/03_Criteria/tactical_maximization/cases/tactical_max_c3_b9_hedged.yaml",
+  "reference": {
+   "winner": "bruno",
+   "totals": {
+    "bruno": 39,
+    "alma": 27,
+    "celia": 15
+   },
+   "finalists": [
+    "bruno",
+    "alma"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bruno": 4,
+     "alma": 1
+    },
+    "equal_support": 4
+   }
+  }
+ },
+ "tactical_max_c3_b9_honest": {
+  "library_path": "01_STAR/03_Criteria/tactical_maximization/cases/tactical_max_c3_b9_honest.yaml",
+  "reference": {
+   "winner": "alma",
+   "totals": {
+    "bruno": 31,
+    "alma": 27,
+    "celia": 15
+   },
+   "finalists": [
+    "bruno",
+    "alma"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "bruno": 4,
+     "alma": 5
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "three_way_dead_rung_A": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/three_way_dead_rung_tie/three_way_dead_rung_A.yaml",
+  "reference": {
+   "winner": "a",
+   "totals": {
+    "a": 4,
+    "b": 4,
+    "c": 4
+   },
+   "finalists": [
+    "a",
+    "b"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "a": 1,
+     "b": 1
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "vx89hj",
+   "export": "bv2285_vx89hj_bv_export.json",
+   "winner": "a",
+   "tie_break_type": "random"
+  }
+ },
+ "three_way_dead_rung_B": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/three_way_dead_rung_tie/three_way_dead_rung_B.yaml",
+  "reference": {
+   "winner": "b",
+   "totals": {
+    "a": 4,
+    "b": 4,
+    "c": 4
+   },
+   "finalists": [
+    "b",
+    "c"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "b",
+      "c"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "b": 1,
+     "c": 1
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "three_way_dead_rung_C": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/three_way_dead_rung_tie/three_way_dead_rung_C.yaml",
+  "reference": {
+   "winner": "c",
+   "totals": {
+    "a": 4,
+    "b": 4,
+    "c": 4
+   },
+   "finalists": [
+    "c",
+    "a"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "a",
+      "c"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "c": 1,
+     "a": 1
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "three_winners_cw_score_runoff": {
+  "library_path": "01_STAR/02_Examples/cases/three_winners_cw_score_runoff.yaml",
+  "reference": {
+   "winner": "bob",
+   "totals": {
+    "carl": 19,
+    "bob": 18,
+    "ann": 15
+   },
+   "finalists": [
+    "carl",
+    "bob"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "carl": 2,
+     "bob": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_01_scoring_five_star_breaks": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_01_scoring_five_star_breaks.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "alice": 10,
+    "ben": 6,
+    "cara": 6
+   },
+   "finalists": [
+    "alice",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "five-star",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "alice": 1,
+     "ben": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "tie_break_02_scoring_no_fives_to_lot": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_02_scoring_no_fives_to_lot.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "alice": 8,
+    "ben": 4,
+    "cara": 4
+   },
+   "finalists": [
+    "alice",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "alice": 1,
+     "ben": 0
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "tie_break_03_runoff_no_fives_to_lot": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_03_runoff_no_fives_to_lot.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "alice": 4,
+    "ben": 4
+   },
+   "finalists": [
+    "alice",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "alice",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "alice": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_04_runoff_five_star_breaks": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_04_runoff_five_star_breaks.yaml",
+  "reference": {
+   "winner": "alice",
+   "totals": {
+    "alice": 5,
+    "ben": 5
+   },
+   "finalists": [
+    "alice",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "five-star",
+     "tied": [
+      "alice",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "alice": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_05_scoring_five_star_vs_adversarial_lot": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_05_scoring_five_star_vs_adversarial_lot.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "ann": 14,
+    "ben": 11,
+    "cara": 11
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "five-star",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 2,
+     "ben": 3
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_06_scoring_dead_rung_adversarial_lot": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_06_scoring_dead_rung_adversarial_lot.yaml",
+  "reference": {
+   "winner": "ann",
+   "totals": {
+    "ann": 14,
+    "ben": 9,
+    "cara": 9
+   },
+   "finalists": [
+    "ann",
+    "cara"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ben",
+      "cara"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 3,
+     "cara": 1
+    },
+    "equal_support": 1
+   }
+  }
+ },
+ "tie_break_07_runoff_five_star_vs_adversarial_lot": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_07_runoff_five_star_vs_adversarial_lot.yaml",
+  "reference": {
+   "winner": "ann",
+   "totals": {
+    "ann": 5,
+    "ben": 5
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "five-star",
+     "tied": [
+      "ann",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_08_runoff_dead_rung_adversarial_lot": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_08_runoff_dead_rung_adversarial_lot.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "ann": 4,
+    "ben": 4
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ann",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_09_five_star_tied_nonzero": {
+  "library_path": "01_STAR/03_Criteria/tie_break_dead_rung/cases/tie_break_09_five_star_tied_nonzero.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "ann": 5,
+    "ben": 5
+   },
+   "finalists": [
+    "ann",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ann",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ann": 1,
+     "ben": 1
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "tie_break_ladder_matchups_eliminate_loser": {
+  "library_path": "01_STAR/03_Criteria/tie_break_ladder/cases/tie_break_ladder_matchups_eliminate_loser.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 11,
+    "ben": 11,
+    "cara": 11,
+    "doug": 11
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben",
+      "cara",
+      "doug"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 2,
+     "ben": 1
+    },
+    "equal_support": 2
+   }
+  }
+ },
+ "vcl_c4_b9_score_vs_runoff": {
+  "library_path": "method_comparisons/valuable_condorcet_loser/cases/vcl_c4_b9_score_vs_runoff.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "amy": 20,
+    "ben": 11,
+    "cora": 10,
+    "dan": 9
+   },
+   "finalists": [
+    "amy",
+    "ben"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "amy": 4,
+     "ben": 5
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "vote_splitting": {
+  "library_path": "01_STAR/02_Examples/cases/vote_splitting.yaml",
+  "reference": {
+   "winner": "darkchoco",
+   "totals": {
+    "darkchoco": 128,
+    "milkchoco": 112,
+    "vanilla": 70
+   },
+   "finalists": [
+    "darkchoco",
+    "milkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "darkchoco": 26,
+     "milkchoco": 10
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "vote_splitting2": {
+  "library_path": "01_STAR/02_Examples/cases/vote_splitting2.yaml",
+  "reference": {
+   "winner": "darkchoco",
+   "totals": {
+    "darkchoco": 1280,
+    "milkchoco": 1120,
+    "vanilla": 700
+   },
+   "finalists": [
+    "darkchoco",
+    "milkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "darkchoco": 260,
+     "milkchoco": 100
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "vote_splitting3": {
+  "library_path": "01_STAR/02_Examples/cases/vote_splitting3.yaml",
+  "reference": {
+   "winner": "darkchoco",
+   "totals": {
+    "darkchoco": 80,
+    "milkchoco": 73,
+    "vanilla": 54
+   },
+   "finalists": [
+    "darkchoco",
+    "milkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "darkchoco": 14,
+     "milkchoco": 7
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "vote_splitting_scenario1_spoiler": {
+  "library_path": "01_STAR/02_Examples/cases/vote_splitting_scenario1_spoiler.yaml",
+  "reference": {
+   "winner": "darkchoco",
+   "totals": {
+    "darkchoco": 320,
+    "milkchoco": 280,
+    "vanilla": 175
+   },
+   "finalists": [
+    "darkchoco",
+    "milkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "darkchoco": 65,
+     "milkchoco": 25
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "vote_splitting_scenario2_bloc_leads": {
+  "library_path": "01_STAR/02_Examples/cases/vote_splitting_scenario2_bloc_leads.yaml",
+  "reference": {
+   "winner": "darkchoco",
+   "totals": {
+    "darkchoco": 134,
+    "milkchoco": 118,
+    "vanilla": 60
+   },
+   "finalists": [
+    "darkchoco",
+    "milkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "darkchoco": 26,
+     "milkchoco": 10
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "vote_splitting_scenario3_outsider_wins": {
+  "library_path": "01_STAR/02_Examples/cases/vote_splitting_scenario3_outsider_wins.yaml",
+  "reference": {
+   "winner": "vanilla",
+   "totals": {
+    "vanilla": 200,
+    "darkchoco": 140,
+    "milkchoco": 98
+   },
+   "finalists": [
+    "vanilla",
+    "darkchoco"
+   ],
+   "tiebreaks": [],
+   "runoff": {
+    "votes": {
+     "vanilla": 40,
+     "darkchoco": 22
+    },
+    "equal_support": 0
+   }
+  }
+ },
+ "wcl_c3_b5_star": {
+  "library_path": "method_comparisons/weak_condorcet_loser/cases/wcl_c3_b5_star.yaml",
+  "reference": {
+   "winner": "ben",
+   "totals": {
+    "ben": 18,
+    "cora": 16,
+    "ada": 15
+   },
+   "finalists": [
+    "ben",
+    "cora"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "winner",
+     "rung": "score",
+     "tied": [
+      "ben",
+      "cora"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ben": 2,
+     "cora": 2
+    },
+    "equal_support": 1
+   }
+  },
+  "bettervoting": {
+   "election_id": "c73pfw",
+   "export": "wcl_c3_b5_star_bv_export.json",
+   "winner": "ben",
+   "tie_break_type": "score"
+  }
+ },
+ "zero_support_star": {
+  "library_path": "method_comparisons/zero_support_election/cases/zero_support_star.yaml",
+  "reference": {
+   "winner": "ada",
+   "totals": {
+    "ada": 0,
+    "ben": 0,
+    "cleo": 0,
+    "dev": 0,
+    "elsa": 0
+   },
+   "finalists": [
+    "ada",
+    "ben"
+   ],
+   "tiebreaks": [
+    {
+     "stage": "finalists",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben",
+      "cleo",
+      "dev",
+      "elsa"
+     ]
+    },
+    {
+     "stage": "winner",
+     "rung": "lot",
+     "tied": [
+      "ada",
+      "ben"
+     ]
+    }
+   ],
+   "runoff": {
+    "votes": {
+     "ada": 0,
+     "ben": 0
+    },
+    "equal_support": 3
+   }
+  }
+ }
+}

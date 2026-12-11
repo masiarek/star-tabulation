@@ -1,0 +1,68 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Black_Curtain_04_c4_b5_four-candidates.yaml",
+  "sha256": "fbe9b5dccff7d86cbe5130bf5cdb8c3e4becb547ce1a57d822bf6473dabed8c1",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The Black Curtain",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "bob",
+   "name": "Bob"
+  },
+  {
+   "id": "cal",
+   "name": "Cal"
+  },
+  {
+   "id": "dee",
+   "name": "Dee"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    0,
+    2,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    4,
+    0,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cal"
+  ]
+ }
+}

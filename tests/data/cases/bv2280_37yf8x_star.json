@@ -1,0 +1,406 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2280_37yf8x_star.yaml",
+  "sha256": "4e5d85a079b6129b114367c5b04c42846cc2a17a58187ee3c4ac0b0b26e1b42f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Nine candidates, 25 voters — the 0–5 score ballot",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  },
+  {
+   "id": "dev",
+   "name": "Dev"
+  },
+  {
+   "id": "emma",
+   "name": "Emma"
+  },
+  {
+   "id": "finn",
+   "name": "Finn"
+  },
+  {
+   "id": "gus",
+   "name": "Gus"
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo"
+  },
+  {
+   "id": "iris",
+   "name": "Iris"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    4,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    3,
+    3,
+    4,
+    5,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "scores": [
+    2,
+    4,
+    5,
+    5,
+    5,
+    3,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    4,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    3,
+    3,
+    3,
+    5,
+    5,
+    3,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    4,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    3,
+    3,
+    3,
+    5,
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5,
+    5,
+    4,
+    3,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    4,
+    4,
+    4,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    3,
+    5,
+    5,
+    5,
+    4,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    3,
+    3,
+    3,
+    5,
+    5,
+    2,
+    2
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    3,
+    3,
+    3,
+    5,
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    4,
+    4,
+    4,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5,
+    5,
+    5,
+    3,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ada",
+   "ben",
+   "cleo",
+   "dev",
+   "emma",
+   "finn",
+   "gus",
+   "hugo",
+   "iris"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "finn"
+  ]
+ }
+}

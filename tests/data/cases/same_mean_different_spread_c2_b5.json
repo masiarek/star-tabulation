@@ -1,0 +1,56 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "same_mean_different_spread_c2_b5.yaml",
+  "sha256": "5e86e2f80ca3b09dac14b979e29c78179596192bf94d7fb2774cdae7d7020e97",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Same mean, different spread — the consensus candidate and the polarizing one",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    3,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "blake"
+  ]
+ }
+}

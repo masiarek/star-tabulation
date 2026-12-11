@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2144_mxfmhm_star.yaml",
+  "sha256": "12cdbe62cbed565ed60c69a6fb7adbed9458239cfb88f3093d28cdac5679ab4f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Felsenthal Ex.1 — STAR (ranks→scores): elects the Condorcet winner",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "bo",
+   "name": "Bo"
+  },
+  {
+   "id": "cal",
+   "name": "Cal"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bo"
+  ]
+ }
+}

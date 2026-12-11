@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "09_c4_b100_tennessee-capital.yaml",
+  "sha256": "356c519bd232dc0484f1574dffc3be3342083c30ad8b4ddc9d026df82f4c58e1",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Tennessee Capital — classic STAR example",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "memphis",
+   "name": "Memphis"
+  },
+  {
+   "id": "nashville",
+   "name": "Nashville"
+  },
+  {
+   "id": "chattanooga",
+   "name": "Chattanooga"
+  },
+  {
+   "id": "knoxville",
+   "name": "Knoxville"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 42,
+   "scores": [
+    5,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "count": 26,
+   "scores": [
+    2,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "count": 15,
+   "scores": [
+    2,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 17,
+   "scores": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "nashville"
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "equal_rank_five_voters.yaml",
+  "sha256": "570933392422e778d1a7845cc77bb982aa1d99dde8dc87b07a2a678fcb6ecf53",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal ranks — five voters, and the two generalizations of IRV disagree",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aida",
+   "name": "Aida"
+  },
+  {
+   "id": "bram",
+   "name": "Bram"
+  },
+  {
+   "id": "chloe",
+   "name": "Chloe"
+  },
+  {
+   "id": "dante",
+   "name": "Dante"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    2,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    2,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "aida"
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "09a_clones_are_voters_not_labels.yaml",
+  "sha256": "a6161a5bb65197afbcd0934630bf30c12d95c50ac992aaf48d139ca7c142a56d",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Clones are made of voters, not labels — the sugar group splits, the fizzy group doesn't",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "cola",
+   "name": "Cola"
+  },
+  {
+   "id": "root_beer",
+   "name": "Root Beer"
+  },
+  {
+   "id": "lemonade",
+   "name": "Lemonade"
+  },
+  {
+   "id": "sweet_tea",
+   "name": "Sweet Tea"
+  },
+  {
+   "id": "diet_cola",
+   "name": "Diet Cola"
+  },
+  {
+   "id": "sparkling_water",
+   "name": "Sparkling Water"
+  },
+  {
+   "id": "unsweet_tea",
+   "name": "Unsweet Tea"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    4,
+    3,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    3,
+    3,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    2,
+    5,
+    4,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    2,
+    4,
+    5,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    0,
+    0,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    0,
+    0,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    1,
+    1,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cola"
+  ]
+ }
+}

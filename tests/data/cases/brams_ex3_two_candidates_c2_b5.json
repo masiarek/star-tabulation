@@ -1,0 +1,56 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "brams_ex3_two_candidates_c2_b5.yaml",
+  "sha256": "da355f5022333e9189b2e7518509219d189acc1ab59ae29db64a060cdfc2f44f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Brams Example 3 — two candidates: two loud fans vs three mild preferences",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alan",
+   "name": "Alan"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    2,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beth"
+  ]
+ }
+}

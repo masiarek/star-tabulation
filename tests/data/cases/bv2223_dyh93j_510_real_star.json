@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2223_dyh93j_510_real_star.yaml",
+  "sha256": "8e275433e93516fef60f42ba43cd1332c80d49d1f0219f09c48b0864e467f014",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Strategic 5-1-0 STAR, real moderate base — STAR STILL elects the CW",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "cole",
+   "name": "Cole"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 40,
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 35,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    1,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beth"
+  ]
+ }
+}

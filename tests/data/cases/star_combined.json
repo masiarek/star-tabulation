@@ -1,0 +1,93 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "star_combined.yaml",
+  "sha256": "0f107bc372ad02b8cc5f52eb567810337aed99b0fc99bee3eac2698803b5ec72",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Summability demo — STAR combined A+B (Oak; precinct subtotals add up)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "maple",
+   "name": "Maple"
+  },
+  {
+   "id": "oak",
+   "name": "Oak"
+  },
+  {
+   "id": "pine",
+   "name": "Pine"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "maple",
+   "oak",
+   "pine"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "oak"
+  ]
+ }
+}

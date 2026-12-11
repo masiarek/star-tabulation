@@ -1,0 +1,60 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "01c_c2_b3_two-candidates.yaml",
+  "sha256": "3b81a007c2af7028bb3e3e51c431b16a6e26f312bbc27568a78642b77dea8c42",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal support example (\"I like both flavors\")",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "choco",
+   "name": "Choco"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "choco"
+  ]
+ }
+}

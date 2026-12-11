@@ -1,0 +1,327 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bxj8pxc_senate.yaml",
+  "sha256": "eaa1f7eb5c4452f105aca7431f373940e3c1bafaf0a6940e4de96e04435f1edd",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FL 2026 poll — 2026 U.S. Senate special election",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "moody_rep",
+   "name": "Moody (REP)*"
+  },
+  {
+   "id": "nixon_dem",
+   "name": "Nixon (DEM)"
+  },
+  {
+   "id": "vindman_dem",
+   "name": "Vindman (DEM)"
+  },
+  {
+   "id": "gillespie_npa",
+   "name": "Gillespie (NPA)"
+  },
+  {
+   "id": "gleason_rep",
+   "name": "Gleason (REP)"
+  },
+  {
+   "id": "perry_rep",
+   "name": "Perry (REP)"
+  },
+  {
+   "id": "rivera_rep",
+   "name": "Rivera (REP)"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    5,
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    5,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4,
+    4,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    4,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5,
+    4,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    "abstain_candidate",
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    4,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0,
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "nixon_dem"
+  ]
+ }
+}

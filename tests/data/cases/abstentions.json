@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "abstentions.yaml",
+  "sha256": "146955e6a40605663433334f51bfca0d8fcc0185c833a240506f61b4b33c674f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Abstentions — blank and abstaining ballots in STAR",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "dog",
+   "name": "Dog"
+  },
+  {
+   "id": "cat",
+   "name": "Cat"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "dog"
+  ]
+ }
+}

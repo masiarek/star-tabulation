@@ -1,0 +1,54 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "BV_Library_star_runoff.yaml",
+  "sha256": "291a8f28e437660d02fc97c00919f96717bc18fb559d8439ff1cd7fd134f3bd7",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV parity — STAR: runoff, lower total wins the runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "allison",
+   "name": "Allison"
+  },
+  {
+   "id": "bill",
+   "name": "Bill"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bill"
+  ]
+ }
+}

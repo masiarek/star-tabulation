@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "monotonicity_star_after.yaml",
+  "sha256": "33a000bd45def5b7ae8abb5b63ed526cd4f0646d0ca6c265cf55f83ad403595b",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Monotonicity — STAR counterpart (AFTER — X still wins)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "x",
+   "name": "X"
+  },
+  {
+   "id": "y",
+   "name": "Y"
+  },
+  {
+   "id": "z",
+   "name": "Z"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 16,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "x"
+  ]
+ }
+}

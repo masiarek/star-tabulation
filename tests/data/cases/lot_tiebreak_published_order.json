@@ -1,0 +1,58 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "lot_tiebreak_published_order.yaml",
+  "sha256": "33bc912b574a13cf89607529dda699761fca255f126748fc87dc4552791852cf",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Lot tiebreak — following the new published-lot approach",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ada",
+   "ben"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

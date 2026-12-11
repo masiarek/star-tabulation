@@ -1,0 +1,55 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex08_minimal_reversal_2c.yaml",
+  "sha256": "bf5790626ec32fe8e839ff85f6117420893283e63a94d52165414baec3c97815",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 8 — a smallest runoff reversal (sample solution, two candidates)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

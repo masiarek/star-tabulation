@@ -1,0 +1,122 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "darkhorse_C07_medV147_bloc_1.yaml",
+  "sha256": "ef604ea3f39ca46764eb7806d912a4cebe57f7d45430bb5ddec471f4b1d6d3a0",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "STAR vs RR divergence -- 7 cands, 147 voters, darkhorse (STAR F, RR D)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  },
+  {
+   "id": "d",
+   "name": "D"
+  },
+  {
+   "id": "e",
+   "name": "E"
+  },
+  {
+   "id": "f",
+   "name": "F"
+  },
+  {
+   "id": "g",
+   "name": "G"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 46,
+   "scores": [
+    2,
+    0,
+    3,
+    5,
+    4,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 43,
+   "scores": [
+    2,
+    0,
+    4,
+    5,
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 35,
+   "scores": [
+    5,
+    4,
+    2,
+    0,
+    0,
+    3,
+    3
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    0,
+    0,
+    4,
+    0,
+    2,
+    2,
+    5
+   ]
+  },
+  {
+   "count": 11,
+   "scores": [
+    1,
+    1,
+    3,
+    0,
+    1,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "f"
+  ]
+ }
+}

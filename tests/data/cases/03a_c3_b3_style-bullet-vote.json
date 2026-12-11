@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03a_c3_b3_style-bullet-vote.yaml",
+  "sha256": "05f23fbfe7e9a32ee76f77dc923698f7858ffd108e6a28de2a771ac29021154f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Voting styles — a valid STAR bullet vote (3 candidates)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "choco",
+   "name": "Choco"
+  },
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "vanilla"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2175_9dhv8y_noshow_showup.yaml",
+  "sha256": "f8b0be352dd4b8aaa793daf3c14ee2e6dddec56bb95099b92fa51f21b5f8a066",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "No-show paradox (2 of 2) — the 8 April fans vote; RCV-IRV hands them their LAST choice",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "april",
+   "name": "April"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "celia",
+   "name": "Celia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 24,
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 18,
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    2,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "april"
+  ]
+ }
+}

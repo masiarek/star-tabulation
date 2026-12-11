@@ -1,0 +1,76 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2171_h93tm4_star.yaml",
+  "sha256": "9a75fd87b15334970a17077d98028f457f0488e6365df5d371d3651e46b0bb5e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Condorcet centrist, minimal form (8 voters) — STAR elects Casey",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "avery",
+   "name": "Avery"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  },
+  {
+   "id": "casey",
+   "name": "Casey"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    1,
+    3
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "casey"
+  ]
+ }
+}

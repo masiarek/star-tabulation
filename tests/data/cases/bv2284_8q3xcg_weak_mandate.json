@@ -1,0 +1,806 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2284_8q3xcg_weak_mandate.yaml",
+  "sha256": "2c24df15c14b78da53ff9fe6dc8d1e9325234a622a13ad3675f06147bbf7b088",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The seat nobody wanted — a field with no enthusiasm",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "arlo",
+   "name": "Arlo"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "colin",
+   "name": "Colin"
+  },
+  {
+   "id": "dara",
+   "name": "Dara"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    2
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    2
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    2
+   ]
+  },
+  {
+   "scores": [
+    1,
+    4,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    2
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    1,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    1
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    2
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    null,
+    1
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    4,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    2
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    null,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    null,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    null,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beth"
+  ]
+ }
+}

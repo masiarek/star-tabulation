@@ -1,0 +1,300 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "05_c3_b38_squeeze-survives.yaml",
+  "sha256": "29ccbd02bbd529be212ec0fc70040420e58ca30a84cfb6755cbb11ff751af3f9",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Does the squeeze survive noise? Two poles, one consensus middle",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ava",
+   "name": "Ava"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cora",
+   "name": "Cora"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    4,
+    null
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    null,
+    5,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "scores": [
+    null,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ben"
+  ]
+ }
+}

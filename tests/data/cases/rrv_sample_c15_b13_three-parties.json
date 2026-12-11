@@ -1,0 +1,341 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "rrv_sample_c15_b13_three-parties.yaml",
+  "sha256": "ee827355da886ea236435855bee12f39cf3e69ec4c37637fcf98a300b3a5d0e7",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "RRV sample as single-winner STAR — three parties (Purple/Orange/Yellow)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "purple1",
+   "name": "Purple1"
+  },
+  {
+   "id": "purple2",
+   "name": "Purple2"
+  },
+  {
+   "id": "purple3",
+   "name": "Purple3"
+  },
+  {
+   "id": "purple4",
+   "name": "Purple4"
+  },
+  {
+   "id": "purple5",
+   "name": "Purple5"
+  },
+  {
+   "id": "orange1",
+   "name": "Orange1"
+  },
+  {
+   "id": "orange2",
+   "name": "Orange2"
+  },
+  {
+   "id": "orange3",
+   "name": "Orange3"
+  },
+  {
+   "id": "orange4",
+   "name": "Orange4"
+  },
+  {
+   "id": "orange5",
+   "name": "Orange5"
+  },
+  {
+   "id": "yellow1",
+   "name": "Yellow1"
+  },
+  {
+   "id": "yellow2",
+   "name": "Yellow2"
+  },
+  {
+   "id": "yellow3",
+   "name": "Yellow3"
+  },
+  {
+   "id": "yellow4",
+   "name": "Yellow4"
+  },
+  {
+   "id": "yellow5",
+   "name": "Yellow5"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    5,
+    4,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    4,
+    5,
+    5,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    5,
+    2,
+    4,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    5,
+    4,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    1,
+    4,
+    4,
+    4,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    3,
+    4,
+    4,
+    2,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    4,
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    5,
+    5,
+    5,
+    5,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    5,
+    5,
+    5,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    5,
+    2,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    4,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    5,
+    4,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "orange5"
+  ]
+ }
+}

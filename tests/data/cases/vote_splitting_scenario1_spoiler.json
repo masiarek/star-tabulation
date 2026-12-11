@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "vote_splitting_scenario1_spoiler.yaml",
+  "sha256": "6995e1f1e48d09d5e9bec6e45e7fcefdd56fc0c69a6d754cba21e925d7ad3162",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Vote splitting — scenario 1 of 3 — the spoiler strikes",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "darkchoco",
+   "name": "DarkChoco"
+  },
+  {
+   "id": "milkchoco",
+   "name": "MilkChoco"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 30,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 35,
+   "scores": [
+    2,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "darkchoco"
+  ]
+ }
+}

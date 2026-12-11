@@ -1,0 +1,181 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2212_g3f7r2_cycle_spoiler.yaml",
+  "sha256": "0686b4d3adb2f789e1619955f0b8043af8b130caa1890b23cd98815642c66b77",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "STAR's runoff is spoiler-sensitive under a Condorcet cycle — a losing candidate (Ben) flips Alice vs Carla (BV2212, g3f7r2)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "carla",
+   "name": "Carla"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ben",
+   "alice",
+   "carla"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alice"
+  ]
+ }
+}

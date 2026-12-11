@@ -1,0 +1,77 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "pineapple_34pct.yaml",
+  "sha256": "21426e98e72b4a4a14d4dc14b5f7c8cfe69ebfa70266b698383b2e8d98f347c4",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Pineapple progression (1/3) — 34% wins Choose-One, but Cheese is the real choice",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "pineapple",
+   "name": "Pineapple"
+  },
+  {
+   "id": "anchovy",
+   "name": "Anchovy"
+  },
+  {
+   "id": "mushroom",
+   "name": "Mushroom"
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 34,
+   "scores": [
+    5,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    0,
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 32,
+   "scores": [
+    0,
+    0,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cheese"
+  ]
+ }
+}

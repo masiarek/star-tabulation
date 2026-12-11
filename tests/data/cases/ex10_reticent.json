@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex10_reticent.yaml",
+  "sha256": "40bf5d021d36648a80b7f88d677eafd098cdd90f74daa881ddf548223c8fd9dd",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 10 — Later-no-harm: the reticent ballots",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amir",
+   "name": "Amir"
+  },
+  {
+   "id": "bess",
+   "name": "Bess"
+  },
+  {
+   "id": "cato",
+   "name": "Cato"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "amir"
+  ]
+ }
+}

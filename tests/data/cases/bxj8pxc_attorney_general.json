@@ -1,0 +1,236 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bxj8pxc_attorney_general.yaml",
+  "sha256": "c541ca9831e6e6945a1ad1ee474c5fee3ae94f0a063128aa338c34914f0cc8f6",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FL 2026 poll — 2026 FL Attorney General",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "lewis_dem",
+   "name": "Lewis (DEM)"
+  },
+  {
+   "id": "rodriguez_dem",
+   "name": "Rodriguez (DEM)"
+  },
+  {
+   "id": "leskovich_rep",
+   "name": "Leskovich (REP)"
+  },
+  {
+   "id": "uthmeier_rep",
+   "name": "Uthmeier (REP)*"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    5,
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    4,
+    4
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "rodriguez_dem"
+  ]
+ }
+}

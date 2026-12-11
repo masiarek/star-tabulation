@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "margins_star.yaml",
+  "sha256": "b8ccb1fbe27cc8b86add5d5918f67accb3d7ec7990dcc5b48a44c96b19533305",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Margins matter — STAR on the same twelve ballots (rank converted 5/3/0)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "berry",
+   "name": "Berry"
+  },
+  {
+   "id": "cocoa",
+   "name": "Cocoa"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 5,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "almond"
+  ]
+ }
+}

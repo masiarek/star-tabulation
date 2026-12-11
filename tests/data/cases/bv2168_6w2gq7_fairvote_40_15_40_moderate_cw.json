@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2168_6w2gq7_fairvote_40_15_40_moderate_cw.yaml",
+  "sha256": "f5bd698919128dfc8a222a6922fab47f7a601fc8af30a357acc5572fd5dae52e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FairVote's own hypothetical (45/12/43) — the moderate IS the majority's pairwise choice",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "liberal",
+   "name": "Liberal"
+  },
+  {
+   "id": "moderate",
+   "name": "Moderate"
+  },
+  {
+   "id": "conservative",
+   "name": "Conservative"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 45,
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 43,
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "moderate"
+  ]
+ }
+}

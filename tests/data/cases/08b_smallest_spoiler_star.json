@@ -1,0 +1,95 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "08b_smallest_spoiler_star.yaml",
+  "sha256": "5f21ab07d05ec2a216297fe6a2147714904269bce1bc254afdb39220c157f444",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The smallest spoiler, fixed — the same seven friends, scoring",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "milk_chocolate",
+   "name": "Milk Chocolate"
+  },
+  {
+   "id": "dark_chocolate",
+   "name": "Dark Chocolate"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "milk_chocolate"
+  ]
+ }
+}

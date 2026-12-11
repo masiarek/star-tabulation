@@ -1,0 +1,68 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv215_26khr3_nota_wins.yaml",
+  "sha256": "3d3e348b045025febea3501dae7312ce99c208ab851a63a33a58c2a3d5d44d0e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV215 — None of the Above wins (STAR) — with a null abstention",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "none_of_the_above",
+   "name": "None of the Above"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    "abstain_candidate"
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "none_of_the_above"
+  ]
+ }
+}

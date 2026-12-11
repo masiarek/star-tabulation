@@ -1,0 +1,73 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2256_c8h3tb_traditional_style.yaml",
+  "sha256": "ba15224bac9ef7410765a705049d035c9841fd5df27e13741629778fa040948e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Traditional voting style — one mark each (BV2256, c8h3tb)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "andre",
+   "name": "Andre"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  },
+  {
+   "id": "david",
+   "name": "David"
+  },
+  {
+   "id": "ella",
+   "name": "Ella"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ella"
+  ]
+ }
+}

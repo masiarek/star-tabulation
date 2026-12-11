@@ -1,0 +1,72 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2283_hb4qvv_all_equal_recheck.yaml",
+  "sha256": "09c2507b3fdc4f857a896164f988bf38cda2c95f4e33c8318589387d3da2e29b",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV2283 — Score both candidates 5 (STAR, 2 candidates): a vote, or an abstention?",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

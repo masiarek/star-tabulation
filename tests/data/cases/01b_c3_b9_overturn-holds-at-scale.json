@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "01b_c3_b9_overturn-holds-at-scale.yaml",
+  "sha256": "f17ab72c91be65cd79292fc42f0047eaecb6f2f79b97981cff57e12b4505571b",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The same overturn at scale — 67% to 33%",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "brownie",
+   "name": "Brownie"
+  },
+  {
+   "id": "cocoa",
+   "name": "Cocoa"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "brownie"
+  ]
+ }
+}

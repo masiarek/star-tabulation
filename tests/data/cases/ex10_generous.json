@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex10_generous.yaml",
+  "sha256": "c946ccd6e2c16582a8a8fc624894afd4a9a293dc2d71e1b7e647b433fa1ab74c",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 10 — Later-no-harm: the generous ballots",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amir",
+   "name": "Amir"
+  },
+  {
+   "id": "bess",
+   "name": "Bess"
+  },
+  {
+   "id": "cato",
+   "name": "Cato"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bess"
+  ]
+ }
+}

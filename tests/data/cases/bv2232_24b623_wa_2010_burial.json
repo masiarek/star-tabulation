@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2232_24b623_wa_2010_burial.yaml",
+  "sha256": "ebd369a0055b7c32434b6f13e02d069d0ee567106dfbd8b8bcb38bad2f432b83",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FairVote white paper — Washington 2010 (BURIAL): the squeeze works on STAR, but IRV resists it",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "berkey",
+   "name": "Berkey"
+  },
+  {
+   "id": "harper",
+   "name": "Harper"
+  },
+  {
+   "id": "rieger",
+   "name": "Rieger"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 35,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 40,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    2,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "harper"
+  ]
+ }
+}

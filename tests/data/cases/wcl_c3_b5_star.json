@@ -1,0 +1,75 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "wcl_c3_b5_star.yaml",
+  "sha256": "278132f5ff8249e33fd032d74f3f2846e4aeeeea7886e24b9d033cfd13f0b5bc",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Weak Condorcet loser — STAR elects a candidate who beats nobody",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cora",
+   "name": "Cora"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    1
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ben"
+  ]
+ }
+}

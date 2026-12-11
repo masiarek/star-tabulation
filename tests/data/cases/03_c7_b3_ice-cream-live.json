@@ -1,0 +1,95 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03_c7_b3_ice-cream-live.yaml",
+  "sha256": "6eb800398232afdaf0bee93d4d21c9b5178dd9150495e0d9fd999e55ddb26545",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Ice Cream — Flavor of the Year (the real recorded race)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "chocodrk",
+   "name": "ChocoDrk"
+  },
+  {
+   "id": "chocoalm",
+   "name": "ChocoAlm"
+  },
+  {
+   "id": "chocohzn",
+   "name": "ChocoHzn"
+  },
+  {
+   "id": "vanillaclssc",
+   "name": "VanillaClssc"
+  },
+  {
+   "id": "vanillafrnch",
+   "name": "VanillaFrnch"
+  },
+  {
+   "id": "mango",
+   "name": "Mango"
+  },
+  {
+   "id": "peach",
+   "name": "Peach"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    5,
+    3,
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "chocoalm"
+  ]
+ }
+}

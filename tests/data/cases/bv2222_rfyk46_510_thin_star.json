@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2222_rfyk46_510_thin_star.yaml",
+  "sha256": "abb7b9c517abca69ba5ea976b9a76376336e1e91b75f24be7ba0acbd15ee812a",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Strategic 5-1-0 STAR — the center is squeezed out (fails the CW)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "cole",
+   "name": "Cole"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 48,
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 47,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    1,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ana"
+  ]
+ }
+}

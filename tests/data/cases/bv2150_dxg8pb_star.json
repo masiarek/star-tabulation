@@ -1,0 +1,77 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2150_dxg8pb_star.yaml",
+  "sha256": "dc8779ec6fd592abce87cab077a0a634c07624595bade2c2616e254092c1c5e3",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Felsenthal Ex.4 full electorate — STAR: elects the Condorcet winner Beth",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "andy",
+   "name": "Andy"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "carl",
+   "name": "Carl"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beth"
+  ]
+ }
+}

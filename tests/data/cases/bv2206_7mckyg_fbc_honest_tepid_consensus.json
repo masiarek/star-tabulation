@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2206_7mckyg_fbc_honest_tepid_consensus.yaml",
+  "sha256": "8e12c52115217eb56553db3be7024de317e07a3e5da6bf87e5cfaf5c43c3a7ee",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Favorite betrayal in STAR (1 of 2) — honest ballots: the tepid consensus misses the runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aster",
+   "name": "Aster"
+  },
+  {
+   "id": "bluebell",
+   "name": "Bluebell"
+  },
+  {
+   "id": "clover",
+   "name": "Clover"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 9,
+   "scores": [
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 24,
+   "scores": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 18,
+   "scores": [
+    0,
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "clover"
+  ]
+ }
+}

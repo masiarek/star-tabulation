@@ -1,0 +1,84 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex02_nine_ballots.yaml",
+  "sha256": "633bd281914b71dcda95ff7fcdbcfdb7c771126859326cdf473725319fab2f01",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 2 — The tenth ballot: the nine counted ballots",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alex",
+   "name": "Alex"
+  },
+  {
+   "id": "bella",
+   "name": "Bella"
+  },
+  {
+   "id": "chris",
+   "name": "Chris"
+  },
+  {
+   "id": "dana",
+   "name": "Dana"
+  },
+  {
+   "id": "eli",
+   "name": "Eli"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    3,
+    2,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    3,
+    5,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    1,
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alex"
+  ]
+ }
+}

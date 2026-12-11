@@ -1,0 +1,71 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Flat_scores_ties_06_scoring_tie_4way.yaml",
+  "sha256": "158d50243cac50b9fd32974a1a91d6bb80d4db38db4872b3e2b56ac2b00f43c6",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Flat scores 06 — scoring-round 4-way tie (ties at every step)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ava",
+   "name": "Ava"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  },
+  {
+   "id": "dan",
+   "name": "Dan"
+  },
+  {
+   "id": "eve",
+   "name": "Eve"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    5,
+    5,
+    5,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ava",
+   "ben",
+   "cara",
+   "dan",
+   "eve"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ava"
+  ]
+ }
+}

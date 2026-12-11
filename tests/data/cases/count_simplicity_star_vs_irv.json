@@ -1,0 +1,104 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "count_simplicity_star_vs_irv.yaml",
+  "sha256": "3401116688dbbc6c5559c173849aef4248987a7aa923fa9ed1ba6200d99871b8",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Same winner, very different counts — STAR adds, IRV eliminates",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "andre",
+   "name": "Andre"
+  },
+  {
+   "id": "blake",
+   "name": "Blake"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  },
+  {
+   "id": "dana",
+   "name": "Dana"
+  },
+  {
+   "id": "evan",
+   "name": "Evan"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 10,
+   "scores": [
+    4,
+    3,
+    5,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    5,
+    3,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    3,
+    5,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    3,
+    2,
+    4,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    3,
+    2,
+    4,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "carmen"
+  ]
+ }
+}

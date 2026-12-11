@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "05b_residual_split_expressive-fix.yaml",
+  "sha256": "5887a1110036c6cba948d03a72a1b49bee602b73267f69097909f674f2b041e5",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The cure — score your ally, and STAR's split disappears",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 35,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 40,
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

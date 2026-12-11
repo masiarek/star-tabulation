@@ -1,0 +1,75 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "edelman_perfect_component_c3_b30.yaml",
+  "sha256": "451d8613244d799ac8a8b5a6fb9cefb175f8c1228177a52029248a52a6063861",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "A perfect 'Condorcet component' (30 voters) — every count ties; any winner is an artifact",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 10,
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    2,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ada",
+   "ben",
+   "cara"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

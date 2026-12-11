@@ -1,0 +1,89 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "tie_break_ladder_matchups_eliminate_loser.yaml",
+  "sha256": "22a665abfc55a465f0fdc8832afecc916918c161886ca8ac3092424b86b9bff0",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Matchups won, not preference votes — the rung that eliminates a Condorcet loser",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  },
+  {
+   "id": "doug",
+   "name": "Doug"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    2,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ada",
+   "ben",
+   "cara",
+   "doug"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2156_3grpbb_star_misses_condorcet.yaml",
+  "sha256": "854470c23f96ea92c6ebd8104b64523c2e33595faa494d2667ec7f9c1b03fe00",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "STAR misses the Condorcet winner — STAR's own signature failure (BV2156)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 40,
+   "scores": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "count": 35,
+   "scores": [
+    1,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    3,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ada",
+   "bruno",
+   "cleo"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

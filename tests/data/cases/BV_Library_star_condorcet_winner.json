@@ -1,0 +1,108 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "BV_Library_star_condorcet_winner.yaml",
+  "sha256": "e32e923ce3849fe29a2ea14bf76e98725702d32419f0057d44967211018cd9cd",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV parity — STAR: highest-scoring Condorcet winner",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "allison",
+   "name": "Allison"
+  },
+  {
+   "id": "bill",
+   "name": "Bill"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen"
+  },
+  {
+   "id": "doug",
+   "name": "Doug"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    2,
+    1,
+    4
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    5,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    5,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "allison"
+  ]
+ }
+}

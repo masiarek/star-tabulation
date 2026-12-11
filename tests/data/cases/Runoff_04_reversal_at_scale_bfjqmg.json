@@ -1,0 +1,89 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Runoff_04_reversal_at_scale_bfjqmg.yaml",
+  "sha256": "b9b1d7865fd4d8152c12d822df2cd20201d6e9de1fce196a50766e70bf6ad582",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Runoff 04 — the reversal holds at scale (67/33)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "maple",
+   "name": "Maple"
+  },
+  {
+   "id": "olive",
+   "name": "Olive"
+  },
+  {
+   "id": "pine",
+   "name": "Pine"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "olive",
+   "maple",
+   "pine"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "olive"
+  ]
+ }
+}

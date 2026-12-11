@@ -1,0 +1,65 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "dead_rung_scoring_dead_cap4.yaml",
+  "sha256": "203155e1e87b3875a32408f03ae6de744c86c06c4fe970e3145c818338f865dd",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Dead rung — scoring round, dead five-star rung, cap 4",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    4,
+    1
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ann",
+   "ben",
+   "cara"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ann"
+  ]
+ }
+}

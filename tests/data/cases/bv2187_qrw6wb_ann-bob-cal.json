@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2187_qrw6wb_ann-bob-cal.yaml",
+  "sha256": "c2a7c07ba3bfa8f4de9a1a2efd3a89d71bc829a710e0edbe7f2008fcf164c286",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Ann, Bob, Cal - the canonical leading example (single-winner STAR)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "bob",
+   "name": "Bob"
+  },
+  {
+   "id": "cal",
+   "name": "Cal"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bob"
+  ]
+ }
+}

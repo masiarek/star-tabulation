@@ -1,0 +1,238 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "pineapple_11pct.yaml",
+  "sha256": "530a7086f0f22a8361bf7e52de9c24fcc5abc154b4a7acb0c06420f581a16787",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Pineapple progression (3/3) — 11% wins Choose-One, but Cheese is the real choice",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "pineapple",
+   "name": "Pineapple"
+  },
+  {
+   "id": "anchovy",
+   "name": "Anchovy"
+  },
+  {
+   "id": "mushroom",
+   "name": "Mushroom"
+  },
+  {
+   "id": "olive",
+   "name": "Olive"
+  },
+  {
+   "id": "sausage",
+   "name": "Sausage"
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach"
+  },
+  {
+   "id": "jalapeno",
+   "name": "Jalapeno"
+  },
+  {
+   "id": "onion",
+   "name": "Onion"
+  },
+  {
+   "id": "pepper",
+   "name": "Pepper"
+  },
+  {
+   "id": "basil",
+   "name": "Basil"
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 11,
+   "scores": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cheese"
+  ]
+ }
+}

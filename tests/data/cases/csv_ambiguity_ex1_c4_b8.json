@@ -1,0 +1,120 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "csv_ambiguity_ex1_c4_b8.yaml",
+  "sha256": "1f8c55410176d5273f48884d895ea85e743d725d8493717f8968f26cbc22bbcf",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The eight ambiguous CSV lines, disambiguated (BV issue #778 ex1)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  },
+  {
+   "id": "d",
+   "name": "D"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_race",
+    "abstain_race",
+    "abstain_race",
+    "abstain_race"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    0,
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "scores": [
+    "spoiled",
+    "spoiled",
+    "spoiled",
+    "spoiled"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    0,
+    null
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    null,
+    0,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "b"
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "reversal_convincing_c3_b100.yaml",
+  "sha256": "4c2eb00a6a44f8eebeaa92bae7122ec7575c1ef71b76686e289f801b86c492f1",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Runoff reversal, the convincing case — an intense minority favorite loses to the majority's compromise",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "max",
+   "name": "Max"
+  },
+  {
+   "id": "nora",
+   "name": "Nora"
+  },
+  {
+   "id": "cal",
+   "name": "Cal"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 45,
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 55,
+   "scores": [
+    2,
+    3,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "nora"
+  ]
+ }
+}

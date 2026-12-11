@@ -1,0 +1,66 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Flat_scores_ties_04_scoring_tie_2way.yaml",
+  "sha256": "32d4af0c7cb08d4a0c01e0feec242e48fcaee1a90566be49157b294ed4b3cb6c",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Flat scores 04 — scoring-round tie for the 2nd finalist slot (2-way)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aral",
+   "name": "Aral"
+  },
+  {
+   "id": "baikal",
+   "name": "Baikal"
+  },
+  {
+   "id": "crater",
+   "name": "Crater"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "aral",
+   "baikal",
+   "crater"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "aral"
+  ]
+ }
+}

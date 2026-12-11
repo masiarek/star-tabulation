@@ -1,0 +1,62 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "hh41_03_marks_read_pairwise.yaml",
+  "sha256": "bfc114f2d80b7efcff030882fc618e075245e7b9f3f5eaf1a964d43dbf8f2b9f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Hamlin & Hua §4.1 — the same marks read pairwise: 60 of 100 voters express no preference",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 60,
+   "scores": [
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 40,
+   "scores": [
+    0,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "b"
+  ]
+ }
+}

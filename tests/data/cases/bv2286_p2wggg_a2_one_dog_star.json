@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2286_p2wggg_a2_one_dog_star.yaml",
+  "sha256": "8ecab6ba9bcb42161f24647de8d5f4907bcdcf5f6bd968948af14e013ea59e38",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV2286 — Ballot A (one dog on the paper): STAR agrees, Dog again",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "dog",
+   "name": "Dog"
+  },
+  {
+   "id": "cat",
+   "name": "Cat"
+  },
+  {
+   "id": "parrot",
+   "name": "Parrot"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 26,
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    5,
+    0,
+    1
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    2,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "dog"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2162_4htk44_star.yaml",
+  "sha256": "4f65878b9556ef2ab64fc97dafdaba81ff3decaf89498d3c141faa4bac8e1f99",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Nurmi Ex.16 sincere — STAR: elects the Condorcet winner B",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  },
+  {
+   "id": "d",
+   "name": "D"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 33,
+   "scores": [
+    5,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 29,
+   "scores": [
+    4,
+    5,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 24,
+   "scores": [
+    2,
+    4,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 17,
+   "scores": [
+    1,
+    2,
+    4,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "b"
+  ]
+ }
+}

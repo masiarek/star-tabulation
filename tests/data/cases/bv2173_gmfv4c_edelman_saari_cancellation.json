@@ -1,0 +1,92 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2173_gmfv4c_edelman_saari_cancellation.yaml",
+  "sha256": "b943d58c89f45d02cfc7bde45e25113e8c21bbd90b53897657d01157669adf53",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Edelman's 'Myth of the Condorcet Winner' 81 voters — the score count says Ben, the majorities say Ada",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 30,
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    2
+   ]
+  },
+  {
+   "count": 29,
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ada"
+  ]
+ }
+}

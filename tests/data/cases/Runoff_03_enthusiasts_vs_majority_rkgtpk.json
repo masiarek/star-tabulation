@@ -1,0 +1,106 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Runoff_03_enthusiasts_vs_majority_rkgtpk.yaml",
+  "sha256": "d675267e44b7f818d3b73ec6c0df3ca2fde172b80709e1343e9db35b803089ef",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Runoff 03 — two enthusiasts vs the majority",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "dakota",
+   "name": "Dakota"
+  },
+  {
+   "id": "eden",
+   "name": "Eden"
+  },
+  {
+   "id": "flynn",
+   "name": "Flynn"
+  },
+  {
+   "id": "gale",
+   "name": "Gale"
+  },
+  {
+   "id": "hazel",
+   "name": "Hazel"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "hazel",
+   "eden",
+   "dakota",
+   "gale",
+   "flynn"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "eden"
+  ]
+ }
+}

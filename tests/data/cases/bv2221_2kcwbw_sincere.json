@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2221_2kcwbw_sincere.yaml",
+  "sha256": "b93e644785e34f8b9dedd743417a545ab049b5d321a47c8d082506df95d7ade4",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Sincere STAR — the center wins (Beth is the Condorcet winner)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ana",
+   "name": "Ana"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "cole",
+   "name": "Cole"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 48,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 47,
+   "scores": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beth"
+  ]
+ }
+}

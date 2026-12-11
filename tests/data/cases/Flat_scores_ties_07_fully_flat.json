@@ -1,0 +1,59 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Flat_scores_ties_07_fully_flat.yaml",
+  "sha256": "34901bf677b485ddfcd26730da206241f74c7ee9d2ab6de1de688d96a5fc73ab",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Flat scores 07 — fully flat ballots (the maximal tie + abstention trap)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ararat",
+   "name": "Ararat"
+  },
+  {
+   "id": "blanc",
+   "name": "Blanc"
+  },
+  {
+   "id": "cook",
+   "name": "Cook"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "ararat",
+   "blanc",
+   "cook"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ararat"
+  ]
+ }
+}

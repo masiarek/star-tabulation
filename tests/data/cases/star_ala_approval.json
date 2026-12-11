@@ -1,0 +1,114 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "star_ala_approval.yaml",
+  "sha256": "8674310481e4ddb8255e90794af1026ee6240c0c54b5408ec23f9132d8776947",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "STAR à la Approval — 0/1 & marker ballots are legal on a STAR ballot",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  },
+  {
+   "id": "d",
+   "name": "D"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    null,
+    null,
+    1,
+    1
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    "abstain_race",
+    "abstain_race",
+    "abstain_race",
+    "abstain_race"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "d"
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2157_mmcmpy_condorcet_cycle_rps.yaml",
+  "sha256": "541cad766a687a7cb2fa242823b99d7e6ea0dca8b831803b86e0f555f87c5cb8",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "A Condorcet cycle — rock, paper, scissors: no pairwise winner exists (BV2157)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "rock",
+   "name": "Rock"
+  },
+  {
+   "id": "paper",
+   "name": "Paper"
+  },
+  {
+   "id": "scissors",
+   "name": "Scissors"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 35,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 32,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "rock",
+   "paper",
+   "scissors"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "rock"
+  ]
+ }
+}

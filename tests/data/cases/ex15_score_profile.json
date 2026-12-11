@@ -1,0 +1,82 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex15_score_profile.yaml",
+  "sha256": "f36151951a5e4bedb4d6c408118601283934fe47a13d1229f57db6b9a9cb9310",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 15b — a 0–5 score profile (which method is this?)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "clara",
+   "name": "Clara"
+  },
+  {
+   "id": "diego",
+   "name": "Diego"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    4,
+    3,
+    4,
+    2
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "clara"
+  ]
+ }
+}

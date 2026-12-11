@@ -1,0 +1,72 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "three_way_dead_rung_B.yaml",
+  "sha256": "dac7614d7393798ddef01a2810d3a76a8369c21c6961f64de79f0be685567261",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Three-way dead-rung tie — published order B,C,A elects B",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "b",
+   "c",
+   "a"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "b"
+  ]
+ }
+}

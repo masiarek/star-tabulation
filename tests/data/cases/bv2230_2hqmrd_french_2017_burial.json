@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2230_2hqmrd_french_2017_burial.yaml",
+  "sha256": "e5154073b32d8ab21dd58f42a6dcc536ed4e65263b6bdd467d8aceeacaa773ee",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FairVote white paper — French 2017 (BURIAL): coordinated strategy squeezes Macron out",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "macron",
+   "name": "Macron"
+  },
+  {
+   "id": "lepen",
+   "name": "LePen"
+  },
+  {
+   "id": "fillon",
+   "name": "Fillon"
+  },
+  {
+   "id": "melenchon",
+   "name": "Melenchon"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 26,
+   "scores": [
+    5,
+    0,
+    3,
+    3
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    0,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "count": 24,
+   "scores": [
+    0,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    0,
+    5,
+    4,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "melenchon"
+  ]
+ }
+}

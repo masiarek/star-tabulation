@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "majority_vs_consensus_51_49.yaml",
+  "sha256": "83556b21d33a1e668e38b5611763b98afed013dc8813f6a598d3bbf566db099d",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Majority criterion vs. the consensus candidate — the 51/49 polarized electorate",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alma",
+   "name": "Alma"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "celia",
+   "name": "Celia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 48,
+   "scores": [
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 49,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "celia"
+  ]
+ }
+}

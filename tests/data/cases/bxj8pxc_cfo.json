@@ -1,0 +1,236 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bxj8pxc_cfo.yaml",
+  "sha256": "bb082769fb336c05e2ff4a5114df8ca8b252e0253c94ef02d638872b38403f21",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FL 2026 poll — 2026 FL Chief Financial Officer",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "smith_npa",
+   "name": "Smith (NPA)"
+  },
+  {
+   "id": "collige_rep",
+   "name": "Collige (REP)"
+  },
+  {
+   "id": "gruters_rep",
+   "name": "Gruters (REP)"
+  },
+  {
+   "id": "ingoglia_rep",
+   "name": "Ingoglia (REP)*"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    5,
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    5,
+    "abstain_candidate"
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    "abstain_candidate",
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    5,
+    "abstain_candidate",
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    5,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "smith_npa"
+  ]
+ }
+}

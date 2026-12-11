@@ -1,0 +1,233 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "01_c3_b31_graders-divide.yaml",
+  "sha256": "5ad3c2f588481a63b5e19b90323b9ffa88a3b4c7b6f32639c2c18c2ce9b7f9c9",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The Graders' Divide — a harsh 0-2 camp meets a gentle 3-5 camp",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "abby",
+   "name": "Abby"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "clara",
+   "name": "Clara"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    2
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "clara"
+  ]
+ }
+}

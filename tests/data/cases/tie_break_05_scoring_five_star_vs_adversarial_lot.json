@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "tie_break_05_scoring_five_star_vs_adversarial_lot.yaml",
+  "sha256": "7aabe4523881773ca4fbc70ddba6928ec5db9c8c3f3e1b1dfd82041f0d3dd609",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Dead rung 01 — scoring tie, five-star rung ALIVE",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ann",
+   "name": "Ann"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    1,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "cara",
+   "ann",
+   "ben"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "ben"
+  ]
+ }
+}

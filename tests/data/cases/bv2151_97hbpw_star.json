@@ -1,0 +1,77 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2151_97hbpw_star.yaml",
+  "sha256": "2328ecd4e4bac35ae23b4eb1938e7d9eab6cfc953a023227d90a1bd7e0e25e0b",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Felsenthal Ex.4 after two no-shows — STAR: unmoved, still Beth",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "andy",
+   "name": "Andy"
+  },
+  {
+   "id": "beth",
+   "name": "Beth"
+  },
+  {
+   "id": "carl",
+   "name": "Carl"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beth"
+  ]
+ }
+}

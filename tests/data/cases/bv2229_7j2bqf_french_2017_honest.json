@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2229_7j2bqf_french_2017_honest.yaml",
+  "sha256": "316dc8a40f0c8682837611cf89b4e0cb5a8f1243322b079da6196ded46355653",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FairVote white paper — French 2017 (HONEST): STAR elects the centrist Macron",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "macron",
+   "name": "Macron"
+  },
+  {
+   "id": "lepen",
+   "name": "LePen"
+  },
+  {
+   "id": "fillon",
+   "name": "Fillon"
+  },
+  {
+   "id": "melenchon",
+   "name": "Melenchon"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 26,
+   "scores": [
+    5,
+    0,
+    3,
+    3
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    4,
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "count": 24,
+   "scores": [
+    4,
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    1,
+    5,
+    3,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "macron"
+  ]
+ }
+}

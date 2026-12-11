@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2279_qywq7d_star.yaml",
+  "sha256": "78f46c52c94612313a417e198a4f9d19fa626bea192cfcbce9e7a0a0a0cc2d27",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Three brothers, one fruit — the majoritarian winner is not the utilitarian one",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "apple",
+   "name": "Apple"
+  },
+  {
+   "id": "orange",
+   "name": "Orange"
+  },
+  {
+   "id": "banana",
+   "name": "Banana"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "scores": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "banana"
+  ]
+ }
+}

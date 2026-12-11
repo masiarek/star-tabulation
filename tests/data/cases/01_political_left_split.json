@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "01_political_left_split.yaml",
+  "sha256": "a9bff06a9fe48845f76f74a0cbff1cd539b699985faba3c6823b830389ea949f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Spoiler — a split coalition hands the seat to the minority",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "green",
+   "name": "Green"
+  },
+  {
+   "id": "labour",
+   "name": "Labour"
+  },
+  {
+   "id": "socialdem",
+   "name": "SocialDem"
+  },
+  {
+   "id": "conservative",
+   "name": "Conservative"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 24,
+   "scores": [
+    5,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 22,
+   "scores": [
+    4,
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    2,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 34,
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "labour"
+  ]
+ }
+}

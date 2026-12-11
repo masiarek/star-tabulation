@@ -1,0 +1,60 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "02b_c3_b2_three-candidates.yaml",
+  "sha256": "e75e63c7eb9b13510ef8d2a6c5aad567445193a13bc6aa422bef4c786b6c5a13",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Three candidates, two ballots - single-winner STAR",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "choco",
+   "name": "Choco"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  },
+  {
+   "id": "almond",
+   "name": "Almond"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "vanilla"
+  ]
+ }
+}

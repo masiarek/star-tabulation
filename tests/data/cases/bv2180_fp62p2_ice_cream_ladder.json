@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2180_fp62p2_ice_cream_ladder.yaml",
+  "sha256": "644bd84dce0cfe30c801d5d10ae69b3b27bd0904f812c39f0289fd290d91d036",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Ice cream ladder — a STAR tie in both rounds, settled without the lot (BV2180, fp62p2)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "chocolate",
+   "name": "Chocolate"
+  },
+  {
+   "id": "chocolate_chip",
+   "name": "Chocolate Chip"
+  },
+  {
+   "id": "fudge_brownie",
+   "name": "Fudge Brownie"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry"
+  },
+  {
+   "id": "mango",
+   "name": "Mango"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    4,
+    5,
+    4,
+    1,
+    2,
+    null
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    0,
+    4,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "strawberry"
+  ]
+ }
+}

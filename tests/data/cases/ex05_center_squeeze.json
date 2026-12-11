@@ -1,0 +1,76 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex05_center_squeeze.yaml",
+  "sha256": "3b41aa5d9c176b2a388cbf908b12e924e1d3da3fe427060a4d91be09a839aa25",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 5 — The squeezed bridge-builder (IRV vs STAR)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "avi",
+   "name": "Avi"
+  },
+  {
+   "id": "brook",
+   "name": "Brook"
+  },
+  {
+   "id": "cole",
+   "name": "Cole"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "brook"
+  ]
+ }
+}

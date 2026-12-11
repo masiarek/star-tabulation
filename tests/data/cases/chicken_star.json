@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "chicken_star.yaml",
+  "sha256": "d2908f7c40e1f1c7eb3b3e9c428f29b91ce2f31e8444263415456410f7a88400",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Chicken / Burr dilemma — STAR resolves it (allies A & B beat C; A wins honestly)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 35,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 25,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 40,
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

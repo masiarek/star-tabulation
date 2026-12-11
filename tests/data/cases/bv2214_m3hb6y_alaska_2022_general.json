@@ -1,0 +1,118 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2214_m3hb6y_alaska_2022_general.yaml",
+  "sha256": "71988ba62c5350d703dea30970b37a70c8e176d48bb70034156deaa9721fc301",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Alaska 2022 US House general (reduced model) — IRV got it right: all four counts elect the Condorcet winner, Peltola",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "peltola",
+   "name": "Peltola"
+  },
+  {
+   "id": "begich",
+   "name": "Begich"
+  },
+  {
+   "id": "palin",
+   "name": "Palin"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 50,
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 42,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 11,
+   "scores": [
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 17,
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 32,
+   "scores": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "peltola"
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Flat_scores_ties_01_baseline_clean.yaml",
+  "sha256": "f6c7ec131f6714d09676d9c6d32b4d014092635f712a5e3b98a4c0a043cfa268",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Flat scores 01 — clean top two (works-fine baseline)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "apple",
+   "name": "Apple"
+  },
+  {
+   "id": "banana",
+   "name": "Banana"
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "apple",
+   "banana",
+   "cherry"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "apple"
+  ]
+ }
+}

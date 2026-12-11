@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "brams_grading_paradox_c3_b3.yaml",
+  "sha256": "7862442ee8268974caccfad6b5c3f1ed441e712857a0e8ddf4be56ed2f1d716f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Brams' grading paradox — the grade leader loses the runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "adams",
+   "name": "Adams"
+  },
+  {
+   "id": "baker",
+   "name": "Baker"
+  },
+  {
+   "id": "chen",
+   "name": "Chen"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "scores": [
+    1,
+    2,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "baker"
+  ]
+ }
+}

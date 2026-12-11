@@ -1,0 +1,228 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bxj8pxc_agriculture.yaml",
+  "sha256": "0a66c25e33a4dd373192a05bf7e61a492967e53e844070973e9469ddaa093662",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "FL 2026 poll — 2026 FL Commissioner of Agriculture and Consumer Services",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "romagnano_dem",
+   "name": "Romagnano (DEM)"
+  },
+  {
+   "id": "gibson_npa",
+   "name": "Gibson (NPA)"
+  },
+  {
+   "id": "olle_jr_rep",
+   "name": "Olle Jr (REP)"
+  },
+  {
+   "id": "simpson_rep",
+   "name": "Simpson (REP)*"
+  },
+  {
+   "id": "matt_the_welder_rep",
+   "name": "Matt The Welder (REP)"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    1,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5,
+    "abstain_candidate"
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    1,
+    0,
+    "abstain_candidate",
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    "abstain_candidate",
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "matt_the_welder_rep"
+  ]
+ }
+}

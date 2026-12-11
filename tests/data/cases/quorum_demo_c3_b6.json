@@ -1,0 +1,89 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "quorum_demo_c3_b6.yaml",
+  "sha256": "9424fb510ba50af0fdb0c4070a5593b7183c1623e4a58e71dbc71859a3fe8de9",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Quorum — an abstention still counts toward turnout",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  },
+  "eligible_voters": 10
+ },
+ "candidates": [
+  {
+   "id": "anna",
+   "name": "Anna"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "anna"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex11_two_way_base.yaml",
+  "sha256": "a6189bf4a685a289a14308e278dc25a16afc8cb87e774fa619942ea2c5054a04",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 11 — Recruit a spoiler: the two-way base race",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alba",
+   "name": "Alba"
+  },
+  {
+   "id": "brett",
+   "name": "Brett"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 5,
+   "scores": [
+    5,
+    0
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alba"
+  ]
+ }
+}

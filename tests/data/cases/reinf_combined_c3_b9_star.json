@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "reinf_combined_c3_b9_star.yaml",
+  "sha256": "800b7c2f7807aea2f55fb19d5ba22e5c9f9a9b51fad21db1b113335d96e61939",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Reinforcement — combined 9 voters, counted by STAR (scoring round → Ada, runoff → Cara)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cara",
+   "name": "Cara"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    5,
+    0,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cara"
+  ]
+ }
+}

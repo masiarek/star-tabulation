@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2275_6mcgkq_a0_plurality.yaml",
+  "sha256": "4a0fbd3372c3bff4061c60647bae4f467a03802ffce7da151b884f22fe478690",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Kim (A,B)-scoring, A=0 — the middle choice is worth nothing (Plurality)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "berry",
+   "name": "Berry"
+  },
+  {
+   "id": "cocoa",
+   "name": "Cocoa"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 12,
+   "scores": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 16,
+   "scores": [
+    0,
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cocoa"
+  ]
+ }
+}

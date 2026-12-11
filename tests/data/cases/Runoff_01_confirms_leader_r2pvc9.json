@@ -1,0 +1,72 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Runoff_01_confirms_leader_r2pvc9.yaml",
+  "sha256": "899a6ec6a1c63a0cce7318bae54ad7e6fe54cf5c76c4a0451b7e395094dcbb16",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Runoff 01 — Runoff confirms the leader (control)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aspen",
+   "name": "Aspen"
+  },
+  {
+   "id": "birch",
+   "name": "Birch"
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    2,
+    1
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "aspen",
+   "birch",
+   "cedar"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "aspen"
+  ]
+ }
+}

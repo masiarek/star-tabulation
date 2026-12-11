@@ -1,0 +1,109 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex07_vanishing_votes.yaml",
+  "sha256": "726972c993049e12eabd14d3b373b105416eda836ad1050c7b0eab3814698ae6",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 7 — The vanishing votes that never vanished (a park-tree ballot drill)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aspen",
+   "name": "Aspen"
+  },
+  {
+   "id": "birch",
+   "name": "Birch"
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "aspen"
+  ]
+ }
+}

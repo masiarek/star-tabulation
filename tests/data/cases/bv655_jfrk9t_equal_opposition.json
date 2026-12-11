@@ -1,0 +1,54 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv655_jfrk9t_equal_opposition.yaml",
+  "sha256": "09865b46077f4a34bfc911dbe8dfdd92df6c517738305e9536adf0b6b9bbc562",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV655 — 'equal opposition' (all-0) mislabeled as Abstained",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "option_1",
+   "name": "Option 1"
+  },
+  {
+   "id": "option_2",
+   "name": "Option 2"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    "abstain_candidate"
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "option_1"
+  ]
+ }
+}

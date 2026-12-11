@@ -1,0 +1,77 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "dark_horse_star.yaml",
+  "sha256": "b765232ac0c5922b00f5ae5040f7ad11e2afdb596386e69bceb16203b161af09",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Dark Horse — STAR elects the honest winner A (Borda would elect the dark horse D)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  },
+  {
+   "id": "d",
+   "name": "D"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 34,
+   "scores": [
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    1,
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    1,
+    1,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "a"
+  ]
+ }
+}

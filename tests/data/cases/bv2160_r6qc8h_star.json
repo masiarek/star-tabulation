@@ -1,0 +1,84 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2160_r6qc8h_star.yaml",
+  "sha256": "df9191c317e466c2fdc1cfb18947533fdd0bea9848b0e55fbdbb23e705bb38a1",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Fishburn Ex.14 — STAR: B wins the electorate whose Borda count is truncation-unstable",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "a",
+   "name": "A"
+  },
+  {
+   "id": "b",
+   "name": "B"
+  },
+  {
+   "id": "c",
+   "name": "C"
+  },
+  {
+   "id": "d",
+   "name": "D"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 3,
+   "scores": [
+    5,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "scores": [
+    2,
+    5,
+    4,
+    1
+   ]
+  },
+  {
+   "scores": [
+    1,
+    5,
+    4,
+    2
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    2,
+    1,
+    5,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "b"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2215_2p33qq_minority_winner.yaml",
+  "sha256": "9c7562061e4410b819dfe46467b77097d5c17104028487a9409b5ec6f6242f5c",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Minority winner — 34% wins Choose-One, but STAR & Ranked Robin elect the majority's real choice (BV2215, 2p33qq)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "ada",
+   "name": "Ada"
+  },
+  {
+   "id": "ben",
+   "name": "Ben"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 34,
+   "scores": [
+    5,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "count": 33,
+   "scores": [
+    2,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cleo"
+  ]
+ }
+}

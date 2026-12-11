@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2225_ywx39y_center_tolerated.yaml",
+  "sha256": "fdde291e1a1fd17e402c9dde1c0e541c69c759139daa19788ff23d1619edbd22",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Preference vs Support — the center TOLERATED (wings score Blair 1)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alex",
+   "name": "Alex"
+  },
+  {
+   "id": "blair",
+   "name": "Blair"
+  },
+  {
+   "id": "cole",
+   "name": "Cole"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 15,
+   "scores": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 15,
+   "scores": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "alex"
+  ]
+ }
+}

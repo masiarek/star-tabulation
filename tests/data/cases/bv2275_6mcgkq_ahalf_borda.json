@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2275_6mcgkq_ahalf_borda.yaml",
+  "sha256": "c41a3241f5b8e9f3ff7a80eb9cde39d115c0fe25f79ec452a7c6c05e556d4b90",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Kim (A,B)-scoring, A=1/2 — the middle choice is worth half (Borda)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "berry",
+   "name": "Berry"
+  },
+  {
+   "id": "cocoa",
+   "name": "Cocoa"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 12,
+   "scores": [
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    2,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    0,
+    2,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "almond"
+  ]
+ }
+}

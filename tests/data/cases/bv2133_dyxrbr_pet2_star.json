@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2133_dyxrbr_pet2_star.yaml",
+  "sha256": "cdce1778338e09be3aad7038277cad961fa8037108b4f3c0ed2fe42d1e0ba0e3",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "BV2133 — Pet poll II (STAR): the consensus Cat wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "dog",
+   "name": "Dog"
+  },
+  {
+   "id": "cat",
+   "name": "Cat"
+  },
+  {
+   "id": "fish",
+   "name": "Fish"
+  },
+  {
+   "id": "bird",
+   "name": "Bird"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 9,
+   "scores": [
+    0,
+    2,
+    1,
+    4
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    2,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    5,
+    2,
+    1,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cat"
+  ]
+ }
+}

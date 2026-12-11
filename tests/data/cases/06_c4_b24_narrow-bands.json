@@ -1,0 +1,242 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "06_c4_b24_narrow-bands.yaml",
+  "sha256": "ee00dcb2db857c606d864e1f0c7cf4b408ef2d403181557a705af04614fec8db",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Narrow Bands — a paint-swatch election scored in slivers of the scale",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "azure",
+   "name": "Azure"
+  },
+  {
+   "id": "beige",
+   "name": "Beige"
+  },
+  {
+   "id": "coral",
+   "name": "Coral"
+  },
+  {
+   "id": "dune",
+   "name": "Dune"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    4,
+    4,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    3,
+    5,
+    2
+   ]
+  },
+  {
+   "scores": [
+    4,
+    2,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "beige"
+  ]
+ }
+}

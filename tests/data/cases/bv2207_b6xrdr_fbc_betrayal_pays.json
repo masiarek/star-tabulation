@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2207_b6xrdr_fbc_betrayal_pays.yaml",
+  "sha256": "a3797d70731b108bc69eb4aee7528058088975d92ac1436c7fef767a31f8eee9",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Favorite betrayal in STAR (2 of 2) — nine voters demote their favorite and it pays",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "aster",
+   "name": "Aster"
+  },
+  {
+   "id": "bluebell",
+   "name": "Bluebell"
+  },
+  {
+   "id": "clover",
+   "name": "Clover"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 9,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 24,
+   "scores": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "count": 18,
+   "scores": [
+    0,
+    0,
+    4
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bluebell"
+  ]
+ }
+}

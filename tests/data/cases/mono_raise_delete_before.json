@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "mono_raise_delete_before.yaml",
+  "sha256": "288cf656863c9401a1c24ff9c251a2d9a108f107f91c6636d7454e8f25ec3ec6",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "STAR mono-raise-delete — part 1: baseline, X wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "x",
+   "name": "X"
+  },
+  {
+   "id": "y",
+   "name": "Y"
+  },
+  {
+   "id": "z",
+   "name": "Z"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 12,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    3,
+    2,
+    5
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    0,
+    2,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "x"
+  ]
+ }
+}

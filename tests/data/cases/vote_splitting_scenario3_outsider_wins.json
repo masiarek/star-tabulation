@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "vote_splitting_scenario3_outsider_wins.yaml",
+  "sha256": "149f3346c26a6add95a81b655058c5d54187cb1d2c065fadd85a9b877bcbd8ad",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Vote splitting — scenario 3 of 3 — no spoiler (the outsider truly wins)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "darkchoco",
+   "name": "DarkChoco"
+  },
+  {
+   "id": "milkchoco",
+   "name": "MilkChoco"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 12,
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 40,
+   "scores": [
+    1,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "vanilla"
+  ]
+ }
+}

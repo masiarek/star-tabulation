@@ -1,0 +1,73 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Runoff_07_flat_ballot_bv_bug_tf73v9.yaml",
+  "sha256": "9c2e798942dab7b59ad4d94103d0edf80b92c66978633b2290338c57346377bf",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Runoff 07 (WIP) — flat ballot exposes the BV abstention bug",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alex",
+   "name": "Alex"
+  },
+  {
+   "id": "blair",
+   "name": "Blair"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    3,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "cleo",
+   "blair",
+   "alex"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "blair"
+  ]
+ }
+}

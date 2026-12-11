@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2166_b7b8dv_star.yaml",
+  "sha256": "78e70f77ea16ef5d0518c70c54289b22997551f29c4460460a2626782de2196a",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Coombs Ex.19 no-show — STAR: the two abstainers get their favorite (STAR flips too)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amy",
+   "name": "Amy"
+  },
+  {
+   "id": "boone",
+   "name": "Boone"
+  },
+  {
+   "id": "cass",
+   "name": "Cass"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 5,
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "cass"
+  ]
+ }
+}

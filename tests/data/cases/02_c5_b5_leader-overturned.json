@@ -1,0 +1,99 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "02_c5_b5_leader-overturned.yaml",
+  "sha256": "63c74f1bc1326955d43282db6835e863cdd0cd2aad89abc0d25a98bddd2d1814",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Five candidates — the score leader is overturned in the runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "austin",
+   "name": "Austin"
+  },
+  {
+   "id": "boston",
+   "name": "Boston"
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago"
+  },
+  {
+   "id": "denver",
+   "name": "Denver"
+  },
+  {
+   "id": "erie",
+   "name": "Erie"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0,
+    1,
+    0,
+    2
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "boston"
+  ]
+ }
+}

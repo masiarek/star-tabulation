@@ -1,0 +1,78 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "condorcet_1788_star.yaml",
+  "sha256": "aaca5dd3a3615b5abb2512b77056401e30e43d0ba8a5ceb00a31ab8293cb96b8",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Condorcet's 1788 rebuttal to Borda — STAR elects the Condorcet winner",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "peter",
+   "name": "Peter"
+  },
+  {
+   "id": "paul",
+   "name": "Paul"
+  },
+  {
+   "id": "james",
+   "name": "James"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "peter"
+  ]
+ }
+}

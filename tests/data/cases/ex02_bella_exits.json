@@ -1,0 +1,77 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "ex02_bella_exits.yaml",
+  "sha256": "b92f0428b7a123dad52c58dbf6db73a60ccc9483f44ceba2564716af0df8498c",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Exercise 2 — The tenth ballot: Bella withdraws",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alex",
+   "name": "Alex"
+  },
+  {
+   "id": "chris",
+   "name": "Chris"
+  },
+  {
+   "id": "dana",
+   "name": "Dana"
+  },
+  {
+   "id": "eli",
+   "name": "Eli"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    3,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    3,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    3,
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "chris"
+  ]
+ }
+}

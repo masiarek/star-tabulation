@@ -1,0 +1,108 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2220_q8q9m7_equal_opposite_plus_cancel.yaml",
+  "sha256": "9d7d30833088a1525234f2337102eae616cf1c5ea64d3593b5cdda6c8eda5756",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal & opposite — add two mirror ballots, Comet still wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "astra",
+   "name": "Astra"
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt"
+  },
+  {
+   "id": "comet",
+   "name": "Comet"
+  },
+  {
+   "id": "dune",
+   "name": "Dune"
+  },
+  {
+   "id": "echo",
+   "name": "Echo"
+  },
+  {
+   "id": "flux",
+   "name": "Flux"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    3,
+    2,
+    5,
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    4,
+    5,
+    0,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    4,
+    1,
+    4,
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    1,
+    0,
+    1,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    5,
+    4,
+    0,
+    1
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "comet"
+  ]
+ }
+}

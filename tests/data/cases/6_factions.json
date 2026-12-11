@@ -1,0 +1,140 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "6_factions.yaml",
+  "sha256": "b23ade1c20be5f1895348da3d079a667f5fc9399bf5512979ea916c0441f69e8",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "OPTION 6 — Left1, Center1, Right1: the labels do the explaining",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "left1",
+   "name": "Left1"
+  },
+  {
+   "id": "left2",
+   "name": "Left2"
+  },
+  {
+   "id": "center1",
+   "name": "Center1"
+  },
+  {
+   "id": "center2",
+   "name": "Center2"
+  },
+  {
+   "id": "center3",
+   "name": "Center3"
+  },
+  {
+   "id": "center4",
+   "name": "Center4"
+  },
+  {
+   "id": "right1",
+   "name": "Right1"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    4,
+    3,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    4,
+    5,
+    4,
+    3,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    2,
+    5,
+    3,
+    3,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    2,
+    2,
+    4,
+    5,
+    3,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    4,
+    3,
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    1,
+    1,
+    4,
+    3,
+    3,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "center1"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2164_xbqq8t_star.yaml",
+  "sha256": "c7294bdf88cfcec0fec2d981893cd9a957b752d1d262d8ffd70992abcfaf2664",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Coombs Ex.17 — STAR: Bree tops the scores, the Condorcet winner Arlo wins the runoff",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "arlo",
+   "name": "Arlo"
+  },
+  {
+   "id": "bree",
+   "name": "Bree"
+  },
+  {
+   "id": "cole",
+   "name": "Cole"
+  },
+  {
+   "id": "dana",
+   "name": "Dana"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 11,
+   "scores": [
+    5,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "count": 12,
+   "scores": [
+    1,
+    5,
+    4,
+    2
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    4,
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    4,
+    1,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 4,
+   "scores": [
+    4,
+    2,
+    1,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "arlo"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "Runoff_02_atom_reversal_yx9447.yaml",
+  "sha256": "1552b54ae1b6fafa69286b33fda85c046d2fb273f164239941bc259d3c39f806",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Runoff 02 — the atom (smallest runoff reversal)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "austin",
+   "name": "Austin"
+  },
+  {
+   "id": "boston",
+   "name": "Boston"
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    4,
+    5,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "austin",
+   "boston",
+   "cairo"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "boston"
+  ]
+ }
+}

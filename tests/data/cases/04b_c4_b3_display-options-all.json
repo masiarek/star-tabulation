@@ -1,0 +1,67 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "04b_c4_b3_display-options-all.yaml",
+  "sha256": "8f3a625f52c41a3dd47ba21513f6c24085bb09bf2e621c895913d14f78ad8f65",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "All options demo",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "choco",
+   "name": "Choco"
+  },
+  {
+   "id": "almond",
+   "name": "Almond"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 2,
+   "scores": [
+    0,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "strawberry"
+  ]
+ }
+}

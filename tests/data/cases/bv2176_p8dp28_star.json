@@ -1,0 +1,117 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2176_p8dp28_star.yaml",
+  "sha256": "0fc5dfec57cc852c4672acb3a5a98b0242ed48966d365066b9c211eba41c99df",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "The Post-it RCV example (20 voters) — STAR: Blue wins the runoff RCV-IRV never held",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "purple",
+   "name": "Purple"
+  },
+  {
+   "id": "green",
+   "name": "Green"
+  },
+  {
+   "id": "blue",
+   "name": "Blue"
+  },
+  {
+   "id": "pink",
+   "name": "Pink"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 7,
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    0,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    3,
+    4,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    4,
+    0,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "blue"
+  ]
+ }
+}

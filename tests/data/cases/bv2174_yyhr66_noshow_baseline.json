@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2174_yyhr66_noshow_baseline.yaml",
+  "sha256": "ce67ff6cea4365fd9d9d1d6e2a09e37508529b3451cebfda287a9bdbcc3033b8",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "No-show paradox (1 of 2) — 8 April fans stay home; RCV-IRV elects Bruno",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "april",
+   "name": "April"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "celia",
+   "name": "Celia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 16,
+   "scores": [
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 18,
+   "scores": [
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    2,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bruno"
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03d_c5_b5_style-gallery-five-more.yaml",
+  "sha256": "b99b6c521c2abae6cbb5f2f89905d86b993c1f7818c3829f9c81bee1cca76ba2",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Voting styles — five more ways to fill out one 5-star ballot",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "clara",
+   "name": "Clara"
+  },
+  {
+   "id": "diego",
+   "name": "Diego"
+  },
+  {
+   "id": "erin",
+   "name": "Erin"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    1,
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    5,
+    3,
+    null
+   ]
+  },
+  {
+   "scores": [
+    2,
+    2,
+    3,
+    2,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "clara"
+  ]
+ }
+}

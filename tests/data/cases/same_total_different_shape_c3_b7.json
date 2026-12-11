@@ -1,0 +1,95 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "same_total_different_shape_c3_b7.yaml",
+  "sha256": "aba1c2b015687db7482d687829f1fb169116de965449b039899cc64db9dc920f",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Same-ish total, different shape — the sandwich vote",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "avocado",
+   "name": "Avocado"
+  },
+  {
+   "id": "bacon",
+   "name": "Bacon"
+  },
+  {
+   "id": "cheddar",
+   "name": "Cheddar"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    2,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "avocado"
+  ]
+ }
+}

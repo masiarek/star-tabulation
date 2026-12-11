@@ -1,0 +1,95 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "equal_rank_cohesive_wide_gaps.yaml",
+  "sha256": "353c03418d167b6d7d95a2218a4ba68e07b9a6706639a07df12e52e21de3f0b4",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal ranks — the same 74 voters use the whole scale, and Delia wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alice",
+   "name": "Alice"
+  },
+  {
+   "id": "bilal",
+   "name": "Bilal"
+  },
+  {
+   "id": "cato",
+   "name": "Cato"
+  },
+  {
+   "id": "delia",
+   "name": "Delia"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 18,
+   "scores": [
+    5,
+    5,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    5,
+    5,
+    0,
+    3
+   ]
+  },
+  {
+   "count": 10,
+   "scores": [
+    5,
+    0,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 16,
+   "scores": [
+    0,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "delia"
+  ]
+ }
+}

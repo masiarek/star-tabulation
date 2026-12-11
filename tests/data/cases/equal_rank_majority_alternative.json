@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "equal_rank_majority_alternative.yaml",
+  "sha256": "fafc33683d180b4eac1a1d68bb33680455f233da9ee78554624ab2d9edbbba1e",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Equal ranks — a bare majority puts Amira top, and Basil still wins",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "amira",
+   "name": "Amira"
+  },
+  {
+   "id": "basil",
+   "name": "Basil"
+  },
+  {
+   "id": "cora",
+   "name": "Cora"
+  },
+  {
+   "id": "dmitri",
+   "name": "Dmitri"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 94,
+   "scores": [
+    5,
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 8,
+   "scores": [
+    5,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 50,
+   "scores": [
+    0,
+    4,
+    5,
+    2
+   ]
+  },
+  {
+   "count": 48,
+   "scores": [
+    0,
+    4,
+    2,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "basil"
+  ]
+ }
+}

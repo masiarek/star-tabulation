@@ -1,0 +1,70 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "center_squeeze_star.yaml",
+  "sha256": "b8596abff1da776b530ee1e08417634bd2d33ee403c11e6e855217442180a4fe",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Center squeeze — STAR elects the consensus (Center)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "left",
+   "name": "Left"
+  },
+  {
+   "id": "center",
+   "name": "Center"
+  },
+  {
+   "id": "right",
+   "name": "Right"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 12,
+   "scores": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "count": 9,
+   "scores": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    4,
+    5,
+    3
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "center"
+  ]
+ }
+}

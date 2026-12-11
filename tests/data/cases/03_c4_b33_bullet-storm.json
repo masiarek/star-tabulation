@@ -1,0 +1,292 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03_c4_b33_bullet-storm.yaml",
+  "sha256": "a2dc22080daedd8c10703275853e6c452ad6ec5d8fb52da65d22fd88bfccc039",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Bullet Storm — a bullet-voting electorate and the few who spread",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "astrid",
+   "name": "Astrid"
+  },
+  {
+   "id": "boris",
+   "name": "Boris"
+  },
+  {
+   "id": "carla",
+   "name": "Carla"
+  },
+  {
+   "id": "dolores",
+   "name": "Dolores"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    1,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    null,
+    4,
+    null
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    4
+   ]
+  },
+  {
+   "count": 3,
+   "scores": [
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    5,
+    null
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    5,
+    null
+   ]
+  },
+  {
+   "scores": [
+    2,
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    5,
+    null,
+    null
+   ]
+  },
+  {
+   "scores": [
+    5,
+    null,
+    4,
+    null
+   ]
+  },
+  {
+   "scores": [
+    3,
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    5,
+    null,
+    null
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    5,
+    null
+   ]
+  },
+  {
+   "scores": [
+    5,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    5,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "scores": [
+    null,
+    null,
+    5,
+    null
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "count": 2,
+   "scores": [
+    0,
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "scores": [
+    1,
+    0,
+    5,
+    4
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "scores": [
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "scores": [
+    0,
+    5,
+    0,
+    0
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "carla"
+  ]
+ }
+}

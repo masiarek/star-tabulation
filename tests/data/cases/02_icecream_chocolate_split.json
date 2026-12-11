@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "02_icecream_chocolate_split.yaml",
+  "sha256": "ae2ca9905747d19e8e7ce51b5ff534560c13b2f07703f062b176d31a810dd82d",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Spoiler — chocolate's majority splits, vanilla steals the win",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "darkchoco",
+   "name": "DarkChoco"
+  },
+  {
+   "id": "milkchoco",
+   "name": "MilkChoco"
+  },
+  {
+   "id": "chocochip",
+   "name": "ChocoChip"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 24,
+   "scores": [
+    5,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 22,
+   "scores": [
+    4,
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 20,
+   "scores": [
+    2,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 34,
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "milkchoco"
+  ]
+ }
+}

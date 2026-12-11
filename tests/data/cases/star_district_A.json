@@ -1,0 +1,72 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "star_district_A.yaml",
+  "sha256": "0279144af4938e744bf9816f8555a0667a59506c28cef25c2af49f90130311af",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Summability demo — STAR district A (Maple wins outright)",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "maple",
+   "name": "Maple"
+  },
+  {
+   "id": "oak",
+   "name": "Oak"
+  },
+  {
+   "id": "pine",
+   "name": "Pine"
+  }
+ ],
+ "ballots": [
+  {
+   "scores": [
+    5,
+    4,
+    0
+   ]
+  },
+  {
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "scores": [
+    0,
+    2,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "published_lot",
+  "lot_order": [
+   "maple",
+   "oak",
+   "pine"
+  ]
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "maple"
+  ]
+ }
+}

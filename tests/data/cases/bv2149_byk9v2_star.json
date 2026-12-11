@@ -1,0 +1,92 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "bv2149_byk9v2_star.yaml",
+  "sha256": "b08e94f688b0ea1e2a3a26cfc3cda2ea286466b926bccd9e7e9fa600be1104b4",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Felsenthal Ex.3 Combined — STAR: Bruno, consistent with both districts",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "alma",
+   "name": "Alma"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno"
+  },
+  {
+   "id": "cora",
+   "name": "Cora"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 4,
+   "scores": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "count": 6,
+   "scores": [
+    5,
+    1,
+    3
+   ]
+  },
+  {
+   "scores": [
+    3,
+    5,
+    1
+   ]
+  },
+  {
+   "count": 13,
+   "scores": [
+    1,
+    5,
+    3
+   ]
+  },
+  {
+   "count": 7,
+   "scores": [
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "scores": [
+    1,
+    3,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "bruno"
+  ]
+ }
+}

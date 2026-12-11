@@ -1,0 +1,86 @@
+{
+ "$schema": "https://masiarek.github.io/star-voting-library/STARVote_LH_tabulation_engine/star_election.schema.json",
+ "schema_version": "1.0.0",
+ "source": {
+  "file": "03_lunch_veggie_vs_meat.yaml",
+  "sha256": "9afe3f3d6dcffca1b83454814e9d80ea4b02e659d22926a5d34670a94b48fa77",
+  "generator": "starvote_larry_hastings.py --emit-election-json"
+ },
+ "election": {
+  "title": "Spoiler — the veggie majority splits, the burger wins the lunch vote",
+  "declared_method": "STAR",
+  "method": "star",
+  "family": "score",
+  "seats": 1,
+  "ballot": {
+   "type": "score",
+   "min": 0,
+   "max": 5
+  }
+ },
+ "candidates": [
+  {
+   "id": "veggiecurry",
+   "name": "VeggieCurry"
+  },
+  {
+   "id": "tofustirfry",
+   "name": "TofuStirFry"
+  },
+  {
+   "id": "gardensalad",
+   "name": "GardenSalad"
+  },
+  {
+   "id": "beefburger",
+   "name": "BeefBurger"
+  }
+ ],
+ "ballots": [
+  {
+   "count": 26,
+   "scores": [
+    5,
+    4,
+    4,
+    0
+   ]
+  },
+  {
+   "count": 28,
+   "scores": [
+    4,
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "count": 16,
+   "scores": [
+    4,
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "count": 30,
+   "scores": [
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ ],
+ "tiebreak": {
+  "floor": "candidate_order"
+ },
+ "expected": {
+  "outcome": "elected",
+  "winners": [
+   "veggiecurry"
+  ]
+ }
+}
