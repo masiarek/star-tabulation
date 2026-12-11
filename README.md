@@ -104,3 +104,15 @@ uv run tools/export_cases.py /path/to/star-voting-library tests/data
 
 The script calls the library's own `election_json.build()` and
 `result_json.build()`, so no ballot is parsed twice in two languages.
+
+## License and credits
+
+MIT (see [LICENSE](LICENSE)).
+
+The election fixtures and reference counts in `tests/data` are generated from
+[star-voting-library](https://github.com/masiarek/star-voting-library)
+(MIT License, Copyright (c) 2025-2026 Adam Masiarek). The reference counts come
+from that library's tabulation engine, which is derived from
+[starvote](https://github.com/larryhastings/starvote) by Larry Hastings
+(MIT License, Copyright 2023-2024 Larry Hastings). The Rust code in this crate
+is written from the published STAR rules, not translated from starvote.
