@@ -63,9 +63,11 @@ cargo test --test library_cases -- reference_count::
 | 2 | five-star count (votes at the scale maximum) | five-star count |
 | 3 | lot order (published draw, or column order if none) | lot order |
 
+Which column applies? See the STAR Library’s [examples of ties in each round](https://masiarek.github.io/star-voting-library/01_STAR/01_Learn/Tie_Breaking_STAR/index.html#which-round-tied).
+
 A rung fills as many open slots as it cleanly can. Only the group that
 straddles the last open slot moves on to the next rung, and each rung measures
-that group alone. This is the ladder in the library's `tie_breaking.md`.
+that group alone. See the STAR Library’s [full tiebreak rules for both rounds](https://masiarek.github.io/star-voting-library/01_STAR/01_Learn/Tie_Breaking_STAR/tie_breaking.html#the-ladder-both-rounds).
 BetterVoting differs in two places. It skips head-to-head when three or more
 candidates are tied, and its last resort is a random shuffle.
 
