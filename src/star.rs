@@ -23,6 +23,8 @@
 //! | 2    | five-star count (votes at the scale maximum)        | five-star count                |
 //! | 3    | lot order (published draw; earliest wins)           | lot order                      |
 //!
+//! Which column applies? See the STAR Library’s [examples of ties in each round](https://masiarek.github.io/star-voting-library/01_STAR/01_Learn/Tie_Breaking_STAR/index.html#which-round-tied).
+//!
 //! A rung ranks the tied group and fills as many open slots as it cleanly can.
 //! Only the group that straddles the last open slot moves on to the next
 //! rung, and each rung is measured over that group alone. With two or more
@@ -30,8 +32,9 @@
 //! decided by more voters preferring one side; a drawn pair is won by
 //! nobody). It does not count preference votes.
 //!
-//! This ladder is the one in star-voting-library's `tie_breaking.md` and
-//! its reference engine. BetterVoting differs in two places (it skips
+//! The reference engine follows the STAR Library’s
+//! [full tiebreak rules for both rounds](https://masiarek.github.io/star-voting-library/01_STAR/01_Learn/Tie_Breaking_STAR/tie_breaking.html#the-ladder-both-rounds).
+//! BetterVoting differs in two places (it skips
 //! head-to-head when three or more are tied, and its floor is a random
 //! shuffle), so on a race that ties that deep the two can disagree.
 
